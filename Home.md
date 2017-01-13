@@ -3,8 +3,8 @@ Welcome to the Reifeschrank wiki!
 **Inhaltsverzeichnis**
 
 1. [Vorwort](https://github.com/Tronje-the-Falconer/Reifeschrank/wiki/Vorwort)
-1. Funktionen
-1. Einkaufsliste
+1. [Funktionen](https://github.com/Tronje-the-Falconer/Reifeschrank/wiki/Funktionen)
+1. [Einkaufsliste](https://github.com/Tronje-the-Falconer/Reifeschrank/wiki/Einkaufsliste)
 1. Inbetriebnahme der Steuerung
     1. Installation des Betriebssystems inklusive Programm
     1. Verkabelung des Relayboards
