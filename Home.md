@@ -7,7 +7,7 @@ Welcome to the Reifeschrank wiki!
 1. [Hardware](https://github.com/Tronje-the-Falconer/Reifeschrank/wiki/3. Hardware)
 1. Inbetriebnahme der Steuerung
     1. Installation des Betriebssystems inklusive Programm
-        1. [Eigenständig](https://github.com/Tronje-the-Falconer/Reifeschrank/wiki/4.I.a Eingenständige Installation)
+        1. [eigenständige Installation](https://github.com/Tronje-the-Falconer/Reifeschrank/wiki/4.i.a.-Eigenst%C3%A4ndige-Installation)
         1. Image
     1. Verkabelung des Relayboards
     1. Die Stromversorgung
