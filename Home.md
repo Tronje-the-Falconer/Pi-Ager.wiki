@@ -2,9 +2,9 @@ Welcome to the Reifeschrank wiki!
 
 **Inhaltsverzeichnis**
 
-1. [Vorwort](https://github.com/Tronje-the-Falconer/Reifeschrank/wiki/Vorwort)
-1. [Funktionen](https://github.com/Tronje-the-Falconer/Reifeschrank/wiki/Funktionen)
-1. [Hardware](https://github.com/Tronje-the-Falconer/Reifeschrank/wiki/Hardware)
+1. [Vorwort](https://github.com/Tronje-the-Falconer/Reifeschrank/wiki/1. Vorwort)
+1. [Funktionen](https://github.com/Tronje-the-Falconer/Reifeschrank/wiki/2. Funktionen)
+1. [Hardware](https://github.com/Tronje-the-Falconer/Reifeschrank/wiki/3. Hardware)
 1. Inbetriebnahme der Steuerung
     1. Installation des Betriebssystems inklusive Programm
         1. Eigenständig
