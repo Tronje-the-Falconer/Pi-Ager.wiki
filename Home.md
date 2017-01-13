@@ -1,5 +1,7 @@
 Welcome to the Reifeschrank wiki!
 
+**Inhaltsverzeichnis**
+
 1. Vorwort
 1. Funktionen
 1. Einkaufsliste
