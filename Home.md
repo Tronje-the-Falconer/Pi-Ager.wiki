@@ -2,7 +2,7 @@ Welcome to the Reifeschrank wiki!
 
 **Inhaltsverzeichnis**
 
-1. Vorwort
+1. [Vorwort](https://github.com/Tronje-the-Falconer/Reifeschrank/wiki/Vorwort)
 1. Funktionen
 1. Einkaufsliste
 1. Inbetriebnahme der Steuerung
