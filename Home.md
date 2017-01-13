@@ -1,18 +1,18 @@
 Welcome to the Reifeschrank wiki!
 
-1	Vorwort
-2	Funktionen
-3	Einkaufsliste
-4	Inbetriebnahme der Steuerung	5
-4.1	Installation des Betriebssystems inklusive Programm	5
-4.2	Verkabelung des Relayboards	6
-4.2.1	Die Stromversorgung	6
-4.2.2	Die Schaltleitungen zu den GPIO des Raspberry’s	7
-Pinbelegung des Raspberrys	7
-4.3	Temperatursensor Verkabeln	7
-5	Erste Schritte vor dem verbauen	8
-5.1	Erster Start	8
-5.1.1	Per Wlan auf den Raspberry zugreifen	8
-5.1.2	Per Tastatur und Bildschirm auf den Raspberry zugreifen	10
-5.2	Die Wlan Konfiguration ändern und ins Heimnetzwerk einloggen	10
-6	Aufbau und Anschließen des Reifeschranks	11
+1. Vorwort
+1. Funktionen
+1. Einkaufsliste
+1. Inbetriebnahme der Steuerung
+    1. Installation des Betriebssystems inklusive Programm
+    1. Verkabelung des Relayboards
+    1. Die Stromversorgung
+    1. Die Schaltleitungen zu den GPIO des Raspberry’s
+1. Pinbelegung des Raspberrys
+1. 4.3	Temperatursensor Verkabeln
+1. Erste Schritte vor dem verbauen
+    1. Erster Start
+        1. Per Wlan auf den Raspberry zugreifen
+        1. Per Tastatur und Bildschirm auf den Raspberry zugreifen
+    1. Die Wlan Konfiguration ändern und ins Heimnetzwerk einloggen
+1. Aufbau und Anschließen des Reifeschranks
