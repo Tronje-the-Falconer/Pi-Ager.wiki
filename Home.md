@@ -5,6 +5,7 @@ Welcome to the Reifeschrank wiki!
 1. [Vorwort](https://github.com/Tronje-the-Falconer/Reifeschrank/wiki/1. Vorwort)
 1. [Funktionen](https://github.com/Tronje-the-Falconer/Reifeschrank/wiki/2. Funktionen)
 1. [Hardware](https://github.com/Tronje-the-Falconer/Reifeschrank/wiki/3. Hardware)
+    1. [Bau des Feuchtigkeits- und Temperatursensors] (https://github.com/Tronje-the-Falconer/Reifeschrank/wiki/3.i-Bau-des-Feuchtigkeits-und-Temperatursensors)
 1. Inbetriebnahme der Steuerung
     1. Installation des Betriebssystems inklusive Programm
         1. [eigenständige Installation](https://github.com/Tronje-the-Falconer/Reifeschrank/wiki/4.i.a.-eigenst%C3%A4ndige-Installation)
