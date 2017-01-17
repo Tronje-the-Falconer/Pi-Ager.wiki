@@ -9,7 +9,7 @@ Welcome to the Reifeschrank wiki!
 1. Inbetriebnahme der Steuerung
     1. Installation des Betriebssystems inklusive Programm
         1. [eigenständige Installation](https://github.com/Tronje-the-Falconer/Reifeschrank/wiki/4.i.a.-eigenst%C3%A4ndige-Installation)
-        1. Image
+        1. [Image](https://github.com/Tronje-the-Falconer/Reifeschrank/wiki/4.i.b-Image)
     1. Verkabelung des Relayboards
     1. Die Stromversorgung
     1. Die Schaltleitungen zu den GPIO des Raspberry’s
