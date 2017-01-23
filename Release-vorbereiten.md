@@ -9,6 +9,7 @@ Loop aktivieren
     sudo modprobe loop
 
 neues Laufwerk anlegen
+
     sudo losetup -f
 
 Gibt den Pfad zurück Bsp. /dev/loop0
