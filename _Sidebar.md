@@ -1,5 +1,3 @@
-[Home](https://github.com/Tronje-the-Falconer/Reifeschrank/wiki)
-
 1. [Vorwort](https://github.com/Tronje-the-Falconer/Reifeschrank/wiki/1. Vorwort)
 1. [Funktionen](https://github.com/Tronje-the-Falconer/Reifeschrank/wiki/2. Funktionen)
 1. [Hardware](https://github.com/Tronje-the-Falconer/Reifeschrank/wiki/3. Hardware)
