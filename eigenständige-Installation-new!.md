@@ -228,6 +228,20 @@ Jetzt installieren wir Apache
 
 Die Frage ob wir das wirklich wollen, beantworten wir mit ja.
 
+Damit wir auch bei anderen Betriebsversionen die Funktionalität gegeben ist, müssen wir das DocumentRoot-Verzeichnis für Apache umstellen. Standardmäßig ist der neue Pfad /var/www/html/, dies ändern wir auf /var/www/ (Früher war das so). Dazu editieren wir die Konfigurationsdatei 000-default.conf in /etc/apache2/sites-available/
+
+sudo nano /etc/apache2/sites-available/000-default.conf
+
+und Ändern den Parameter
+
+    DocumentRoot /var/www/html/
+
+nach 
+
+    DocumentRoot /var/www/
+
+und speichern dies mittels "_STRG+o_", "_RETURN_" und schließen mit "_STRG+x_"
+
 Jetzt testen wir die Installation
 
 Dazu geben wir in unserem Browser die IP Adresse unseres Raspberry PI ein. Folgendes solltet wir sehen:
@@ -353,7 +367,7 @@ Nun intsallieren wir noch Wiring Pi. Dies ist ein nützliches Framework, um die 
 
 # Programm Reifeschranksteuerung
 
-Wir erstellen einen Ordner (RSS1.0) im Verzeichniss /opt:
+Jetzt erstellen einen Ordner (RSS1.0) im Verzeichniss /opt:
 
     sudo mkdir /opt/RSS
 
