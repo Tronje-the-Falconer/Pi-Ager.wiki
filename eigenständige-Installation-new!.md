@@ -409,7 +409,6 @@ Jetzt müssen wir noch ein paar Schreibrechte über Putty auf bestimmten Dateien
     sudo chmod 666 /var/www/current.json
     sudo chmod 666 /var/www/settings.json
     sudo chmod 666 /var/www/tables.json
-    sudo chmod 666 /var/www/style.css
     sudo chmod 666 /var/www/log.txt
     sudo chmod 555 /var/sudowebscript.sh
 
