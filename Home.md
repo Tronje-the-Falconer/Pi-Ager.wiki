@@ -12,4 +12,4 @@ Welcome to the Reifeschrank wiki!
     1. Installation des Betriebssystems und des Programms
         1. [eigenständige Installation](https://github.com/Tronje-the-Falconer/Reifeschrank/wiki/eigenst%C3%A4ndige-Installation)
         1. [Image](https://github.com/Tronje-the-Falconer/Reifeschrank/wiki/Image)
-1. [bedienung](https://github.com/Tronje-the-Falconer/Reifeschrank/wiki/Bedienung)
+1. [Bedienung](https://github.com/Tronje-the-Falconer/Reifeschrank/wiki/Bedienung)
