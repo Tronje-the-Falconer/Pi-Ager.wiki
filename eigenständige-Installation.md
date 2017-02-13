@@ -152,7 +152,12 @@ Zum Schreiben des WLAN Keys sind höhere Rechte notwendig (root)
 
     sudo su -
 
-Nun geben wir folgendes ein und passen die ESSID und die PASSPHRASE für unser WLAN an
+Nun geben wir folgendes ein und passen die ESSID und die PASSPHRASE für unser WLAN an.
+
+**ACHTUNG bei Leerzeichen muss die ESSID und/oder die Passphrase maskiert werden.**
+
+**(Bsp. "MEINE ESSID mit Leerzeichen" "Mein Passwort mit Leerzeichen"**
+
 
     wpa_passphrase ESSID PASSPHRASE >> /etc/wpa_supplicant/wpa_supplicant.conf
 
