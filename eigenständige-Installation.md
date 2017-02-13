@@ -156,7 +156,7 @@ Nun geben wir folgendes ein und passen die ESSID und die PASSPHRASE für unser W
 
 **!!!!ACHTUNG bei Leerzeichen muss die ESSID und/oder die Passphrase maskiert werden.**
 
-**(Bsp. "MEINE ESSID mit Leerzeichen" "Meine PASSPHRASE mit Leerzeichen"!!!!**
+**(Bsp. "MEINE ESSID MIT LEERZEICHEN" "MEINE PASSPHRASE MIT LEERZEICHEN"!!!!**
 
 
     wpa_passphrase ESSID PASSPHRASE >> /etc/wpa_supplicant/wpa_supplicant.conf
