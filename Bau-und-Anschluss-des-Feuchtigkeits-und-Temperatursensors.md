@@ -29,9 +29,9 @@ Um das ganze sauber an den Raspberry anzuschliessen einfach paar Stecker von den
 
 Zwischen den Sensor und dem LAN-Kabel bietet es sich an ein kleine Platine zu basteln, auf der auch der Widerstand verbaut ist. Dadurch haben wir die Möglichkeit einen evtl. defekten Sensor oder Widerstand leicht mal auszutauschen.
 
-<img src="https://github.com/Tronje-the-Falconer/Reifeschrank/blob/master/wiki/sensor_board_rueckseite.jpg" alt="Board Rückseite" width="100">
-<img src="https://github.com/Tronje-the-Falconer/Reifeschrank/blob/master/wiki/sht75_auf_board.jpg" alt="SHT75 auf  Board gesteckt" width="100">
-<img src="https://github.com/Tronje-the-Falconer/Reifeschrank/blob/master/wiki/sht75_board_front.jpg" alt="SHT75 mit abgestecktem Board" width="100">
+<img src="https://github.com/Tronje-the-Falconer/Reifeschrank/blob/wiki/wiki/sensor_board_rueckseite.jpg" alt="Board Rückseite" width="100">
+<img src="https://github.com/Tronje-the-Falconer/Reifeschrank/blob/wiki/wiki/sht75_auf_board.jpg" alt="SHT75 auf  Board gesteckt" width="100">
+<img src="https://github.com/Tronje-the-Falconer/Reifeschrank/blob/wiki/wiki/sht75_board_front.jpg" alt="SHT75 mit abgestecktem Board" width="100">
 
 
 [nach oben](#inhalt)
