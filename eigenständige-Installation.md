@@ -39,7 +39,7 @@ Danach wird das USB Netzteil an den Strom angeschlossen.
 
 Der Raspberry Pi startet nun und auf dem Monitor sollte der Vorgang sichtbar sein.
 
-Einloggen mit (Achtung! Tastatur noch falsch konfiguriert [z=y]):
+Einloggen mit (**!!!!Achtung Tastatur noch falsch konfiguriert [z=y]!!!!**):
 
 > Benutzername: pi
 
@@ -154,9 +154,9 @@ Zum Schreiben des WLAN Keys sind höhere Rechte notwendig (root)
 
 Nun geben wir folgendes ein und passen die ESSID und die PASSPHRASE für unser WLAN an.
 
-**ACHTUNG bei Leerzeichen muss die ESSID und/oder die Passphrase maskiert werden.**
+**!!!!ACHTUNG bei Leerzeichen muss die ESSID und/oder die Passphrase maskiert werden.**
 
-**(Bsp. "MEINE ESSID mit Leerzeichen" "Mein Passwort mit Leerzeichen"**
+**(Bsp. "MEINE ESSID mit Leerzeichen" "Mein Passwort mit Leerzeichen"!!!!**
 
 
     wpa_passphrase ESSID PASSPHRASE >> /etc/wpa_supplicant/wpa_supplicant.conf
