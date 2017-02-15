@@ -1,6 +1,31 @@
+Vorraussetzungen:
 - Virtuelle oder native Linux Maschine
 - GParted, fdisk und truncate
 
+## Vor Image erzeugen
+
+Bevor das Image erzeugt wird, muss das [setup_reifeschrank.sh](https://github.com/Tronje-the-Falconer/Reifeschrank/tree/wiki/noobimage) in  /etc/init.d abgelegt werden.
+
+Die [setup.txt](https://github.com/Tronje-the-Falconer/Reifeschrank/tree/wiki/noobimage) wird in /boot abgelegt.
+
+Diese muss der User vor dem Starten editieren!
+
+Standardmäßig sind die User wie folgt:
+
+    pi=raspberry
+    root=raspberry
+    settings.php
+        reifeschrank=raspberry
+
+## Image erzeugen
+
+Jetzt kann mittels WIN32 Manager das Image der SD gezogen werden und auf einen USB-Stick kopiert werden.
+
+Wir wechseln nun auf die virtuelle Maschine
+
+## virtuelle Maschine
+
+bei der virtuellen Maschine muss das USB Laufwerk mit dem Image freigegeben werden
 
 ## Loop Laufwerk anlegen
 
