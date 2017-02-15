@@ -402,9 +402,9 @@ ein
 
 Und speichern mittels _STRG+O_ und beenden mit _STRG+X_
 
-Als nächstes setzen wir das Passwort für die Settingsseite:
+Als nächstes setzen wir das PASSWORT für die Settingsseite:
 
-    sudo htpasswd -b /var/htpasswd reifeschrank _NEUESPASSWORT_
+    sudo htpasswd -b /var/htpasswd reifeschrank PASSWORT
 
 Die Dateien aus dem www-Ordner kopieren wir nach /var/www/
 
