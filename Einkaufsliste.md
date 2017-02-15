@@ -3,6 +3,8 @@ Hier eine Einkaufsliste für den Reifeschrank. Dies sind nur Vorschläge und kö
 * Kühlschrank
 * [Raspberry Pi 2 ](https://www.voelkner.de/products/776427/Raspberry-Pi-2-Model-B-1-GB-ohne-Betriebssystem.html?frm=ffs__Raspberry)
 oder [Pi zero](http://www.whereismypizero.com/) oder Pi B oder Pi 3B
+* [Relaisboard](https://www.amazon.de/tinxi-Optokoppler-passend-Arduino-Raspberry/dp/B01C2IN2U2/ref=sr_1_1?ie=UTF8&qid=1487192852&sr=8-1&keywords=raspberry+relais)
+* [Jumperkabel](https://www.amazon.de/Aukru-jumper-wire-Steckbr%C3%BCcken-Drahtbr%C3%BCcken/dp/B00MWMEIF2/ref=sr_1_1?ie=UTF8&qid=1487192917&sr=8-1&keywords=jumper+kabel)
 
 Be und Entlüftung
 * [Wand- und Deckenlüfter 100mm](https://www.voelkner.de/products/98640/Wand-und-Deckenluefter-Eco-Matic-100mm.html)
