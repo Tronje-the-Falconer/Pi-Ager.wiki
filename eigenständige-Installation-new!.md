@@ -402,6 +402,10 @@ ein
 
 Und speichern mittels _STRG+O_ und beenden mit _STRG+X_
 
+Als nächstes setzen wir das Passwort für die Settingsseite:
+
+    sudo htpasswd -b /var/htpasswd reifeschrank _NEUESPASSWORT_
+
 Die Dateien aus dem www-Ordner kopieren wir nach /var/www/
 
 Jetzt müssen wir noch ein paar Schreibrechte über Putty auf bestimmten Dateien vergeben:
