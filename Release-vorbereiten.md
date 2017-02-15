@@ -4,10 +4,10 @@ Vorraussetzungen:
 
 ## Vor Image erzeugen
 
-Bevor das Image erzeugt wird, muss das [setup_reifeschrank](https://github.com/Tronje-the-Falconer/Reifeschrank/tree/wiki/noobimage) in  /etc/init.d/ abgelegt und berechtigt
+Bevor das Image erzeugt wird, muss das [setup_reifeschrank](https://github.com/Tronje-the-Falconer/Reifeschrank/tree/wiki/noobimage) in  /etc/init.d/ abgelegt und ausführbar gemacht
 
 
-    sudo chmod 755 /etc/init.d/setup_reifeschrank.sh
+    sudo chmod 755 /etc/init.d/setup_reifeschrank
 
 und für den nächsten Start eingetragen werden. ([siehe hier](https://wiki.ubuntuusers.de/SysVinit/))
 
