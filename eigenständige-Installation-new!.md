@@ -33,7 +33,7 @@ und starten den Schreibvorgang mit einem Klick auf [_Write_] --> ACHTUNG nicht d
 
 Wenn der Vorgang abgeschlossen ist, werfen wir die Speicherkarte in Windows aus.
 
-Die Speicherkarte stecken wir in den Raspberry PI und schließen eine USB Tastatur, einen HDMI Monitor (Fernseher) und ein mind. 1A starkes Micro USB Netzteil an. Sofern der Raspberry PI einen Netzwerkanschluss hat, schließen wir zudem ein Netzwerk-Kabel an. 
+Die Speicherkarte stecken wir in den Raspberry PI und schließen eine USB Tastatur, einen HDMI Monitor (Fernseher) und ein mind. 1A starkes Micro USB Netzteil an. Sofern der Raspberry PI einen Ethernetanschluss hat, schließen wir zudem ein Netzwerk-Kabel an. 
 
 Danach wird das USB Netzteil an den Strom angeschlossen.
 
@@ -49,10 +49,10 @@ Danach führen wir den Assistenten aus
 
     sudo raspi-config (Achtung! Tastatur noch falsch konfiguriert [-=ß])
 
-und richten folgende Einstellungen ein:
+und richten folgende Einstellungen ein (die einzelnen Punkt können ggf. unter anderen Nummern stehen):
 
     7 Advanced Options
-        A0 Update
+        A0 Update (sofern wir keinen Ethernetanschluss zur Verfügung haben, fällt dieser Punkt weg bzw. kann zu einem späteren Zeitpunkt nachgeholt werden)
     1 Expand Filesystem
     2 Change User Password
     4 Internationalisation Options
@@ -75,7 +75,9 @@ Sollte die Frage nicht gestellt werden müssen wir den Raspberry manuell starten
     sudo sync
     sudo reboot
 
-Ab jetzt ist es Möglich auch mittels PC und Zusatzprogramm wie z.B. [Putty](http://www.putty.org/) auf den Raspberry PI zuzugreifen. Dafür müssen wir in unserem Router nachsehen, welche IP vergeben wurde. Mitels dieser können wir uns dann per Putty verbinden. Der Port ist 22
+Sofern kein Ethernetanschluss gegeben ist, aber ein WLAN-Stick zur Verfügung steht, sollte jetzt Punkt [WiFi-Verbindung](#wifi-verbindung) vorgeszogen werden.
+
+Ab jetzt ist es möglich auch mittels PC und Zusatzprogramm wie z.B. [Putty](http://www.putty.org/) auf den Raspberry PI zuzugreifen. Dafür müssen wir in unserem Router nachsehen, welche IP vergeben wurde. Mitels dieser können wir uns dann per Putty verbinden. Der Port ist 22
 
 Sobald wir uns wieder eingeloggt haben, machen wir ein Update (Sofern kein LAN-Kabel angeschlossen ist, oder kann (Bsp.Rapberry PI zero zuerst die Anleitung [WiFi-Verbindung](#wifi-verbindung) weiter unten befolgen!)
 
@@ -85,7 +87,7 @@ Jetzt aktivieren wir den "root" User:
 
     sudo passwd
 
-Und falls wir uns mittels SSH als root einloggen wollt dann müssen wir die config noch anpassen:
+Und falls wir uns mittels SSH als root einloggen wollen, dann müssen wir die config noch anpassen:
 
     sudo nano /etc/ssh/sshd_config
 
@@ -126,7 +128,7 @@ Es sollte dann in etwa dieses angezeigt werden:
     Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
     Bus 001 Device 003: ID 0424:ec00 Standard Microsystems Corp.
     Bus 001 Device 004: ID 046a:0023 Cherry GmbH CyMotion Master Linux Keyboard
-    Bus 001 Device 005: ID 0bda:8176 Realtek Semiconductor Corp. RTL8188CUS 802.11n WLAN Adapter
+    Bus 001 Device 005: ID 0bda:8176 Realtek Semiconductor Corp. RTL8188CUS 802.11n WLAN Adapter (o.ä.)
 
 Danach testen wir ob der Stick auch als USB-WIFI-Stick erkannt wurde:
 
@@ -152,13 +154,13 @@ Zum Schreiben des WLAN Keys sind höhere Rechte notwendig (root)
 
     sudo su -
 
-Nun geben wir folgendes ein und passen die ESSID und die PASSPHRASE für unser WLAN an
+Nun geben wir folgendes ein und passen die ESSID und die PASSPHRASE für unser WLAN an. Damit auch Leerzeichen in der ESSID oder Passwort erkannt werden, müssen diese mit " maskiert werden. (bsp. "MEINE ESSID MIT LEERZEICHEN" "MEINE PASSPHRASE MIT LEERZEICHEN")
 
-    wpa_passphrase ESSID PASSPHRASE >> /etc/wpa_supplicant/wpa_supplicant.conf
+    wpa_passphrase "ESSID" "PASSPHRASE" >> /etc/wpa_supplicant/wpa_supplicant.conf
 
 mit [_STRG_] + [_D_] kehren wir wieder zum Benutzer PI zurück. Nun können wir uns ansehen, ob das WLan auch eingetragen wurde :
 
-    sudo cat /etc/wpa_supplicant/wpa_supplicant.conf
+    sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
 
 Ergebnis in etwa so:
 
@@ -170,17 +172,12 @@ Ergebnis in etwa so:
             psk=lksdfj09o4pokpofdgkpß0jppkspdfkpsß09i4popok
     }
 
+Sofern in der Datei Konfigurationen stehen, die sicher nicht benötigt werden, können wir diese herauslöschen und mittels "_STRG+o_", "_RETURN_" und schließen mit "_STRG+x_"
+
 Nun aktivieren wir die WLAN-Konfiguration und sehen, ob es geklappt hat:
 
     sudo ifdown wlan0
     sudo ifup wlan0
-
-Ergebnis:
-
-    ioctl[SIOCSIWAP]: Operation not permitted
-    ioctl[SIOCSIWENCODEEXT]: Invalid argument
-    ioctl[SIOCSIWENCODEEXT]: Invalid argument
-
 
 Eingabe
 
@@ -232,7 +229,7 @@ Damit wir auch bei anderen Betriebsversionen die Funktionalität gegeben ist, m�
 
 sudo nano /etc/apache2/sites-available/000-default.conf
 
-und Ändern den Parameter
+und ändern den Parameter
 
     DocumentRoot /var/www/html/
 
@@ -262,9 +259,9 @@ Die Frage ob wir das wirklich wollen beantworten wir mit ja.
 
 Jetzt testen wir die Installation, indem wir uns die phpinfo anzeigen lassen. Dazu erstellen wir, wie folgt, eine Datei auf dem Server:
 
-Als erstes wechseln wir in das Verzeichnis (/var/www/html)
+Als erstes wechseln wir in das Verzeichnis /var/www
 
-    cd /var/www/html
+    cd /var/www
 
 Nun erstellen wir die Datei phpinfo.php
 
@@ -338,9 +335,13 @@ zuerst benötigen wir git um das Repository zu klonen
 
 Die Frage ob wir das wirklich wollen beantworten wir mit ja.
 
+Jetzt wechseln wir zurück in das Homeverzeichnis von pi
+
+    cd /home/pi
+
 Danach geht es mit dem Klonen weiter
 
-    git clone https://github.com/adafruit/Adafruit_Python_DHT.git
+    sudo git clone https://github.com/adafruit/Adafruit_Python_DHT.git
     cd Adafruit_Python_DHT
 
     sudo apt-get update
@@ -351,27 +352,33 @@ Die Frage ob wir das wirklich wollen beantworten wir mit ja.
     sudo python setup.py install
 
 
-damit sind unsere Installationsvorbereitungen abgeschlossen und wir können uns nun der Reifeschranksteuerung widmen
+Damit sind unsere Installationsvorbereitungen abgeschlossen und wir können uns nun der Reifeschranksteuerung widmen
 
 [nach oben](#inhalt)
 
 # Wiring Pi
 
-Nun intsallieren wir noch Wiring Pi. Dies ist ein nützliches Framework, um die GPIO Ein-und Ausgänge am Raspberry Pi zu schalten.
+Nun installieren wir noch Wiring Pi. Dies ist ein nützliches Framework, um die GPIO Ein-und Ausgänge am Raspberry Pi zu schalten.
 
-    git clone git://git.drogon.net/wiringPi
+Jetzt wechseln wir zurück in das Homeverzeichnis von pi
+
+    cd /home/pi
+
+und klonen wiringPi
+
+    sudo git clone git://git.drogon.net/wiringPi
     cd wiringPi
-    ./build
+    sudo ./build
 
 [nach oben](#inhalt)
 
 # Programm Reifeschranksteuerung
 
-Jetzt erstellen einen Ordner (RSS1.0) im Verzeichniss /opt:
+Jetzt erstellen einen Ordner (RSS) im Verzeichniss /opt:
 
     sudo mkdir /opt/RSS
 
-Wir laden nun die hier im GitHub zur Verfügung gestellten Dateien herunter und entpacken diese.
+Wir laden nun die im GitHub zur Verfügung gestellten Dateien aus dem Branch master herunter und entpacken diese.
 
 [Download](https://github.com/Tronje-the-Falconer/Reifeschrank/archive/master.zip)
 
@@ -379,9 +386,9 @@ Auf unserem PC installieren wir uns eine FTP Software (z.B. [FileZilla](https://
 
 Wir verbinden uns mit dem Benutzer root und dem dazugehörigen Passwort
 
-und kopieren dann die Dateien aus dem Verzeichnis RSS in den gleichnamigen Ordner auf dem Raspberry Pi unter /opt.
+und kopieren dann die Dateien aus dem Download-Verzeichnis RSS in das gleichnamige Verzeichnis auf dem Raspberry Pi unter /opt/RSS.
 
-danach kopieren wir aus dem Download-Verzeichnis var die Datei sudowebscript.sh in den gleichnamigen Ordner auf dem Raspberry Pi unter /var.
+danach kopieren wir aus dem Download-Verzeichnis var die Dateien sudowebscript.sh und .htpasswd in das gleichnamige Verzeichnis auf dem Raspberry Pi unter /var.
 
 Über putty müssen wir nun dieses Shellscript in /etc/sudoers eintragen, damit der www-data User (User der Website) dies ausführen darf. Da ich nano einfacher zum bearbeiten finde, setzen wir diesen zuerst als Standard-Editor
 
@@ -393,10 +400,12 @@ danach kopieren wir aus dem Download-Verzeichnis var die Datei sudowebscript.sh 
     
 und tragen dann in sudoers folgendes nach 
 
+    ...
     #User privilege specification
     root    ALL=(ALL:ALL) ALL
+    ...
 
-ein
+ein:
 
     www-data ALL=NOPASSWD:/var/sudowebscript.sh
 
@@ -406,14 +415,15 @@ Als nächstes setzen wir das PASSWORT für die Settingsseite:
 
     sudo htpasswd -b /var/htpasswd reifeschrank PASSWORT
 
-Die Dateien aus dem www-Ordner kopieren wir nach /var/www/
+Die Dateien aus dem Download-Verzeichnis www kopieren wir nach /var/www/
 
-Jetzt müssen wir noch ein paar Schreibrechte über Putty auf bestimmten Dateien vergeben:
+Jetzt müssen wir noch ein paar Schreibrechte über Putty oder über FileZilla auf bestimmten Dateien vergeben:
 
+Hier die Befehle für Putty:
     sudo chmod 666 /var/www/current.json
     sudo chmod 666 /var/www/settings.json
     sudo chmod 666 /var/www/tables.json
-    sudo chmod 666 /var/www/log.txt
+    sudo chmod 666 /var/www/logfile.txt
     sudo chmod 555 /var/sudowebscript.sh
 
 Der Benutzer 'pi' ist standardmäßig Mitglied in der Gruppe 'gpio' und hat daher Zugriff auf die virtuellen Dateien /sys/class/gpio/ ... Der Webserver läuft aber als Benutzer 'www-data' und ist nicht Mitglied in dieser speziellen Gruppe. Um das zu ändern muss man also den 'www-data' Benutzer der Gruppe 'gpio' hinzufügen und den Webserver neu starten:
@@ -423,7 +433,7 @@ Der Benutzer 'pi' ist standardmäßig Mitglied in der Gruppe 'gpio' und hat dahe
 
 jetzt fahren wir den Raspberry Pi mittels
 
-    sudo shutdown -h now
+    sudo halt
 
 herunter und ziehen den Stecker vom Netzteil.
 
