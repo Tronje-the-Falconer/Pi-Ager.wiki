@@ -1,0 +1,1 @@
+Hier steht wie man den Kühlschrank umbaut. Beispielbilder von Steinbacher
