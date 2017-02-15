@@ -4,7 +4,15 @@ Vorraussetzungen:
 
 ## Vor Image erzeugen
 
-Bevor das Image erzeugt wird, muss das [setup_reifeschrank.sh](https://github.com/Tronje-the-Falconer/Reifeschrank/tree/wiki/noobimage) in  /etc/rc.local/ abgelegt werden.
+Bevor das Image erzeugt wird, muss das [setup_reifeschrank.sh](https://github.com/Tronje-the-Falconer/Reifeschrank/tree/wiki/noobimage) in  /root/ abgelegt werden und in /etc/rc.local eingetragen werden
+
+    sudo nano /etc/rc.local
+
+und vor exit 0
+
+    /root/setup_reifeschrank.sh
+
+eintragen
 
 Die [setup.txt](https://github.com/Tronje-the-Falconer/Reifeschrank/tree/wiki/noobimage) wird in /boot/ abgelegt.
 
