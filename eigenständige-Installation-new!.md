@@ -419,6 +419,7 @@ Die Dateien aus dem Download-Verzeichnis www kopieren wir nach /var/www/
 Jetzt müssen wir noch ein paar Schreibrechte über Putty oder über FileZilla auf bestimmten Dateien vergeben:
 
 Hier die Befehle für Putty:
+
     sudo chmod 666 /var/www/current.json
     sudo chmod 666 /var/www/settings.json
     sudo chmod 666 /var/www/tables.json
