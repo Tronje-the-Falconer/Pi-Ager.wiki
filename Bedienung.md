@@ -46,3 +46,6 @@ Hier wird ein Logfile angezeigt, welches über "Daten löschen" auch bereinigt w
 
 # Changelog
 Das aktuelle Changelog zu der Installierten Version kann über klick auf die Versionsnummer unten auf jeder Website aufgerufen werden.
+
+# Grundlegende Inbetriebname und Einstellung
+Jeder Schrank ist anders und deshalb sollte vorab etwas mit den Werten, wie z.B. Ein und Auschaltwert der Kühlung, rumprobiert werden, um zu sehen wie der Schrank reagiert. Ist der Schrank dann befüllt, ändert sich das Verhalten noch einmal, da das Fleisch ausdunstet und dadurch die Luftfeuchtigkeit beeinflusst und es zusätzlich die Temperatur "speicher" und hilft dadurch die Temperatur im Schrank stabil zu halten.
