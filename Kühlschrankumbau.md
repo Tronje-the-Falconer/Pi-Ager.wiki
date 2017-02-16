@@ -58,3 +58,5 @@ Den kühlschrankeigenen Lüfter müssen wir abklemmen und ebenfalls zur Steuerun
 Angeschlossen wird der Lüfter an Relais IN4 auf dem Relaisboard, ebenso wie das Netzteil für die Zusätzlichen Lüfter.
 
 Die Zuleitung für den Kompressor des Kühlaggregates wird abgeklemmt und an Relais IN" auf dem Relaisboard angeschlossen. Hierbei ist darauf zu achten, dass das Thermostat vom Kühlschrank möglichst nicht mehr im Schaltkreislauf ist, da dies sonst die Hysterese beeinflusst wird.
+
+Das Sensorkabel verlegen wir ebenfalls durch die Rückwand und zur Steuerungseinheit. Hier schließen wir dies wie unter [Bau und Anschluss des Feuchtigkeits und Temperatursensors](https://github.com/Tronje-the-Falconer/Reifeschrank/wiki/Bau-und-Anschluss-des-Feuchtigkeits-und-Temperatursensors) beschrieben an den Raspberry Pi.
