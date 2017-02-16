@@ -422,7 +422,7 @@ Hier die Befehle für Putty:
 
     sudo chmod 666 /var/www/current.json
     sudo chmod 666 /var/www/settings.json
-    sudo chmod 666 /var/www/tables.json
+    sudo chmod 666 /var/www/tabels.json
     sudo chmod 666 /var/www/logfile.txt
     sudo chmod 555 /var/sudowebscript.sh
 
