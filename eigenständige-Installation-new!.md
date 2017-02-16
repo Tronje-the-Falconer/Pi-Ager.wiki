@@ -245,7 +245,7 @@ Dazu geben wir in unserem Browser die IP Adresse unseres Raspberry PI ein. Folge
 
 ![Apachestart](https://www.howtoforge.com/images/install-apache-with-php-and-mysql-on-debian-jessie/big/apache_default_index.png)    
 
-Zur Info: Unsere Website finden wir derzeit in folgendem Verzeichnis /var/www/html.
+Zur Info: Unsere Website finden wir derzeit in folgendem Verzeichnis /var/www/.
 
 [nach oben](#inhalt)
 
