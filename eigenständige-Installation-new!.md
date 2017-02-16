@@ -351,9 +351,6 @@ Die Frage ob wir das wirklich wollen beantworten wir mit ja.
 
     sudo python setup.py install
 
-
-Damit sind unsere Installationsvorbereitungen abgeschlossen und wir können uns nun der Reifeschranksteuerung widmen
-
 [nach oben](#inhalt)
 
 # Wiring Pi
@@ -369,6 +366,8 @@ und klonen wiringPi
     sudo git clone git://git.drogon.net/wiringPi
     cd wiringPi
     sudo ./build
+
+Damit sind unsere Installationsvorbereitungen abgeschlossen und wir können uns nun der Reifeschranksteuerung widmen
 
 [nach oben](#inhalt)
 
