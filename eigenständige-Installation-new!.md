@@ -227,7 +227,7 @@ Die Frage ob wir das wirklich wollen, beantworten wir mit ja.
 
 Damit wir auch bei anderen Betriebsversionen die Funktionalität gegeben ist, müssen wir das DocumentRoot-Verzeichnis für Apache umstellen. Standardmäßig ist der neue Pfad /var/www/html/, dies ändern wir auf /var/www/ (Früher war das so). Dazu editieren wir die Konfigurationsdatei 000-default.conf in /etc/apache2/sites-available/
 
-sudo nano /etc/apache2/sites-available/000-default.conf
+    sudo nano /etc/apache2/sites-available/000-default.conf
 
 und ändern den Parameter
 
@@ -238,6 +238,31 @@ nach
     DocumentRoot /var/www/
 
 und speichern dies mittels "_STRG+o_", "_RETURN_" und schließen mit "_STRG+x_"
+
+nun müssen wir noch aktivieren, das es .htaccess-Dateien geben darf, die Passwortauthentifizierung ermöglichen. Dazu öffnen wir die apache2.conf
+
+    sudo nano /etc/apache2/apache2.conf
+
+und ändern die Zeile
+
+    <Directory /var/www/>
+	Options Indexes FollowSymLinks
+        AllowOverride none
+	Require all granted
+    </Directory>
+
+in
+
+    <Directory /var/www/>
+	Options Indexes FollowSymLinks
+        AllowOverride AuthConfig
+	Require all granted
+    </Directory>
+
+speichern dies mittels "_STRG+o_", "_RETURN_" und schließen mit "_STRG+x_"
+und starten den Webserbver neu
+
+    sudo /etc/init.d/apache2 restartsudo /etc/init.d/apache2 restart
 
 Jetzt testen wir die Installation
 
