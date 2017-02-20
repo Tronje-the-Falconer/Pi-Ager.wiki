@@ -4,21 +4,18 @@ Vorraussetzungen:
 
 ## Vor Image erzeugen
 
-Bevor das Image erzeugt wird, muss das [setup_reifeschrank](https://github.com/Tronje-the-Falconer/Reifeschrank/tree/wiki/noobimage) in  /etc/init.d/ abgelegt und ausführbar gemacht
+Bevor das Image erzeugt wird, muss das [setup_reifeschrank.sh](https://github.com/Tronje-the-Falconer/Reifeschrank/tree/wiki/noobimage) in  /root/ abgelegt und ausführbar gemacht
 
 
-    sudo chmod 755 /etc/init.d/setup_reifeschrank
+    sudo chmod 755 /root/setup_reifeschrank.sh
 
-und für den nächsten Start eingetragen werden. ([siehe hier](https://wiki.ubuntuusers.de/SysVinit/))
+die service-Datei [setup_reifeschrank.service](https://github.com/Tronje-the-Falconer/Reifeschrank/tree/wiki/noobimage) muss in /etc/systemd/system/ abgelegt werden und für den nächsten Start eingetragen werden. 
 
-    sudo update-rc.d setup_reifeschrank defaults
-
+    sudo systemctl enable setup_reifeschrank
 
 Die [setup.txt](https://github.com/Tronje-the-Falconer/Reifeschrank/tree/wiki/noobimage) wird in /boot/ abgelegt.
 
 Diese muss der User vor dem Starten editieren!
-
-
 
 
 Standardmäßig sind die User wie folgt:
