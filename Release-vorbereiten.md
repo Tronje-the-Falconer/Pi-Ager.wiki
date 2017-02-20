@@ -23,7 +23,7 @@ Standardmäßig sind die User wie folgt:
     pi=raspberry
     root=raspberry
     settings.php
-        reifeschrank=raspberry
+    reifeschrank=raspberry
 
 ## Image erzeugen
 
