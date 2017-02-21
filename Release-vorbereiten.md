@@ -13,6 +13,10 @@ die service-Datei [setup_reifeschrank.service](https://github.com/Tronje-the-Fal
 
     sudo systemctl enable setup_reifeschrank
 
+In Datei cmdline.txt in /boot muss folgendes ergänzt werden
+
+    init=/usr/lib/raspi-config/init_resize.sh
+
 Die [setup.txt](https://github.com/Tronje-the-Falconer/Reifeschrank/tree/wiki/noobimage) wird in /boot/ abgelegt.
 
 Diese muss der User vor dem Starten editieren!
