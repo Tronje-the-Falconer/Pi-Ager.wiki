@@ -437,7 +437,7 @@ Und speichern mittels _STRG+O_ und beenden mit _STRG+X_
 
 Als nächstes setzen wir das PASSWORT für die Settingsseite:
 
-    sudo .htpasswd -b /var/.htpasswd reifeschrank PASSWORT
+    sudo htpasswd -b /var/.htpasswd reifeschrank PASSWORT
 
 Die Dateien aus dem Download-Verzeichnis www kopieren wir nach /var/www/
 
