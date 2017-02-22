@@ -10,21 +10,34 @@ Den Schreibvorgang starten wir mit einem Klick auf [Write] --> ACHTUNG nicht das
 
 Wenn der Vorgang abgeschlossen ist öffnen wir den Windows Dateiexplorer und gehen auf die die SD-Karte. Hier editieren wir die Datei setup.txt im Ordner /root mit einem texteditor. (Empfehlung [Notepad++](https://notepad-plus-plus.org), da hier Zeilenumbrüche und Dateikodierung berücksichtigt werden)
 
-und geben bei den Parametern hinter dem =-Zeichen die gewünschten Daten an:
+und geben bei den Parametern hinter dem =-Zeichen die gewünschten Daten an. (Sofern nichts angegeben wird sind die Passwörter standardmäßig raspberry) :
 
 Hostname, wie soll der RaspberryPi im Netzwerk heißen:
+
     piname=
+
 Passwort für Benutzer pi:
+
     pipass=
+
 Passwort für Benutzer root:
+
     rootpass=
+
 Passwort für Benutzer reifeschrank auf der Webiste Settings:
+
     webguipw=
+
 WLAN Netzwerkname:
+
     wlanssid=
+
 WLAN Schluessel:
+
     wlankey=
-# setup.txt nach boot loeschen(leer lassen)? Oder 1 fuer behalten 
+
+setup.txt nach boot loeschen? (leer lassen für Löschen oder 1 für Behalten
+
      keepconf=
 
 
