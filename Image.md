@@ -47,4 +47,4 @@ Jetzt stecken wir die Speicherkarte in den Raspberry PI, schließen das Netzteil
 
 Danach wird das USB Netzteil an den Strom angeschlossen.
 
-Der Raspberry Pi startet nun und nach einer weile sollte die Webiste http://IPADRESSE/index.php erreichbar sein.
+Der Raspberry Pi startet nun und nach einer Weile sollte die Webiste http://IPADRESSE/index.php erreichbar sein.
