@@ -4,7 +4,7 @@ Vorraussetzungen:
 
 ## Vor Image erzeugen
 
-Bevor das Image erzeugt wird, muss das [setup_reifeschrank.sh](https://github.com/Tronje-the-Falconer/Reifeschrank/tree/wiki/noobimage) in  /root/ abgelegt und ausführbar gemacht
+Bevor das Image erzeugt wird, muss das [setup_reifeschrank.sh](https://github.com/Tronje-the-Falconer/Reifeschrank/tree/wiki/noobimage) in  /root/ abgelegt und ausführbar gemacht werden
 
 
     sudo chmod 755 /root/setup_reifeschrank.sh
@@ -13,7 +13,7 @@ die service-Datei [setup_reifeschrank.service](https://github.com/Tronje-the-Fal
 
     sudo systemctl enable setup_reifeschrank
 
-In Datei cmdline.txt in /boot muss folgendes ergänzt werden
+In Datei cmdline.txt in /boot muss folgendes am Ende ergänzt werden
 
     quiet init=/usr/lib/raspi-config/init_resize.sh
 
@@ -31,7 +31,7 @@ Standardmäßig sind die User wie folgt:
 
 ## Image erzeugen
 
-Jetzt kann mittels WIN32 Manager das Image der SD gezogen werden und auf einen USB-Stick kopiert werden.
+Jetzt kann mittels WIN32 Manager das Image der SD-Karte gezogen werden und auf einen USB-Stick kopiert werden.
 
 Wir wechseln nun auf die virtuelle Maschine
 
@@ -97,7 +97,7 @@ Hier sieht man folgendes:
 
 Zwei Dinge sind in der Ausgabe zu beachten:
 
-* Die partition endet bei Block 9181183 (Zu sehen bei End)
+* Die Partition endet bei Block 9181183 (Zu sehen bei End)
 * Die block-size ist 512 bytes (zu sehen an den Sektoren von 1 * 512)
 
 Jetzt werden die Blöcke nach dem belegten Bereich entfernt
