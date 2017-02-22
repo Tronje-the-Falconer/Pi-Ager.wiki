@@ -36,7 +36,7 @@ WLAN Schluessel:
 
     wlankey=
 
-setup.txt nach boot loeschen? (leer lassen für Löschen oder 1 für Behalten
+setup.txt nach boot loeschen? leer lassen für Löschen oder 1 für Behalten
 
      keepconf=
 
