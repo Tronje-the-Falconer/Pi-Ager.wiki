@@ -1,6 +1,6 @@
 Das Image müssen wir unter [Releases](https://github.com/Tronje-the-Falconer/Reifeschrank/releases) downloaden und auf die SD-Karte schreiben. Dafür laden wir uns das Programm [Win 32 Disk Imager von Sourceforge](http://sourceforge.net/projects/win32diskimager/) herunter und installieren dieses.
 
-Jetzt legen wir eine mind. eine 2GB SD-Karte in einen Kartenleser ein und wartet bis Windows diese erkannt hat.
+Jetzt legen wir eine mind. 2GB große SD-Karte in einen Kartenleser ein und wartet bis Windows diese erkannt hat.
  
 Danach starten wir den »Win32DiskImager.exe« und wählen das Image [Image File] und den Laufwerksbuchstaben [Device] der Speicherkarte aus.
  
@@ -43,7 +43,7 @@ setup.txt nach boot loeschen? leer lassen für Löschen oder 1 für Behalten
 
 Die Änderungen speichern wir und werfen die Speicherkarte in Windows aus.
 
-Jetzt stecken wir die Speicherkarte in den Raspberry PI und schließen das Netzteil, den USB-WLan-Stick, den Sensor und das Relaisboard an.
+Jetzt stecken wir die Speicherkarte in den Raspberry PI, schließen das Netzteil, den USB-WLan-Stick, den Sensor und das Relaisboard an.
 
 Danach wird das USB Netzteil an den Strom angeschlossen.
 
