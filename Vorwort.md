@@ -11,13 +11,13 @@ Die folgende Anleitung gilt nur für die Steuerung selbst, auf Arbeiten am Strom
 <table>
     <tr>
         <td>
-            <img src="https://github.com/Tronje-the-Falconer/Reifeschrank/blob/wiki/wiki/tronje.gif" alt="">
+            <img src="https://github.com/Tronje-the-Falconer/Reifeschrank/blob/resources/wiki/tronje.gif" alt="">
         </td>
         <td>
-            <img src="https://github.com/Tronje-the-Falconer/Reifeschrank/blob/wiki/wiki/steini.gif" alt="">
+            <img src="https://github.com/Tronje-the-Falconer/Reifeschrank/blob/resources/wiki/steini.gif" alt="">
         </td>
         <td>
-            <img src="https://github.com/Tronje-the-Falconer/Reifeschrank/blob/wiki/wiki/hama.gif" alt="">
+            <img src="https://github.com/Tronje-the-Falconer/Reifeschrank/blob/resources/wiki/hama.gif" alt="">
         </td>
     </tr>
     <tr>
