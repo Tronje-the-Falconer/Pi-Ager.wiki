@@ -5,10 +5,13 @@
 * [Softwarepakete](#softwarepakete)
     * [lighttpd](#lighttpd)
     * [PHP 5](#php-5)
-    * [RRD-Tool](#rrd-tool)
+    * [Python3](#python-3)
     * [pip](#pip)
-    * [Sht-Sensor](#sht-sensor)
-    * [Adafruit_DHT](#adafruit_dht)
+    * [git](#git)
+    * [RRD-Tool](#rrd-tool)
+    * [simple json](#simple-json)
+    * [Sht-Sensor](#sht-sensoren)
+    * [DHT-Sensor](#dht-sensoren)
     * [Wiring Pi](#wiring-pi)
 * [Programm Reifeschranksteuerung](#programm-reifeschranksteuerung)
 
@@ -214,13 +217,13 @@ Wenn wir eine IP aus eurem DHCP Bereich seht, haben wir es geschafft und können
 
 # Softwarepakete
 
-## lighttpd installieren (Web Server)
+## lighttpd
 Zuerst aktualisieren wir die Pakete:
 
     sudo apt-get update
     sudo apt-get upgrade
     
-Jetzt installieren wir lighttpd
+Jetzt installieren wir den webserver lighttpd
 
     sudo apt-get install lighttpd
 
@@ -370,7 +373,7 @@ Die Frage ob wir das wirklich wollen, beantworten wir mit ja.
 [nach oben](#inhalt)
 
 
-## pip für python3
+## pip
 
 Danach folgt pip, mit dem Python-Module installiert werden können
 
@@ -416,7 +419,7 @@ Jetzt installieren wir Simple Json, um mit Json-Dateien einfach zu arbeiten
 
 [nach oben](#inhalt)
 
-## sht
+## sht-sensoren
 
 Unterstützung für SHT-Sensor
 
@@ -424,7 +427,7 @@ Unterstützung für SHT-Sensor
 
 [nach oben](#inhalt)
 
-## DHT
+## DHT-sensoren
 
 Jetzt installieren wir noch die Unterstützung für die DHT-Sensoren
 
@@ -437,7 +440,7 @@ und wechseln zurück in das home-Verzeichnis
 
     cd ..
 
-##wiringpi
+## wiringpi
 
 Nun installieren wir noch Wiring Pi. Dies ist ein nützliches Framework, um die GPIO Ein-und Ausgänge am Raspberry Pi zu schalten.
 
