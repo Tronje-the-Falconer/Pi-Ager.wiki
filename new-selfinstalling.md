@@ -215,7 +215,7 @@ Wenn wir eine IP aus eurem DHCP Bereich seht, haben wir es geschafft und können
 # Softwarepakete
 
 ## lighttpd installieren (Web Server)
-Zuerst aktlualisieren wir die Pakete:
+Zuerst aktualisieren wir die Pakete:
 
     sudo apt-get update
     sudo apt-get upgrade
