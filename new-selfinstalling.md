@@ -12,7 +12,7 @@
     * [simple json](#simple-json)
     * [Sht-Sensor](#sht-sensoren)
     * [DHT-Sensor](#dht-sensoren)
-    * [Wiring Pi](#wiring-pi)
+    * [Wiring Pi](#wiringpi)
 * [Programm Reifeschranksteuerung](#programm-reifeschranksteuerung)
 
 
@@ -439,6 +439,8 @@ Jetzt installieren wir noch die Unterstützung für die DHT-Sensoren
 und wechseln zurück in das home-Verzeichnis
 
     cd ..
+
+[nach oben](#inhalt)
 
 ## wiringpi
 
