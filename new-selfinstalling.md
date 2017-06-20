@@ -23,9 +23,9 @@ Dafür laden wir uns das Programm [Win 32 Disk Imager von Sourceforge](http://so
 
 Entpacken beide Downloads
 
-Legen mind. eine 8GB SD Karte in einen Kartenleser ein und wartet bis Windows diese erkannt hat.
+Legen mind. eine 8GB SD Karte in einen Kartenleser ein und warten bis Windows diese erkannt hat.
 
-Danach starten wir den »Win32DiskImager.exe« und wählen das Image [_Image File_] und den Laufwerksbuchstaben [_Device_] der Speicherkarte aus
+Danach starten wir den »Win32DiskImager.exe«, wählen das Image [_Image File_] und den Laufwerksbuchstaben [_Device_] der Speicherkarte aus
 
 ![Win32DiskManager GUI](https://sourceforge.net/p/win32diskimager/screenshot/win32-imagewriter.png)
 
@@ -64,7 +64,7 @@ und richten folgende Einstellungen ein (die einzelnen Punkt können ggf. unter a
         P2 SSH »enable«
         P6 Serial »disable« (Also auf NEIN klicken!!)
     9 Advanced Options
-        A2 Hostname ändern auf z.B. »rpi-Reifeschrank«
+        A2 Hostname ändern auf z.B. »rpi-Pi-Ager«
         A3 Memory Split auf »8« damit mehr RAM für die Ausführung der Dienste zur Verfügung steht
     Finish
 
@@ -75,11 +75,11 @@ Sollte die Frage nicht gestellt werden müssen wir den Raspberry manuell starten
     sudo sync
     sudo reboot
 
-Sofern kein Ethernetanschluss gegeben ist, aber ein WLAN-Stick zur Verfügung steht, sollte jetzt Punkt [WiFi-Verbindung](#wifi-verbindung) vorgeszogen werden.
+Sofern kein Ethernetanschluss gegeben ist, aber ein WLAN-Stick zur Verfügung steht oder es sich um einen Raspberry PI Zero W handelt, sollte jetzt Punkt [WiFi-Verbindung](#wifi-verbindung) vorgezogen werden.
 
-Ab jetzt ist es möglich auch mittels PC und Zusatzprogramm wie z.B. [Putty](http://www.putty.org/) auf den Raspberry PI zuzugreifen. Dafür müssen wir in unserem Router nachsehen, welche IP vergeben wurde. Mitels dieser können wir uns dann per Putty verbinden. Der Port ist 22
+Ab jetzt ist es möglich auch mittels PC und Zusatzprogramm wie z.B. [Putty](http://www.putty.org/) auf den Raspberry PI zuzugreifen. Dafür müssen wir in unserem Router nachsehen, welche IP vergeben wurde. Mittels dieser können wir uns dann per Putty verbinden. Der Port ist 22
 
-Sobald wir uns wieder eingeloggt haben, machen wir ein Update (Sofern kein LAN-Kabel angeschlossen ist, oder kann (Bsp.Rapberry PI zero zuerst die Anleitung [WiFi-Verbindung](#wifi-verbindung) weiter unten befolgen!)
+Sobald wir uns wieder eingeloggt haben, machen wir ein Update (Sofern kein LAN-Kabel angeschlossen ist, oder kann (Bsp. Rapberry PI Zero zuerst die Anleitung [WiFi-Verbindung](#wifi-verbindung) weiter unten befolgen!)
 
     sudo apt-get update && sudo apt-get upgrade -y && sudo apt-get dist-upgrade
 
@@ -87,7 +87,7 @@ Jetzt aktivieren wir den "root" User:
 
     sudo passwd
 
-Und falls wir uns mittels SSH als root einloggen wollen, dann müssen wir die config noch anpassen:
+Und falls wir uns mittels SSH als root einloggen wollen, müssen wir die config noch anpassen:
 
     sudo nano /etc/ssh/sshd_config
 
@@ -118,7 +118,7 @@ Einmal noch neu starten
 
 Den USB-WIFI-Stick nur anstecken, wenn der PI ausgeschaltet ist oder wir einen aktiven USB HUB verwenden --> sonst startet der Raspberry PI durch den Spannungseinbruch unschön von selbst...
 
-Wenn der USB-WIFI-Stick angesteckt und der PI hochgefahren ist, geben wir folgendes ein um zu sehen, ob er als USB-Device  erkannt wurde:
+Wenn der USB-WIFI-Stick angesteckt und der PI hochgefahren ist oder es sich um einen Raspberry PI Zero W handelt, geben wir folgendes ein um zu sehen, ob er als USB-Device  erkannt wurde:
 
     lsusb
 
@@ -214,18 +214,26 @@ Wenn wir eine IP aus eurem DHCP Bereich seht, haben wir es geschafft und können
 
 # Softwarepakete
 
-## Apache Server
-Zuerst aklualisieren wir die Pakete, da ohne dem die Installation fehlschlagen wird.
+## lighttpd installieren (Web Server)
+Zuerst aktlualisieren wir die Pakete:
 
     sudo apt-get update
+    sudo apt-get upgrade
     
-Jetzt installieren wir Apache
+Jetzt installieren wir lighttpd
 
-    sudo apt-get install apache2
+    sudo apt-get install lighttpd
 
 Die Frage ob wir das wirklich wollen, beantworten wir mit ja.
 
-Damit wir auch bei anderen Betriebsversionen die Funktionalität gegeben ist, müssen wir das DocumentRoot-Verzeichnis für Apache umstellen. Standardmäßig ist der neue Pfad /var/www/html/, dies ändern wir auf /var/www/ (Früher war das so). Dazu editieren wir die Konfigurationsdatei 000-default.conf in /etc/apache2/sites-available/
+Nach der Installation wird der Dienst automatisch gestartet. Dies können wir überprüfen:
+
+    sudo systemctl status lighttpd
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+Damit wir auch bei anderen Betriebsversionen die Funktionalität gegeben ist, müssen wir das DocumentRoot-Verzeichnis für den Webserver umstellen. Standardmäßig ist der neue Pfad /var/www/html/, dies ändern wir auf /var/www/ (Früher war das so). Dazu editieren wir die Konfigurationsdatei  000-default.conf in /etc/apache2/sites-available/
 
     sudo nano /etc/apache2/sites-available/000-default.conf
 
@@ -264,48 +272,93 @@ und starten den Webserbver neu
 
     sudo /etc/init.d/apache2 restartsudo /etc/init.d/apache2 restart
 
-Jetzt testen wir die Installation
+Damit wir Dateien im Webserververzeichnis ablegen kann, müssen wir noch einige Rechte setzen.
 
-Dazu geben wir in unserem Browser die IP Adresse unseres Raspberry PI ein. Folgendes solltet wir sehen:
+    sudo groupadd www-data
+    sudo usermod -G www-data -a pi
+    sudo chown -R www-data:www-data /var/www
+    sudo chmod -R 775 /var/www
 
-![Apachestart](https://www.howtoforge.com/images/install-apache-with-php-and-mysql-on-debian-jessie/big/apache_default_index.png)    
+Und der Dienst neu gestartet werden
 
-Zur Info: Unsere Website finden wir derzeit in folgendem Verzeichnis /var/www/.
+    sudo service lighttpd force-reload
+
+Zum Test erzeugen wir eine html-Seite im Webverzeichnis:
+
+    nano /var/www/html/test.html
+
+mit dem Inhalt
+
+    <html>
+    <head><title>Test-Seite</title></head>
+    <body>
+    <h1>Das ist eine Test-Seite.</h1>
+    </body>
+    </html>
+
+speichern dies mittels "_STRG+o_", "_RETURN_" und schließen mit "_STRG+x_" und testen jetzt die Installation
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+Dazu geben wir in unserem Browser die IP Adresse unseres Raspberry PI gefolgt vom /test.html (http://{IP-Adresse_des_Raspberry_Pi}/test.html) ein und sollten die Website sehen.
 
 [nach oben](#inhalt)
 
-## PHP 5
+## PHP 5 
 
-Jetzt installieren wir PHP5
+Jetzt installieren wir PHP5 unterstützung für lighttpd
 
-    sudo apt-get install php5
+    sudo apt-get update
+    sudo apt-get install php5-common php5-cgi php5
 
 Die Frage ob wir das wirklich wollen beantworten wir mit ja.
 
-Jetzt testen wir die Installation, indem wir uns die phpinfo anzeigen lassen. Dazu erstellen wir, wie folgt, eine Datei auf dem Server:
+Nach der Installtion von PHP5 müssen wir das FastCGI-Modul für PHP aktivieren und die ighttpd-Konfiguration neu laden.
 
-Als erstes wechseln wir in das Verzeichnis /var/www
+    sudo lighty-enable-mod fastcgi
+    sudo lighty-enable-mod fastcgi-php
+    sudo service lighttpd force-reload
 
-    cd /var/www
+Jetzt erzeugen wir zum Test eine phpinfo.php im Webverzeichnis
 
-Nun erstellen wir die Datei phpinfo.php
+    nano /var/www/phpinfo.php
 
-    sudo nano phpinfo.php
+Inhalt:
 
-Mit dem Nano Editor schreiben wir nun folgenden Text in die Datei 
+    <?php phpinfo(); ?>
 
-    <?php
-    phpinfo();
-    ?>
+speichern dies mittels "_STRG+o_", "_RETURN_" und schließen mit "_STRG+x_" und testen jetzt die Installation.
 
-und speichern dies mittels "_STRG+o_", "_RETURN_" und schließen mit "_STRG+x_"
+Dazu geben wir in unserem Browser die IP Adresse unseres Raspberry PI gefolgt vom /test.html (http://{IP-Adresse_des_Raspberry_Pi}/phpinfo.php) ein und sollten eine Info-Website zu PHP sehen.
 
-Jetzt geben wir in unserem Browser die IP Adresse + /phpinfo.php ein.
+Jetzt beschleunigen wir das ganze System noch ein wenig, in dem wir das Caching aktivieren.
 
-und sehen in etwa dies:
-![phpinfo](http://www.php-kurs.com/bilder/phpinfo-localhost.png)
+    sudo apt-get update
+    sudo apt-get install php-apc
 
-Somit ist PHP erfolgreich auf unserem Raspberry PI installiert
+Dann müssen wir noch einige Einstellungen am APC Cache vornehmen. Dazu öffnet man die APC-Konfigurationsdatei
+
+    sudo nano /etc/php5/mods-available/apcu.ini
+
+und nehmen folgende Änderungen vor:
+
+    extension=apcu.so
+    apc.enabled=1
+    apc.file_update_protection=2
+    apc.optimization=0
+    apc.shm_size=32M
+    apc.include_once_override=0
+    apc.shm_segments=1
+    apc.gc_ttl=7200
+    apc.ttl=7200
+    apc.num_files_hint=1024
+    apc.enable_cli=0
+
+speichern dies mittels "_STRG+o_", "_RETURN_" und schließen mit "_STRG+x_" und testen jetzt die Installation.
+
+Zur Übernahme der Änderungen müssen wir die Konfiguration des Webservers neu laden.
+
+    sudo service lighttpd force-reload
 
 [nach oben](#inhalt)
 
