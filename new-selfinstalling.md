@@ -3,7 +3,7 @@
 * [Betriebssystem RASPBIAN JESSIE LITE](#betriebssystem-raspian-jessie-lite)
 * [WiFi-Verbindung](#wifi-verbindung)
 * [Softwarepakete](#softwarepakete)
-    * [Apache Server](#apache-server)
+    * [lighttpd](#lighttpd)
     * [PHP 5](#php-5)
     * [RRD-Tool](#rrd-tool)
     * [pip](#pip)
