@@ -502,7 +502,7 @@ Hier die Befehle für Putty:
 
     sudo chmod 666 /var/www/config/current.json
     sudo chmod 666 /var/www/config/settings.json
-    sudo chmod 666 /var/www/config/settings.json
+    sudo chmod 666 /var/www/config/config.json
     sudo chmod 666 /var/www/config/tables.json
     sudo chmod 666 /var/www/logs/logfile.txt
     sudo chmod 555 /var/sudowebscript.sh
