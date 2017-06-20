@@ -54,21 +54,20 @@ Danach führen wir den Assistenten aus
 
 und richten folgende Einstellungen ein (die einzelnen Punkt können ggf. unter anderen Nummern stehen):
 
+    8 Update (sofern wir keinen Ethernetanschluss zur Verfügung haben, fällt dieser Punkt weg bzw. kann zu einem späteren Zeitpunkt nachgeholt werden)
     7 Advanced Options
-        A0 Update (sofern wir keinen Ethernetanschluss zur Verfügung haben, fällt dieser Punkt weg bzw. kann zu einem späteren Zeitpunkt nachgeholt werden)
-    1 Expand Filesystem
-    2 Change User Password
+        A1 Expand Filesystem
+        A3 Memory Split auf »8« damit mehr RAM für die Ausführung der Dienste zur Verfügung steht
+    1 Change User Password for User pi
+    2 Hostname ändern auf z.B. »rpi-Pi-Ager«
     4 Internationalisation Options
         I1 Standard Locale »de_DE.UTF-8 UTF-8« hinzufügen und als Standard auswählen
         I2 Als Zeitzone »Europe / Berlin« auswählen
-        I3 Als Tastatur "Generic 105-key (Intel) PC" bestätigen und als Sprache "other" / "German" auswählen, alle anderen Optionen auf Standardwerten belassen
-        I4 DE als WiFi auswählen
+        I3 Als Tastatur "Generic 105-key (Intel) PC" bestätigen und als Sprache "other" / "German" auswählen, alle anderen Optionen auf Standardwerten belassen   
+        I4 DE als WiFi auswählen 
     5 Interface Options
         P2 SSH »enable«
         P6 Serial »disable« (Also auf NEIN klicken!!)
-    9 Advanced Options
-        A2 Hostname ändern auf z.B. »rpi-Pi-Ager«
-        A3 Memory Split auf »8« damit mehr RAM für die Ausführung der Dienste zur Verfügung steht
     Finish
 
 Danach sollten wir gefragt werden, ob wir neu starten wollen. Dies beantworten wir mit Ja.
