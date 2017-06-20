@@ -500,10 +500,11 @@ Jetzt müssen wir noch ein paar Schreibrechte über Putty oder über FileZilla a
 
 Hier die Befehle für Putty:
 
-    sudo chmod 666 /var/www/current.json
-    sudo chmod 666 /var/www/settings.json
-    sudo chmod 666 /var/www/tables.json
-    sudo chmod 666 /var/www/logfile.txt
+    sudo chmod 666 /var/www/config/current.json
+    sudo chmod 666 /var/www/config/settings.json
+    sudo chmod 666 /var/www/config/settings.json
+    sudo chmod 666 /var/www/config/tables.json
+    sudo chmod 666 /var/www/logs/logfile.txt
     sudo chmod 555 /var/sudowebscript.sh
 
 Der Benutzer 'pi' ist standardmäßig Mitglied in der Gruppe 'gpio' und hat daher Zugriff auf die virtuellen Dateien /sys/class/gpio/ ... Der Webserver läuft aber als Benutzer 'www-data' und ist nicht Mitglied in dieser speziellen Gruppe. Um das zu ändern muss man also den 'www-data' Benutzer der Gruppe 'gpio' hinzufügen und den Webserver neu starten:
