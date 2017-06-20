@@ -230,24 +230,48 @@ Nach der Installation wird der Dienst automatisch gestartet. Dies können wir ü
 
     sudo systemctl status lighttpd
 
-
-!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
 Damit wir auch bei anderen Betriebsversionen die Funktionalität gegeben ist, müssen wir das DocumentRoot-Verzeichnis für den Webserver umstellen. Standardmäßig ist der neue Pfad /var/www/html/, dies ändern wir auf /var/www/ (Früher war das so). Dazu editieren wir die Konfigurationsdatei  000-default.conf in /etc/apache2/sites-available/
 
-    sudo nano /etc/apache2/sites-available/000-default.conf
+    sudo nano /etc/lighttpd/lighttpd.conf
 
 und ändern den Parameter
 
-    DocumentRoot /var/www/html/
+    server.document-root = "/var/www/html/"
 
 nach 
 
-    DocumentRoot /var/www/
+    server.document-root = "/var/www/"
 
 und speichern dies mittels "_STRG+o_", "_RETURN_" und schließen mit "_STRG+x_"
 
-nun müssen wir noch aktivieren, das es .htaccess-Dateien geben darf, die Passwortauthentifizierung ermöglichen. Dazu öffnen wir die apache2.conf
+Damit wir Dateien im Webserververzeichnis ablegen kann, müssen wir noch einige Rechte setzen.
+
+    sudo groupadd www-data
+    sudo usermod -G www-data -a pi
+    sudo chown -R www-data:www-data /var/www
+    sudo chmod -R 775 /var/www
+
+Zum Test erzeugen wir eine html-Seite im Webverzeichnis:
+
+    sudo nano /var/www/test.html
+
+mit dem Inhalt
+
+    <html>
+    <head><title>Test-Seite</title></head>
+    <body>
+    <h1>Das ist eine Test-Seite.</h1>
+    </body>
+    </html>
+
+speichern dies mittels "_STRG+o_", "_RETURN_" und schließen mit "_STRG+x_" und testen jetzt die Installation
+
+Dazu geben wir in unserem Browser die IP Adresse unseres Raspberry PI gefolgt vom /test.html (http://{IP-Adresse_des_Raspberry_Pi}/test.html) ein und sollten die Website sehen.
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+Nun müssen wir noch aktivieren, das es .htaccess-Dateien geben darf, die Passwortauthentifizierung ermöglichen. Dazu öffnen wir die apache2.conf
 
     sudo nano /etc/apache2/apache2.conf
 
@@ -268,39 +292,11 @@ in
     </Directory>
 
 speichern dies mittels "_STRG+o_", "_RETURN_" und schließen mit "_STRG+x_"
-und starten den Webserbver neu
-
-    sudo /etc/init.d/apache2 restartsudo /etc/init.d/apache2 restart
-
-Damit wir Dateien im Webserververzeichnis ablegen kann, müssen wir noch einige Rechte setzen.
-
-    sudo groupadd www-data
-    sudo usermod -G www-data -a pi
-    sudo chown -R www-data:www-data /var/www
-    sudo chmod -R 775 /var/www
-
-Und der Dienst neu gestartet werden
+und starten den Webserver neu
 
     sudo service lighttpd force-reload
 
-Zum Test erzeugen wir eine html-Seite im Webverzeichnis:
-
-    nano /var/www/html/test.html
-
-mit dem Inhalt
-
-    <html>
-    <head><title>Test-Seite</title></head>
-    <body>
-    <h1>Das ist eine Test-Seite.</h1>
-    </body>
-    </html>
-
-speichern dies mittels "_STRG+o_", "_RETURN_" und schließen mit "_STRG+x_" und testen jetzt die Installation
-
 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
-Dazu geben wir in unserem Browser die IP Adresse unseres Raspberry PI gefolgt vom /test.html (http://{IP-Adresse_des_Raspberry_Pi}/test.html) ein und sollten die Website sehen.
 
 [nach oben](#inhalt)
 
@@ -313,7 +309,7 @@ Jetzt installieren wir PHP5 unterstützung für lighttpd
 
 Die Frage ob wir das wirklich wollen beantworten wir mit ja.
 
-Nach der Installtion von PHP5 müssen wir das FastCGI-Modul für PHP aktivieren und die ighttpd-Konfiguration neu laden.
+Nach der Installation von PHP5 müssen wir das FastCGI-Modul für PHP aktivieren und die ighttpd-Konfiguration neu laden.
 
     sudo lighty-enable-mod fastcgi
     sudo lighty-enable-mod fastcgi-php
@@ -321,7 +317,7 @@ Nach der Installtion von PHP5 müssen wir das FastCGI-Modul für PHP aktivieren 
 
 Jetzt erzeugen wir zum Test eine phpinfo.php im Webverzeichnis
 
-    nano /var/www/phpinfo.php
+    sudo nano /var/www/phpinfo.php
 
 Inhalt:
 
@@ -362,88 +358,90 @@ Zur Übernahme der Änderungen müssen wir die Konfiguration des Webservers neu 
 
 [nach oben](#inhalt)
 
+## Python 3
 
-## RRD-Tool
+Als nächstes installieren wir Python 3, da wir die neuste Version von Python nutzen wollen.
 
-Jetzt installieren wir das RRDtool für die  und  das Python Interface für RRDtool
+    sudo apt-get install python3
 
-    sudo apt-get install rrdtool python-rrdtool
+Die Frage ob wir das wirklich wollen, beantworten wir mit ja.
 
-Die Frage ob wir das wirklich wollen beantworten wir mit ja.
 
 [nach oben](#inhalt)
 
 
-## pip
+## pip für python3
 
-Nun wird pip installiert
+Danach folgt pip, mit dem Python-Module installiert werden können
 
-    sudo apt-get install python-pip
+    sudo apt-get install python3-pip
 
-Die Frage ob wir das wirklich wollen beantworten wir mit ja.
-
-mit dem wir dann .Json installieren
+Die Frage ob wir das wirklich wollen, beantworten wir mit ja.
 
 [nach oben](#inhalt)
 
+## git
 
-## .Json
-
-.Json wird mittels pip installiert
-
-    sudo pip install simplejson
-
-[nach oben](#inhalt)
-
-## Sht-Sensor
-
-jetzt benötigen wir noch die Ansteuerung für die SHT-Sensoren
-
-    sudo pip install sht-sensor
-
-[nach oben](#inhalt)
-
-## Adafruit_DHT
-
-jetzt installieren wir noch die Unterstützung für die DHT-Sensoren
-
-zuerst benötigen wir git um das Repository zu klonen
+Wir benötigen GIT um auf das Repository zugreifen zu können.
 
     sudo apt-get install git
 
-Die Frage ob wir das wirklich wollen beantworten wir mit ja.
-
-Jetzt wechseln wir zurück in das Homeverzeichnis von pi
-
-    cd /home/pi
-
-Danach geht es mit dem Klonen weiter
-
-    sudo git clone https://github.com/adafruit/Adafruit_Python_DHT.git
-    cd Adafruit_Python_DHT
-
-    sudo apt-get update
-    sudo apt-get install build-essential python-dev python-openssl
-
-Die Frage ob wir das wirklich wollen beantworten wir mit ja.
-
-    sudo python setup.py install
+Die Frage ob wir das wirklich wollen, beantworten wir mit ja.
 
 [nach oben](#inhalt)
 
-# Wiring Pi
+## RRD-Tool
+
+Um die Sensor und Zustände in einer Grafischen Kurve sichbar zu machen, benötigen wir das RRD-Tool
+
+    sudo apt-get install librrd-dev libpython3-dev
+
+    git clone https://github.com/commx/python-rrdtool.git
+    cd python-rrdtool
+    sudo python3.4 setup.py install
+
+Und wechseln in das home-verzeichnis zurück:
+
+    cd ..
+
+Die Frage ob wir das wirklich wollen, beantworten wir mit ja.
+
+[nach oben](#inhalt)
+
+## simple json
+
+Jetzt installieren wir Simple Json, um mit Json-Dateien einfach zu arbeiten
+
+    sudo pip3 install simplejson
+
+[nach oben](#inhalt)
+
+## sht
+
+Unterstützung für SHT-Sensor
+
+    sudo pip3 install pi-sht1x
+
+[nach oben](#inhalt)
+
+## DHT
+
+Jetzt installieren wir noch die Unterstützung für die DHT-Sensoren
+
+    git clone https://github.com/JoBergs/Adafruit_Python_DHT
+    sudo apt-get install build-essential python3-dev
+    cd Adafruit_Python_DHT
+    sudo python3 setup.py install
+
+und wechseln zurück in das home-Verzeichnis
+
+    cd ..
+
+##wiringpi
 
 Nun installieren wir noch Wiring Pi. Dies ist ein nützliches Framework, um die GPIO Ein-und Ausgänge am Raspberry Pi zu schalten.
 
-Jetzt wechseln wir zurück in das Homeverzeichnis von pi
-
-    cd /home/pi
-
-und klonen wiringPi
-
-    sudo git clone git://git.drogon.net/wiringPi
-    cd wiringPi
-    sudo ./build
+    sudo apt-get install python3-rpi.gpio
 
 Damit sind unsere Installationsvorbereitungen abgeschlossen und wir können uns nun der Reifeschranksteuerung widmen
 
