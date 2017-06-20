@@ -510,7 +510,7 @@ Hier die Befehle für Putty:
 Der Benutzer 'pi' ist standardmäßig Mitglied in der Gruppe 'gpio' und hat daher Zugriff auf die virtuellen Dateien /sys/class/gpio/ ... Der Webserver läuft aber als Benutzer 'www-data' und ist nicht Mitglied in dieser speziellen Gruppe. Um das zu ändern muss man also den 'www-data' Benutzer der Gruppe 'gpio' hinzufügen und den Webserver neu starten:
 
     sudo usermod -G gpio -a www-data
-    sudo service apache2 restart
+    sudo service lighttpd force-reload
 
 jetzt fahren wir den Raspberry Pi mittels
 
