@@ -456,17 +456,17 @@ Damit sind unsere Installationsvorbereitungen abgeschlossen und wir können uns 
 
 Jetzt erstellen einen Ordner (RSS) im Verzeichniss /opt:
 
-    sudo mkdir /opt/RSS
+    sudo mkdir /opt/pi-ager
 
 Wir laden nun die im GitHub zur Verfügung gestellten Dateien aus dem Branch master herunter und entpacken diese.
 
-[Download](https://github.com/Tronje-the-Falconer/Reifeschrank/archive/master.zip)
+[Download](https://github.com/Tronje-the-Falconer/Pi-Ager/archive/master.zip)
 
 Auf unserem PC installieren wir uns eine FTP Software (z.B. [FileZilla](https://filezilla-project.org/)), mit der wir eine Verbindung zu unserem Raspberry Pi aufbauen.
 
-Wir verbinden uns mit dem Benutzer root und dem dazugehörigen Passwort
+Wir verbinden uns mit sftp://IP-DES_RASPBERRY-PI und dem Benutzer root mit dem dazugehörigen Passwort
 
-und kopieren dann die Dateien aus dem Download-Verzeichnis RSS in das gleichnamige Verzeichnis auf dem Raspberry Pi unter /opt/RSS.
+und kopieren dann die Dateien aus dem Download-Verzeichnis RSS in das gleichnamige Verzeichnis auf dem Raspberry Pi unter /opt/pi-ager.
 
 danach kopieren wir aus dem Download-Verzeichnis var die Dateien sudowebscript.sh und .htpasswd in das gleichnamige Verzeichnis auf dem Raspberry Pi unter /var.
 
@@ -518,7 +518,7 @@ jetzt fahren wir den Raspberry Pi mittels
 
 herunter und ziehen den Stecker vom Netzteil.
 
-Nun wird der Sensor am Raspberry Pi angeschlossen. Siehe dazu die [Bau- und Anschlussanleitung](https://github.com/Tronje-the-Falconer/Reifeschrank/wiki/3.i-Bau-und-Anschluss-des-Feuchtigkeits-und-Temperatursensors)
+Nun wird der Sensor am Raspberry Pi angeschlossen. Siehe dazu die [Bau- und Anschlussanleitung](https://github.com/Tronje-the-Falconer/Pi-Ager/wiki/3.i-Bau-und-Anschluss-des-Feuchtigkeits-und-Temperatursensors)
 
 Sobald dies erfolgt ist, können wir den Raspberry wieder starten, indem wir den Netzstecker wieder anschließen.
 
