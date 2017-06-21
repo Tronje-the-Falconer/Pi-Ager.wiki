@@ -296,20 +296,6 @@ und starten den Webserver neu
 
     sudo service lighttpd force-reload
 
-Nun benötigen wir noch eine .htcredentials Datei, die unseren User und sein Passwort enthält.
-Dazu Benutzen wir das Online-Tool [https://websistent.com/tools/htdigest-generator-tool/](https://websistent.com/tools/htdigest-generator-tool/)
-
-Username ist pi-ager
-REALM ist Pi-Ager
-Password ist Euer Passwort
-
-Die Datei erzeugen wir mit
-
-    sudo nano /var/.htcredentials
-
-und fügen den erzeugten String in die Datei ein.
-speichern dies mittels "_STRG+o_", "_RETURN_" und schließen mit "_STRG+x_"
-
 [nach oben](#inhalt)
 
 ## PHP 5 
@@ -500,9 +486,20 @@ ein:
 
 Und speichern mittels _STRG+O_ und beenden mit _STRG+X_
 
-Als nächstes setzen wir das PASSWORT für die Settingsseite:
+Nun benötigen wir noch eine .htcredentials Datei für die Settingsseite, die unseren User und sein Passwort enthält.
+Dazu Benutzen wir das Online-Tool [https://websistent.com/tools/htdigest-generator-tool/](https://websistent.com/tools/htdigest-generator-tool/)
 
-    sudo htpasswd -b /var/.htpasswd reifeschrank PASSWORT
+Username ist pi-ager
+REALM ist Pi-Ager
+Password ist Euer Passwort
+
+Die Datei erzeugen wir mit
+
+    sudo nano /var/.htcredentials
+
+und fügen den erzeugten String in die Datei ein.
+
+speichern dies mittels "_STRG+o_", "_RETURN_" und schließen mit "_STRG+x_"
 
 Die Dateien aus dem Download-Verzeichnis www kopieren wir nach /var/www/
 
