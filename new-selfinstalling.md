@@ -286,7 +286,7 @@ Folgende Zeilen werden unter server.modules += („mod_auth“) hinzugefügt:
     auth.require                    = ( "/settings.php" =>
                                        (
                                         "method" => "digest",
-                                        "realm" => "pi-ager",
+                                        "realm" => "Pi-Ager",
                                         "require" => "user=pi-ager"
                                        ),
                                       )
