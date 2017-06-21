@@ -280,14 +280,14 @@ Dieses müssen wir noch konfigurieren und öffnen es dazu im Editor
 
 Folgende Zeilen werden unter server.modules += („mod_auth“) hinzugefügt:
 
-    auth.backend                    = "htpasswd"
-    auth.backend.plain.userfile     = "/var/.htcredentials"
+    auth.backend                    = "htdigest"
+    auth.backend.htdigest.userfile     = "/var/.htcredentials"
     
     auth.require                    = ( "/settings.php" =>
                                        (
                                         "method" => "digest",
-                                        "realm" => "please authentificate",
-                                        "require" => "valid-user"
+                                        "realm" => "pi-ager",
+                                        "require" => "user=pi-ager"
                                        ),
                                       )
 
