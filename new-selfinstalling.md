@@ -449,7 +449,7 @@ Damit sind unsere Installationsvorbereitungen abgeschlossen und wir können uns 
 
 # Programm Reifeschranksteuerung
 
-Jetzt erstellen einen Ordner (RSS) im Verzeichniss /opt:
+Jetzt erstellen einen Ordner (pi-ager) im Verzeichniss /opt:
 
     sudo mkdir /opt/pi-ager
 
@@ -513,6 +513,9 @@ Hier die Befehle für Putty:
     sudo chmod 666 /var/www/config/tables.json
     sudo chmod 666 /var/www/logs/logfile.txt
     sudo chmod 555 /var/sudowebscript.sh
+    sudo chmod 666 /usr/local/lib/python3.4/dist-packages/pi_sht1x/pi_sht1x.log
+    sudo chmod 666 /opt/pi-ager/pi-ager.rrd
+    sudo chmod 777 /var/www/images/graphs
 
 Der Benutzer 'pi' ist standardmäßig Mitglied in der Gruppe 'gpio' und hat daher Zugriff auf die virtuellen Dateien /sys/class/gpio/ ... Der Webserver läuft aber als Benutzer 'www-data' und ist nicht Mitglied in dieser speziellen Gruppe. Um das zu ändern muss man also den 'www-data' Benutzer der Gruppe 'gpio' hinzufügen und den Webserver neu starten:
 
