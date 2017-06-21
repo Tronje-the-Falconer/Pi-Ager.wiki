@@ -270,35 +270,31 @@ speichern dies mittels "_STRG+o_", "_RETURN_" und schließen mit "_STRG+x_" und 
 
 Dazu geben wir in unserem Browser die IP Adresse unseres Raspberry PI gefolgt vom /test.html (http://{IP-Adresse_des_Raspberry_Pi}/test.html) ein und sollten die Website sehen.
 
+Nun müssen wir noch die Passwortauthentifizierung für die Settingsseite einrichten. Dazu aktivieren wir das nötige Modul
 
-!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+    sudo lighty-enable-mod auth
 
-Nun müssen wir noch aktivieren, das es .htaccess-Dateien geben darf, die Passwortauthentifizierung ermöglichen. Dazu öffnen wir die apache2.conf
+Dieses müssen wir noch konfigurieren und öffnen es dazu im Editor
 
-    sudo nano /etc/apache2/apache2.conf
+    sudo nano /etc/lighttpd/conf-enabled/05-auth.conf
 
-und ändern die Zeile
+Folgende Zeilen werden unter server.modules += („mod_auth“) hinzugefügt:
 
-    <Directory /var/www/>
-	Options Indexes FollowSymLinks
-        AllowOverride none
-	Require all granted
-    </Directory>
-
-in
-
-    <Directory /var/www/>
-	Options Indexes FollowSymLinks
-        AllowOverride AuthConfig
-	Require all granted
-    </Directory>
+    auth.backend                    = "htpasswd"
+    auth.backend.plain.userfile     = "/var/.htcredentials"
+    
+    auth.require                    = ( "/settings.php" =>
+                                       (
+                                        "method" => "digest",
+                                        "realm" => "please authentificate",
+                                        "require" => "valid-user"
+                                       ),
+                                      )
 
 speichern dies mittels "_STRG+o_", "_RETURN_" und schließen mit "_STRG+x_"
 und starten den Webserver neu
 
     sudo service lighttpd force-reload
-
-!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
 [nach oben](#inhalt)
 
