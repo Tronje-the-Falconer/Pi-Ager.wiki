@@ -296,6 +296,20 @@ und starten den Webserver neu
 
     sudo service lighttpd force-reload
 
+Nun benötigen wir noch eine .htcredentials Datei, die unseren User und sein Passwort enthält.
+Dazu Benutzen wir das Online-Tool [https://websistent.com/tools/htdigest-generator-tool/](https://websistent.com/tools/htdigest-generator-tool/)
+
+Username ist pi-ager
+REALM ist Pi-Ager
+Password ist Euer Passwort
+
+Die Datei erzeugen wir mit
+
+    sudo nano /var/.htcredentials
+
+und fügen den erzeugten String in die Datei ein.
+speichern dies mittels "_STRG+o_", "_RETURN_" und schließen mit "_STRG+x_"
+
 [nach oben](#inhalt)
 
 ## PHP 5 
