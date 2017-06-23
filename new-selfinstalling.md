@@ -426,9 +426,9 @@ Unterstützung für SHT-Sensor
 
 Jetzt installieren wir noch die Unterstützung für die DHT-Sensoren
 
-    git clone https://github.com/JoBergs/Adafruit_Python_DHT
+    git clone https://github.com/bob60/DHT-sensors-python3
     sudo apt-get install build-essential python3-dev
-    cd Adafruit_Python_DHT
+    cd DHT-sensors-python3
     sudo python3 setup.py install
 
 und wechseln zurück in das home-Verzeichnis
