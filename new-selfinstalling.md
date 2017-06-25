@@ -441,7 +441,15 @@ und wechseln zurück in das home-Verzeichnis
 
 Nun installieren wir noch Wiring Pi. Dies ist ein nützliches Framework, um die GPIO Ein-und Ausgänge am Raspberry Pi zu schalten.
 
-    sudo apt-get install python3-rpi.gpio
+Jetzt wechseln wir zurück in das Homeverzeichnis von pi
+
+    cd /home/pi
+
+und klonen wiringPi
+
+    sudo git clone git://git.drogon.net/wiringPi
+    cd wiringPi
+    sudo ./build
 
 Damit sind unsere Installationsvorbereitungen abgeschlossen und wir können uns nun der Reifeschranksteuerung widmen
 
@@ -514,8 +522,6 @@ Hier die Befehle für Putty:
     sudo chmod 666 /var/www/logs/logfile.txt
     sudo chmod 555 /var/sudowebscript.sh
     sudo chmod 666 /usr/local/lib/python3.4/dist-packages/pi_sht1x/pi_sht1x.log
-    sudo chmod 666 /opt/pi-ager/pi-ager.rrd
-    sudo chmod 777 /var/www/images/graphs
 
 Der Benutzer 'pi' ist standardmäßig Mitglied in der Gruppe 'gpio' und hat daher Zugriff auf die virtuellen Dateien /sys/class/gpio/ ... Der Webserver läuft aber als Benutzer 'www-data' und ist nicht Mitglied in dieser speziellen Gruppe. Um das zu ändern muss man also den 'www-data' Benutzer der Gruppe 'gpio' hinzufügen und den Webserver neu starten:
 
