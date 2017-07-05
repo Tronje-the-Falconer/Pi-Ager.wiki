@@ -13,6 +13,7 @@
     * [Sht-Sensor](#sht-sensoren)
     * [DHT-Sensor](#dht-sensoren)
     * [Wiring Pi](#wiringpi)
+    * [webcam](#webcam)
 * [Programm Reifeschranksteuerung](#programm-reifeschranksteuerung)
 
 
@@ -452,6 +453,114 @@ und klonen wiringPi
     sudo ./build
 
 Damit sind unsere Installationsvorbereitungen abgeschlossen und wir können uns nun der Reifeschranksteuerung widmen
+
+[nach oben](#inhalt)
+
+## Webcam
+
+nun installieren wir noch motion zum streamen des Webcambildes.
+
+    sudo apt-get install motion -y
+
+Den Raspberry fahren wir nun zum anstecken der Webcam einmal herunter
+
+   sudo shutdown
+
+ziehen das Netzteil, stecken die Webcam an einen USB-Port und stecken das Netzeteil wieder ein. Der Raspberry PI sollte nun wieder booten.
+
+sofern wir uns wieder eingeloggt haben, können wir mittels
+
+    lusb
+
+prüfen, ob unsere Webcam erkannt wurde.
+
+Sofern keine speziellen treiber notwendig sind, sollte mit
+
+    ls /dev/video*
+
+alle angeschlossenen Kameras angezeigt werden.
+
+die kameradetails können wir uns mit
+
+    v4l2-ctl -V
+
+anschauen. Ergebnis in etwa so etwas:
+
+    Format Video Capture:
+        Width/Height  : 640/480
+        Pixel Format  : 'YUYV'
+        Field         : None
+        Bytes per Line: 1280
+        Size Image    : 614400
+        Colorspace    : Unknown (00000000)
+        Flags         :
+
+Jetzt müssen wir die Konfigurationsdatei von motion anpassen:
+
+    sudo nano /etc/motion/motion.conf
+
+Können wir mittels STRG + W suchen.
+
+wir ändern folgende Parameter (am besten nach # und den ersten Wörtern suchen [bsp. "# Start in daemon"]
+
+    # Start in daemon (background) mode and release terminal (default: off)
+    daemon on
+    ...
+    # Restrict stream connections to localhost only (default: on)
+    stream_localhost off
+    ...
+    # Target base directory for pictures and films
+    # Recommended to use absolute path. (Default: current working directory)
+    target_dir /var/www/images/webcam/stream
+    
+    # File path for snapshots (jpeg or ppm) relative to target_dir
+    # Default: %v-%Y%m%d%H%M%S-snapshot
+    # Default value is equivalent to legacy oldlayout option
+    # For Motion 3.0 compatible mode choose: %Y/%m/%d/%H/%M/%S-snapshot
+    # File extension .jpg or .ppm is automatically added so do not include this.
+    # Note: A symbolic link called lastsnap.jpg created in the target_dir will always
+    # point to the latest snapshot, unless snapshot_filename is exactly 'lastsnap'
+    snapshot_filename %v-%Y%m%d%H%M%S-snapshot
+    
+    
+
+Die Parameter für die folgenden Zeilen haben wir eben ausgelesen und sollten auf die Kameraspezifischen geändert werden
+
+    v4l2_palette 15     # Nummer aus der Tabelle davor entnehmen, 15 enstpricht YUYV
+    ... 
+    # Image width (pixels). Valid range: Camera dependent, default: 352 
+    width 640 
+    
+    # Image height (pixels). Valid range: Camera dependent, default: 288 
+    height 480 # Maximum number of frames to be captured per second. 
+    
+    # Valid range: 2-100. Default: 100 (almost no limit). 
+    framerate 30 
+
+Falls wir die Kamera auf dem Kopf montiert haben, können wir über folgenden Parameter das Bild drehen
+
+    # Rotate image this number of degrees. The rotation affects all saved images as
+    # well as movies. Valid values: 0 (default = no rotation), 90, 180 and 270.
+    rotate 0
+
+Die Datei speichern wir mittels STRG + O, RETURN und schließen mit STRG + X
+
+Jetzt müssen wir den Daemon aktivieren, damit der Service gleich laufen lassen können.
+
+    sudo nano /etc/default/motion
+
+Hier ersetzen wir „no“ mit „yes“
+
+    start_motion_daemon=yes
+
+Nun müssen wir den Ordner, den wir vorher als Speicherort für die aufgenommen Frames angegeben haben, noch erstellen und diesem die nötigen Schreibrechte erteilen:
+    mkdir /var/www/images/webcam/stream
+    sudo chgrp motion /var/www/images/webcam/stream
+    chmod g+rwx /var/www/images/webcam/stream
+
+Anschließend können wir den Service bereits starten:
+
+    sudo service motion start
 
 [nach oben](#inhalt)
 
