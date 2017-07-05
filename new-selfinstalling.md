@@ -521,7 +521,12 @@ wir ändern folgende Parameter (am besten nach # und den ersten Wörtern suchen 
     # Note: A symbolic link called lastsnap.jpg created in the target_dir will always
     # point to the latest snapshot, unless snapshot_filename is exactly 'lastsnap'
     snapshot_filename %v-%Y%m%d%H%M%S-snapshot
+
+Den Schwellwert für die Bewegungserkennung setzen wir auf die maximale Auflösung der Webcam. Im Beispiel 640x480=307200. Damit müssen sich alle Pixel ändern, bevor die Bewegungserkennung eine Aufnahme startet.
     
+    # Threshold for number of changed pixels in an image that
+    # triggers motion detection (default: 1500)
+    threshold 307200
     
 
 Die Parameter für die folgenden Zeilen haben wir eben ausgelesen und sollten auf die Kameraspezifischen geändert werden
