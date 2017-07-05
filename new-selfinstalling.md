@@ -511,7 +511,7 @@ wir ändern folgende Parameter (am besten nach # und den ersten Wörtern suchen 
     ...
     # Target base directory for pictures and films
     # Recommended to use absolute path. (Default: current working directory)
-    target_dir /var/www/images/webcam/stream
+    target_dir /var/www/images/webcam
     
     # File path for snapshots (jpeg or ppm) relative to target_dir
     # Default: %v-%Y%m%d%H%M%S-snapshot
@@ -559,9 +559,9 @@ Hier ersetzen wir „no“ mit „yes“
     start_motion_daemon=yes
 
 Nun müssen wir den Ordner, den wir vorher als Speicherort für die aufgenommen Frames angegeben haben, noch erstellen und diesem die nötigen Schreibrechte erteilen:
-    mkdir /var/www/images/webcam/stream
-    sudo chgrp motion /var/www/images/webcam/stream
-    chmod g+rwx /var/www/images/webcam/stream
+    mkdir /var/www/images/webcam
+    sudo chgrp motion /var/www/images/webcam
+    chmod g+rwx /var/www/images/webcam
 
 Anschließend können wir den Service bereits starten:
 
