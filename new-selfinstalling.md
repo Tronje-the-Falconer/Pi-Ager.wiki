@@ -562,7 +562,7 @@ Nun müssen wir den Ordner, den wir vorher als Speicherort für die aufgenommen 
 
     mkdir /var/www/images/webcam
     sudo chgrp motion /var/www/images/webcam
-    chmod g+rwx /var/www/images/webcam
+    sudo chmod g+rwx /var/www/images/webcam
 
 Anschließend können wir den Service bereits starten:
 
