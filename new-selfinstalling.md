@@ -559,6 +559,7 @@ Hier ersetzen wir „no“ mit „yes“
     start_motion_daemon=yes
 
 Nun müssen wir den Ordner, den wir vorher als Speicherort für die aufgenommen Frames angegeben haben, noch erstellen und diesem die nötigen Schreibrechte erteilen:
+
     mkdir /var/www/images/webcam
     sudo chgrp motion /var/www/images/webcam
     chmod g+rwx /var/www/images/webcam
