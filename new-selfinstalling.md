@@ -468,11 +468,11 @@ nun installieren wir noch mjpegstreamer zum streamen des Webcambildes.
 verschieben das Programm nach /opt
 
     cd ..
-    mv mjpg-streamer/ /opt/
+    sudo mv mjpg-streamer/ /opt/
 
 erstellen ein Startscript
 
-    nano /opt/mjpg-streamer/webcam.sh
+    sudo nano /opt/mjpg-streamer/webcam.sh
 
 mit dem Inhalt
 
@@ -481,7 +481,7 @@ mit dem Inhalt
 
 Dann erlauben wir die Ausführung des Scripts
 
-    chmod +x /opt/mjpg-streamer/webcam.sh
+    sudo chmod +x /opt/mjpg-streamer/webcam.sh
 
 [nach oben](#inhalt)
 
