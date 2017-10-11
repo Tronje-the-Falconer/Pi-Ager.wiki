@@ -9,7 +9,7 @@
     * [pip](#pip)
     * [git](#git)
     * [RRD-Tool](#rrd-tool)
-    * [simple json](#simple-json)
+    * [sqlite3](#sqlite3)
     * [Sht-Sensor](#sht-sensoren)
     * [DHT-Sensor](#dht-sensoren)
     * [Wiring Pi](#wiringpi)
@@ -361,7 +361,7 @@ Zur Übernahme der Änderungen müssen wir die Konfiguration des Webservers neu 
 
 Als nächstes installieren wir Python 3, da wir die neuste Version von Python nutzen wollen.
 
-    sudo apt-get install python3
+    sudo apt-get install sqlite3
 
 Die Frage ob wir das wirklich wollen, beantworten wir mit ja.
 
@@ -407,11 +407,11 @@ Die Frage ob wir das wirklich wollen, beantworten wir mit ja.
 
 [nach oben](#inhalt)
 
-## simple json
+## sqlite3
 
-Jetzt installieren wir Simple Json, um mit Json-Dateien einfach zu arbeiten
+Jetzt installieren wir sqlite3 unterstützung
 
-    sudo pip3 install simplejson
+    sudo apt install sqlite3
 
 [nach oben](#inhalt)
 
@@ -545,10 +545,6 @@ Jetzt müssen wir noch ein paar Schreibrechte über Putty oder über FileZilla a
 
 Hier die Befehle für Putty:
 
-    sudo chmod 666 /var/www/config/current.json
-    sudo chmod 666 /var/www/config/settings.json
-    sudo chmod 666 /var/www/config/config.json
-    sudo chmod 666 /var/www/config/tables.json
     sudo chmod 666 /var/www/logs/logfile.txt
     sudo chmod 555 /var/sudowebscript.sh
     sudo chmod 666 /usr/local/lib/python3.4/dist-packages/pi_sht1x/pi_sht1x.log
