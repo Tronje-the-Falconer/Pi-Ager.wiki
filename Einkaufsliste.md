@@ -11,14 +11,12 @@ Hier eine Einkaufsliste (meiste Links bei Voelkner.de um Versandkosten zu sparen
 * [microSDHC Karte](https://www.voelkner.de/products/825742/SanDisk-microSDHC-Karte-16-GB-Ultra-Android-mit-80-MB-s-und-Memory-Zone-Android-App-Class.html?frm=ffs__sandisk%2016) (min. 8GB)
 * [USB Netzteil mit 2 Ausgängen](https://www.voelkner.de/products/808401/LogiLink-USB-Ladegeraet-Steckdose-PA0094-Ausgangsstrom-max.-3400-mA-2-x-USB.html)
 * [2 Micro USB-Kabel](https://www.voelkner.de/products/545808/USB-2.0-Anschlusskabel-1x-USB-2.0-Stecker-A-1x-USB-2.0-Stecker-Micro-B-1-m-Schwarz-UL-zertifizi.html)
+* [Adapter von USB micro B auf USB A Buchse](https://www.voelkner.de/products/531709/USB-2.0-Anschlusskabel-1x-USB-2.0-Stecker-Micro-B-1x-USB-2.0-Buchse-A-0.50-m-Schwarz-mit-OTG-Fu.html?frm=ffs__usb%20a%20buchse%20a) (sofern Pi Zero gewählt wurde)
+* [Relaisboard](https://www.amazon.de/tinxi-Optokoppler-passend-Arduino-Raspberry/dp/B01C2IN2U2/ref=sr_1_1?ie=UTF8&qid=1487192852&sr=8-1&keywords=raspberry+relais)
+
 
 Sofern nicht Pi Zero W:
 * [USB WLAN-Stick](https://www.voelkner.de/products/213356/EDIMAX-WLAN-Stick-N150-Nano-Ew-7811un.html?frm=ffs__EDIMAX%20EW-7811UN) (sofern nicht Pi 3B)
-
-
-* [Adapter von USB micro B auf USB A Buchse](https://www.voelkner.de/products/531709/USB-2.0-Anschlusskabel-1x-USB-2.0-Stecker-Micro-B-1x-USB-2.0-Buchse-A-0.50-m-Schwarz-mit-OTG-Fu.html?frm=ffs__usb%20a%20buchse%20a) (sofern Pi Zero gewählt wurde)
-* [Jumperkabel](https://www.voelkner.de/products/664481/Raspberry-Pi-Verbindungskabel-RB-CB1-25.html)
-* [Relaisboard](https://www.amazon.de/tinxi-Optokoppler-passend-Arduino-Raspberry/dp/B01C2IN2U2/ref=sr_1_1?ie=UTF8&qid=1487192852&sr=8-1&keywords=raspberry+relais)
 
 ####Sensor
 * [Sensirion SHT75](https://www.voelkner.de/products/70227/Feuchte-und-Temperaturesensor-Sht75.html?frm=ffs__SHT%2075)
