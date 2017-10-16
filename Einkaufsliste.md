@@ -57,7 +57,7 @@ Sofern nicht Pi Zero W oder Pi 3B:
 ## Wägezellen
 * [Wägezelle 20KG China] (https://www.amazon.de/gp/product/B00IHUJQ4Q/ref=oh_aui_detailpage_o09_s00?ie=UTF8&psc=1)
 
-# Sensor
+## Sensor
 * [Sensirion SHT75](https://www.voelkner.de/products/70227/Feuchte-und-Temperaturesensor-Sht75.html?frm=ffs__SHT%2075)
 
   * Unterstützt (aber nicht empfohlen):
