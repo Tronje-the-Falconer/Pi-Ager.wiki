@@ -485,6 +485,8 @@ mit dem Inhalt (ohne Zeilenumbruch)
     #!/bin/bash
     /opt/mjpg-streamer/mjpg_streamer -i "/opt/mjpg-streamer/input_uvc.so -d /dev/video0 -y -n -f 2" -o "/opt/mjpg-streamer/output_http.so -n -w /opt/mjpg-streamer/www" &
 
+speichern dies mittels "_STRG+o_", "_RETURN_" und schließen mit "_STRG+x_"
+
 Dann erlauben wir die Ausführung des Scripts
 
     sudo chmod +x /opt/mjpg-streamer/webcam.sh
