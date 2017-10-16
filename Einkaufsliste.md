@@ -2,9 +2,10 @@ Hier eine Einkaufsliste (meiste Links bei Voelkner.de um Versandkosten zu sparen
 
 #### Raspberry Pi
 * [Pi zero W](http://www.whereismypizero.com/)
-
+  * [Pi zero](http://www.whereismypizero.com/)
   * [Raspberry Pi 2 ](https://www.voelkner.de/products/776427/Raspberry-Pi-2-Model-B-1-GB-ohne-Betriebssystem.html?frm=ffs__Raspberry)
-oder [Pi zero](http://www.whereismypizero.com/) oder [Pi 3B](https://www.voelkner.de/products/882046/Raspberry-Pi-3-Model-B-1-GB-ohne-Betriebssystem.html) oder [Pi B+] (https://www.amazon.de/Raspberry-Model-Mainboard-MicroSD-Speicherkartenslot/dp/B00LPESRUK)
+  * [Pi 3B](https://www.voelkner.de/products/882046/Raspberry-Pi-3-Model-B-1-GB-ohne-Betriebssystem.html)
+  * [Pi B+] (https://www.amazon.de/Raspberry-Model-Mainboard-MicroSD-Speicherkartenslot/dp/B00LPESRUK)
 * evtl. Gehäuse für Raspberry
 * [microSDHC Karte](https://www.voelkner.de/products/825742/SanDisk-microSDHC-Karte-16-GB-Ultra-Android-mit-80-MB-s-und-Memory-Zone-Android-App-Class.html?frm=ffs__sandisk%2016) (min. 8GB)
 * [USB Netzteil mit 2 Ausgängen](https://www.voelkner.de/products/808401/LogiLink-USB-Ladegeraet-Steckdose-PA0094-Ausgangsstrom-max.-3400-mA-2-x-USB.html)
