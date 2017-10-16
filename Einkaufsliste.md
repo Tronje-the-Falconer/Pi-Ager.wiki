@@ -15,8 +15,8 @@ Hier eine Einkaufsliste (meiste Links bei Voelkner.de um Versandkosten zu sparen
 * [Relaisboard](https://www.amazon.de/tinxi-Optokoppler-passend-Arduino-Raspberry/dp/B01C2IN2U2/ref=sr_1_1?ie=UTF8&qid=1487192852&sr=8-1&keywords=raspberry+relais)
 
 
-Sofern nicht Pi Zero W:
-* [USB WLAN-Stick](https://www.voelkner.de/products/213356/EDIMAX-WLAN-Stick-N150-Nano-Ew-7811un.html?frm=ffs__EDIMAX%20EW-7811UN) (sofern nicht Pi 3B)
+Sofern nicht Pi Zero W oder Pi 3B:
+* [USB WLAN-Stick](https://www.voelkner.de/products/213356/EDIMAX-WLAN-Stick-N150-Nano-Ew-7811un.html?frm=ffs__EDIMAX%20EW-7811UN)
 
 ####Sensor
 * [Sensirion SHT75](https://www.voelkner.de/products/70227/Feuchte-und-Temperaturesensor-Sht75.html?frm=ffs__SHT%2075)
