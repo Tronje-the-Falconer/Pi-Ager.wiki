@@ -1,5 +1,7 @@
 Hier eine Einkaufsliste (meiste Links bei Voelkner.de um Versandkosten zu sparen) für den Reifeschrank. Dies sind nur Vorschläge und können durch eigene ähnliche Positionen ausgetauscht werden:
 
+####Technik
+
 #### Raspberry Pi
 * [Pi zero W](http://www.whereismypizero.com/)
 
@@ -49,6 +51,9 @@ Be und Entlüftung
 * [Jalousieklappe 100mm](https://www.voelkner.de/products/162471/Jalousieklappe-Nw-100-Weiss.html)
 * [Steckdosen](https://www.voelkner.de/products/8066/Schutzsteckdose-IP44-Feuchtraum-LED-2-fach-16-A-230-V.html#tech-data)
 * Kabel
+* [2.8" Nextion TFT HMI Display ENHANCED](http://www.komputer.de/zen/index.php?main_page=product_info&cPath=30&products_id=384)
+
+
 
 ####Befeuchtung / Heizung
 * [Luftbefeuchter](https://www.amazon.de/gp/product/B0047O0LKE/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1)
