@@ -77,7 +77,7 @@ Sofern nicht Pi Zero W oder Pi 3B:
 * Optional:
   * [Umluftunterstützung](https://www.amazon.de/gp/product/B01I6H5HHO/ref=oh_aui_detailpage_o07_s00?ie=UTF8&psc=1)
 
-##Befeuchtung
+## Befeuchtung
 * [Luftbefeuchter](https://www.amazon.de/gp/product/B0047O0LKE/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1)
 
 ## Heizung
