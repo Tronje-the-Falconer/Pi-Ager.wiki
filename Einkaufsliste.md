@@ -21,7 +21,7 @@ Sofern nicht Pi Zero W oder Pi 3B:
 ####Sensor
 * [Sensirion SHT75](https://www.voelkner.de/products/70227/Feuchte-und-Temperaturesensor-Sht75.html?frm=ffs__SHT%2075)
 
-    Alternativ:
+  * Alternativ:
   * [DHT22]()
   * [DHT11]()
 * [Sensorgehäuse](https://www.voelkner.de/products/25666/Sensorgehaeuse-Schwarz.html)
