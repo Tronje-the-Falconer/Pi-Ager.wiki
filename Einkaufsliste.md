@@ -3,7 +3,7 @@ Hier eine Einkaufsliste (meiste Links bei Voelkner.de um Versandkosten zu sparen
 #### Raspberry Pi
 * [Pi zero W](http://www.whereismypizero.com/)
 
-   Alternativ:
+  * Alternativ:
   * [Pi zero](http://www.whereismypizero.com/)
   * [Raspberry Pi 2 ](https://www.voelkner.de/products/776427/Raspberry-Pi-2-Model-B-1-GB-ohne-Betriebssystem.html?frm=ffs__Raspberry)
   * [Pi 3B](https://www.voelkner.de/products/882046/Raspberry-Pi-3-Model-B-1-GB-ohne-Betriebssystem.html)
@@ -21,7 +21,7 @@ Sofern nicht Pi Zero W oder Pi 3B:
 ####Sensor
 * [Sensirion SHT75](https://www.voelkner.de/products/70227/Feuchte-und-Temperaturesensor-Sht75.html?frm=ffs__SHT%2075)
 
-  * Alternativ:
+    Alternativ:
   * [DHT22]()
   * [DHT11]()
 * [Sensorgehäuse](https://www.voelkner.de/products/25666/Sensorgehaeuse-Schwarz.html)
