@@ -2,7 +2,7 @@ Hier eine Einkaufsliste (meiste Links bei Voelkner.de um Versandkosten zu sparen
 
 #### Raspberry Pi
 * [Pi zero W](http://www.whereismypizero.com/)
-  * Alternativ:
+   Alternativ:
   * [Pi zero](http://www.whereismypizero.com/)
   * [Raspberry Pi 2 ](https://www.voelkner.de/products/776427/Raspberry-Pi-2-Model-B-1-GB-ohne-Betriebssystem.html?frm=ffs__Raspberry)
   * [Pi 3B](https://www.voelkner.de/products/882046/Raspberry-Pi-3-Model-B-1-GB-ohne-Betriebssystem.html)
