@@ -267,7 +267,11 @@ mit dem Inhalt
     </body>
     </html>
 
-speichern dies mittels "_STRG+o_", "_RETURN_" und schließen mit "_STRG+x_" und testen jetzt die Installation
+speichern dies mittels "_STRG+o_", "_RETURN_" und schließen mit "_STRG+x_" und testen jetzt die Installation.
+
+Evtl. kann auch ein reboot helfen:
+
+    sudo reboot
 
 Dazu geben wir in unserem Browser die IP Adresse unseres Raspberry PI gefolgt vom /test.html (http://{IP-Adresse_des_Raspberry_Pi}/test.html) ein und sollten die Website sehen.
 
