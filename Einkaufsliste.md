@@ -52,8 +52,7 @@ Sofern nicht Pi Zero W oder Pi 3B:
 
 ### Webcam
 * [Webcam](https://www.amazon.de/gp/product/B00LLWASXK/ref=oh_aui_detailpage_o03_s00?ie=UTF8&psc=1)
-  * oder eine von Raspberry Pi unterstützte: 
-  * https://elinux.org/RPi_USB_Webcams
+  * oder eine von Raspberry Pi unterstützte: https://elinux.org/RPi_USB_Webcams
 
 ### Wägezellen
 * [Wägezelle 20KG China] (https://www.amazon.de/gp/product/B00IHUJQ4Q/ref=oh_aui_detailpage_o09_s00?ie=UTF8&psc=1)
