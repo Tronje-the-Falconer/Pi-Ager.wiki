@@ -17,7 +17,7 @@ Hier eine Einkaufsliste (meiste Links bei Voelkner.de um Versandkosten zu sparen
 Sofern nicht Pi Zero W oder Pi 3B:
 * [USB WLAN-Stick](https://www.voelkner.de/products/213356/EDIMAX-WLAN-Stick-N150-Nano-Ew-7811un.html?frm=ffs__EDIMAX%20EW-7811UN)
 
-#### Pi-Ager Platine
+### Pi-Ager Platine
 * [Pi-Ager Platine]()
 * Bauteile Pi-Ager Platine
   * [pi Buchsenleiste](https://www.voelkner.de/products/770924/Econ-Connect-Buchsenleiste-Standard-Anzahl-Reihen-2-Polzahl-je-Reihe-20-BL20-2G8-1-St..html)
@@ -39,25 +39,26 @@ Sofern nicht Pi Zero W oder Pi 3B:
   * [Buchsenleiste 1 reihig](https://www.voelkner.de/products/215681/Buchsenleiste-Gerade-Rm-2-54-1x40-Pol.html)
   
 * Optional:
-	* [StepUp Wandler](https://www.amazon.de/gp/product/B01L1UUMQY/ref=oh_aui_detailpage_o02_s00?ie=UTF8&psc=1)
-	* [HX711 Modul für Wägezellenunterstützung](http://www.ebay.de/itm/HX711-Wagesensor-Drucksensor-SCM-Dual-Channel-24-Bit-Genauigkeit-A-D-Modul-/152490882766)
+  * 4x [2,5 mm Klinkenbuchse]()
+  * [StepUp Wandler](https://www.amazon.de/gp/product/B01L1UUMQY/ref=oh_aui_detailpage_o02_s00?ie=UTF8&psc=1)
+  * [HX711 Modul für Wägezellenunterstützung](http://www.ebay.de/itm/HX711-Wagesensor-Drucksensor-SCM-Dual-Channel-24-Bit-Genauigkeit-A-D-Modul-/152490882766)
 
-## Relaisboard
+### Relaisboard
 * [Relaisboard](https://www.amazon.de/gp/product/B01LR87AOC/ref=oh_aui_detailpage_o07_s00?ie=UTF8&psc=1)
 * [8 Printrelais](https://www.voelkner.de/products/937098/AFE-Printrelais-5-V-DC-20-A-1-Schliesser-BRF-SS-105DM-1-St..html)
 
 # Hardware
 * Kühlschrank (am schönsten natürlich mit Glasscheibentür)
 
-## Webcam
+### Webcam
 * [Webcam](https://www.amazon.de/gp/product/B00LLWASXK/ref=oh_aui_detailpage_o03_s00?ie=UTF8&psc=1)
   * oder eine von Raspberry Pi unterstützte: 
   * https://elinux.org/RPi_USB_Webcams
 
-## Wägezellen
+### Wägezellen
 * [Wägezelle 20KG China] (https://www.amazon.de/gp/product/B00IHUJQ4Q/ref=oh_aui_detailpage_o09_s00?ie=UTF8&psc=1)
 
-## Sensor
+### Sensor
 * [Sensirion SHT75](https://www.voelkner.de/products/70227/Feuchte-und-Temperaturesensor-Sht75.html?frm=ffs__SHT%2075)
 
   * Unterstützt (aber nicht empfohlen):
@@ -66,10 +67,10 @@ Sofern nicht Pi Zero W oder Pi 3B:
 * [Sensorgehäuse für SHT75](https://www.voelkner.de/products/25666/Sensorgehaeuse-Schwarz.html)#
 * [passendes Kabel für Sensorgehäuse] 
 
-## Temperatursensoren Fleisch
+### Temperatursensoren Fleisch
 
 
-## Be- und Entlüftung
+### Be- und Entlüftung
 * [Wand- und Deckenlüfter 100mm](https://www.voelkner.de/products/98640/Wand-und-Deckenluefter-Eco-Matic-100mm.html)
 * [Aussengitter 100mm mit Fliegennetz](https://www.voelkner.de/products/162455/Aussengitter-100-M-Fliegennetz-Ws.html)
 * [Ablufthaube 100mm mit Fallklappe](https://www.voelkner.de/products/162465/Ablufthaube-100-Weiss.html)
@@ -77,23 +78,23 @@ Sofern nicht Pi Zero W oder Pi 3B:
 * Optional:
   * [Umluftunterstützung](https://www.amazon.de/gp/product/B01I6H5HHO/ref=oh_aui_detailpage_o07_s00?ie=UTF8&psc=1)
 
-## Befeuchtung
+### Befeuchtung
 * [Luftbefeuchter](https://www.amazon.de/gp/product/B0047O0LKE/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1)
 
-## Heizung
+### Heizung
 * [Heizkabel](https://www.amazon.de/Trixie-76082-Heizkabel-50-00/dp/B003087SHC/ref=sr_1_3?ie=UTF8&qid=1487192650&sr=8-3&keywords=heizkabel)
 
-## Entfeuchtung
+### Entfeuchtung
 * [Entfeuchter](https://www.voelkner.de/products/822590/Renkforce-Luftentfeuchter-20-m-0.011-l-h-Weiss-Blau-HD-68W.html)
 
-## Display
+### Display
 * [2.8" Nextion TFT HMI Display ENHANCED](http://www.komputer.de/zen/index.php?main_page=product_info&cPath=30&products_id=384)
 
-## Diverses
+### Diverses
 * Stromkabel
 * [Steckdosen](https://www.voelkner.de/products/8066/Schutzsteckdose-IP44-Feuchtraum-LED-2-fach-16-A-230-V.html#tech-data)
 * [Kabelabzweigkasten für Raspberry Pi und Relaisboard](https://www.amazon.de/gp/product/B001JMOOXW/ref=oh_aui_detailpage_o04_s00?ie=UTF8&psc=1)
 * geschirmtes CAT-Kabel
 
-## Spezialwerkzeug
+### Spezialwerkzeug
 * [Lochsäge 100mm](https://www.voelkner.de/products/432935/Wolfcraft-Lochsaege-100-mm-5493000-1-St..html)
