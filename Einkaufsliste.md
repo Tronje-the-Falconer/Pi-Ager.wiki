@@ -66,6 +66,9 @@ Sofern nicht Pi Zero W oder Pi 3B:
 * [Sensorgehäuse für SHT75](https://www.voelkner.de/products/25666/Sensorgehaeuse-Schwarz.html)#
 * [passendes Kabel für Sensorgehäuse] 
 
+## Temperatursensoren Fleisch
+
+
 ## Be- und Entlüftung
 * [Wand- und Deckenlüfter 100mm](https://www.voelkner.de/products/98640/Wand-und-Deckenluefter-Eco-Matic-100mm.html)
 * [Aussengitter 100mm mit Fliegennetz](https://www.voelkner.de/products/162455/Aussengitter-100-M-Fliegennetz-Ws.html)
