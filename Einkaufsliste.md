@@ -23,7 +23,7 @@ Sofern nicht Pi Zero W oder Pi 3B:
   * 
 * Optional:
 	* [StepUp Wandler](https://www.amazon.de/gp/product/B01L1UUMQY/ref=oh_aui_detailpage_o02_s00?ie=UTF8&psc=1)
-	* [HX711 Modul für Wägezellenunterstützung]()
+	* [HX711 Modul für Wägezellenunterstützung](http://www.ebay.de/itm/HX711-Wagesensor-Drucksensor-SCM-Dual-Channel-24-Bit-Genauigkeit-A-D-Modul-/152490882766)
 
 ## Relaisboard
 * [Relaisboard](https://www.amazon.de/gp/product/B01LR87AOC/ref=oh_aui_detailpage_o07_s00?ie=UTF8&psc=1)
