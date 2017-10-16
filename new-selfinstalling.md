@@ -97,9 +97,9 @@ Und falls wir uns mittels SSH als root einloggen wollen, müssen wir die config 
 Hier suchen wir nach folgender Zeile:
 
     #Authentication:
-    LoginGraceTime 120
-    PermitRootLogin without-password
-    StrictMode yes
+    #LoginGraceTime 120
+    #PermitRootLogin without-password
+    #StrictMode yes
 
 und ändert diese wie folgt ab
 
@@ -239,11 +239,11 @@ Damit wir auch bei anderen Betriebsversionen die Funktionalität gegeben ist, m�
 
 und ändern den Parameter
 
-    server.document-root = "/var/www/html/"
+    server.document-root = "/var/www/html"
 
 nach 
 
-    server.document-root = "/var/www/"
+    server.document-root = "/var/www"
 
 und speichern dies mittels "_STRG+o_", "_RETURN_" und schließen mit "_STRG+x_"
 
@@ -361,7 +361,7 @@ Zur Übernahme der Änderungen müssen wir die Konfiguration des Webservers neu 
 
 Als nächstes installieren wir Python 3, da wir die neuste Version von Python nutzen wollen.
 
-    sudo apt-get install sqlite3
+    sudo apt-get install python3
 
 Die Frage ob wir das wirklich wollen, beantworten wir mit ja.
 
@@ -460,7 +460,7 @@ Damit sind unsere Installationsvorbereitungen abgeschlossen und wir können uns 
 
 nun installieren wir noch mjpegstreamer zum streamen des Webcambildes.
 
-    apt-get install subversion libjpeg8-dev imagemagick -y
+    sudo apt-get install subversion libjpeg8-dev imagemagick -y
     svn co https://svn.code.sf.net/p/mjpg-streamer/code/mjpg-streamer/ mjpg-streamer
     cd mjpg-streamer
     make
@@ -547,7 +547,6 @@ Hier die Befehle für Putty:
 
     sudo chmod 666 /var/www/logs/logfile.txt
     sudo chmod 555 /var/sudowebscript.sh
-    sudo chmod 666 /usr/local/lib/python3.4/dist-packages/pi_sht1x/pi_sht1x.log
 
 Der Benutzer 'pi' ist standardmäßig Mitglied in der Gruppe 'gpio' und hat daher Zugriff auf die virtuellen Dateien /sys/class/gpio/ ... Der Webserver läuft aber als Benutzer 'www-data' und ist nicht Mitglied in dieser speziellen Gruppe. Um das zu ändern muss man also den 'www-data' Benutzer der Gruppe 'gpio' hinzufügen und den Webserver neu starten:
 
