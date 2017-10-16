@@ -95,5 +95,5 @@ Sofern nicht Pi Zero W oder Pi 3B:
 * [Kabelabzweigkasten für Raspberry Pi und Relaisboard](https://www.amazon.de/gp/product/B001JMOOXW/ref=oh_aui_detailpage_o04_s00?ie=UTF8&psc=1)
 * geschirmtes CAT-Kabel
 
-##Spezialwerkzeug
+## Spezialwerkzeug
 * [Lochsäge 100mm](https://www.voelkner.de/products/432935/Wolfcraft-Lochsaege-100-mm-5493000-1-St..html)
