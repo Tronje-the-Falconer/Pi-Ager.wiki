@@ -47,7 +47,7 @@ Sofern nicht Pi Zero W oder Pi 3B:
   * [DHT22](https://www.amazon.de/gp/product/B01M9H3GID/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1)
   * [DHT11](https://www.amazon.de/gp/product/B01M7VQLWD/ref=oh_aui_detailpage_o02_s00?ie=UTF8&psc=1)
 * [Sensorgehäuse für SHT75](https://www.voelkner.de/products/25666/Sensorgehaeuse-Schwarz.html)#
-* [passendes Kabel für Sensorgehäuse] 
+* [passendes Kabel für Sensorgehäuse]()
 
 ## Be- und Entlüftung
 * [Wand- und Deckenlüfter 100mm](https://www.voelkner.de/products/98640/Wand-und-Deckenluefter-Eco-Matic-100mm.html)
