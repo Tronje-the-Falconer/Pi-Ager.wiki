@@ -56,6 +56,7 @@ Sofern nicht Pi Zero W oder Pi 3B:
 
 ### Wägezellen
 * [Wägezelle 20KG China] (https://www.amazon.de/gp/product/B00IHUJQ4Q/ref=oh_aui_detailpage_o09_s00?ie=UTF8&psc=1)
+* [Wägezelle 10KG China] (https://www.amazon.de/dp/B00J4FW7YO/ref=cm_sw_r_wa_api_fnl5zb1ZZFX0R)
 
 ### Sensor
 * [Sensirion SHT75](https://www.voelkner.de/products/70227/Feuchte-und-Temperaturesensor-Sht75.html?frm=ffs__SHT%2075)
@@ -64,7 +65,8 @@ Sofern nicht Pi Zero W oder Pi 3B:
   * [DHT22](https://www.amazon.de/gp/product/B01M9H3GID/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1)
   * [DHT11](https://www.amazon.de/gp/product/B01M7VQLWD/ref=oh_aui_detailpage_o02_s00?ie=UTF8&psc=1)
 * [Sensorgehäuse für SHT75](https://www.voelkner.de/products/25666/Sensorgehaeuse-Schwarz.html)#
-* [passendes Kabel für Sensorgehäuse] 
+* [passendes Kabel für Sensorgehäuse](https://www.voelkner.de/products/36611/Kabel-8-Polig-Geschirmt-3m.html) 
+* [passenden Stecker für SHT75 auf Kabel]()
 
 ### Temperatursensoren Fleisch
 
