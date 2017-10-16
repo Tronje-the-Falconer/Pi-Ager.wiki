@@ -182,6 +182,10 @@ Nun aktivieren wir die WLAN-Konfiguration und sehen, ob es geklappt hat:
     sudo ifdown wlan0
     sudo ifup wlan0
 
+Evtl. kann auch ein reboot helfen:
+
+    sudo reboot
+
 Eingabe
 
     iwconfig wlan0
