@@ -1,7 +1,7 @@
 Hier eine Einkaufsliste (meiste Links bei Voelkner.de um Versandkosten zu sparen) für den Reifeschrank. Dies sind nur Vorschläge und können durch eigene ähnliche Positionen ausgetauscht werden:
 
 # Steuerung
-## Raspberry Pi
+### Raspberry Pi
 * [Pi zero W](http://www.whereismypizero.com/)
 
   * Alternativ:
@@ -17,7 +17,7 @@ Hier eine Einkaufsliste (meiste Links bei Voelkner.de um Versandkosten zu sparen
 Sofern nicht Pi Zero W oder Pi 3B:
 * [USB WLAN-Stick](https://www.voelkner.de/products/213356/EDIMAX-WLAN-Stick-N150-Nano-Ew-7811un.html?frm=ffs__EDIMAX%20EW-7811UN)
 
-## Pi-Ager Platine
+#### Pi-Ager Platine
 * [Pi-Ager Platine]()
 * Bauteile Pi-Ager Platine
   * [pi Buchsenleiste](https://www.voelkner.de/products/770924/Econ-Connect-Buchsenleiste-Standard-Anzahl-Reihen-2-Polzahl-je-Reihe-20-BL20-2G8-1-St..html)
