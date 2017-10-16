@@ -1,101 +1,38 @@
 Hier eine Einkaufsliste (meiste Links bei Voelkner.de um Versandkosten zu sparen) für den Reifeschrank. Dies sind nur Vorschläge und können durch eigene ähnliche Positionen ausgetauscht werden:
-
-# Steuerung
+ 
 ### Raspberry Pi
-* [Pi zero W](http://www.whereismypizero.com/)
-
-  * Alternativ:
-  * [Pi zero](http://www.whereismypizero.com/)
-  * [Raspberry Pi 2 ](https://www.voelkner.de/products/776427/Raspberry-Pi-2-Model-B-1-GB-ohne-Betriebssystem.html?frm=ffs__Raspberry)
-  * [Pi 3B](https://www.voelkner.de/products/882046/Raspberry-Pi-3-Model-B-1-GB-ohne-Betriebssystem.html)
-  * [Pi B+](https://www.amazon.de/Raspberry-Model-Mainboard-MicroSD-Speicherkartenslot/dp/B00LPESRUK)
-* [microSDHC Karte](https://www.voelkner.de/products/825742/SanDisk-microSDHC-Karte-16-GB-Ultra-Android-mit-80-MB-s-und-Memory-Zone-Android-App-Class.html?frm=ffs__sandisk%2016) (min. 8GB)
-* [USB Netzteil mit 2 Ausgängen](https://www.voelkner.de/products/808401/LogiLink-USB-Ladegeraet-Steckdose-PA0094-Ausgangsstrom-max.-3400-mA-2-x-USB.html)
-* [2 Micro USB-Kabel](https://www.voelkner.de/products/545808/USB-2.0-Anschlusskabel-1x-USB-2.0-Stecker-A-1x-USB-2.0-Stecker-Micro-B-1-m-Schwarz-UL-zertifizi.html)
-* [Adapter von USB micro B auf USB A Buchse](https://www.amazon.de/gp/product/B002P4TO3I/ref=oh_aui_detailpage_o08_s00?ie=UTF8&psc=1) (sofern Pi Zero oder Pi Zero W gewählt wurde)
-
-Sofern nicht Pi Zero W oder Pi 3B:
-* [USB WLAN-Stick](https://www.voelkner.de/products/213356/EDIMAX-WLAN-Stick-N150-Nano-Ew-7811un.html?frm=ffs__EDIMAX%20EW-7811UN)
-
-### Pi-Ager Platine
-* [Pi-Ager Platine]()
-* Bauteile Pi-Ager Platine
-  * [pi Buchsenleiste](https://www.voelkner.de/products/770924/Econ-Connect-Buchsenleiste-Standard-Anzahl-Reihen-2-Polzahl-je-Reihe-20-BL20-2G8-1-St..html)
-  * [Metallschicht-Widerstand 10kOhm](https://www.voelkner.de/products/876301/Yageo-Metallschicht-Widerstand-10-k-axial-bedrahtet-0207-0.6-W-MF0207FTE52-10K-1-St..html)
-  * [Metallschicht-Widerstand 1kOhm](https://www.voelkner.de/products/876338/Yageo-Metallschicht-Widerstand-1-k-axial-bedrahtet-0207-0.6-W-MF0207FTE52-1K-1-St..html)
-  * 3x [Steckerbuchse 2 polig](https://www.voelkner.de/products/46498/Grundgehaeuse-Mstb-2-5-2-G-5-08.html)
-  * 1x [Steckerbuchse 4 polig](https://www.voelkner.de/products/46510/Grundgehaeuse-Mstb-2-5-4-G-5-08.html)
-  * 3x [Steckerbuchse 5 polig](https://www.voelkner.de/products/46517/Grundgehaeuse-Mstb-2-5-5-G-5-08.html)
-  * 3x [Stecker 2 polig](https://www.voelkner.de/products/46503/Steckerteil-Mstb-2-5-2-St-5-08.html)
-  * 1x [Stecker 4 polig](https://www.voelkner.de/products/46516/Steckerteil-Mstb-2-5-4-St-5-08.html)
-  * 3x [Stecker 5 polig](https://www.voelkner.de/products/46523/Steckerteil-Mstb-2-5-5-St-5-08.html)
-  * Anstelle der Buchsen-Stecker-Lösung können auch alternativ entsprechende Schraubklemmblöcke verwendet werden:
-    * 3x [Schraubklemmblock 3 polig](https://www.voelkner.de/products/813542/Degson-Schraubklemmblock-2.08-mm-Polzahl-3-DG127-5.08-03P-14-00AH-Gruen-1-St..html)
-    * 8x [Schraubklemmblock 2 polig](https://www.voelkner.de/products/813540/Degson-Schraubklemmblock-2.08-mm-Polzahl-2-DG127-5.08-02P-14-00AH-Gruen-1-St..html)
-  * [Stiftleiste 2 reihig](https://www.voelkner.de/products/187967/Stiftleiste-2x36-polig-Gerade-Rm-2-54.html)
-  * [Stiftleiste 1 reihig](https://www.voelkner.de/products/215043/Stiftleiste-Gerade-Rm-2-54-1-X-40-Pol.html)
-  * 2x [90° Buchsenleiste 10 fach](https://www.voelkner.de/products/955090/Connfly-Buchsenleiste-Standard-Anzahl-Reihen-1-Polzahl-je-Reihe-10-1498286-1-St..html)
-  * 2x [90° Buchsenleiste 3 fach](https://www.voelkner.de/products/955462/Connfly-Buchsenleiste-Standard-Anzahl-Reihen-1-Polzahl-je-Reihe-3-1498281-1-St..html)
-  * [Buchsenleiste 1 reihig](https://www.voelkner.de/products/215681/Buchsenleiste-Gerade-Rm-2-54-1x40-Pol.html)
-  
-* Optional:
-  * 4x [2,5 mm Klinkenbuchse]()
-  * [StepUp Wandler](https://www.amazon.de/gp/product/B01L1UUMQY/ref=oh_aui_detailpage_o02_s00?ie=UTF8&psc=1)
-  * [HX711 Modul für Wägezellenunterstützung](https://www.amazon.de/dp/B01I37IWYM/ref=cm_sw_r_wa_api_8ol5zb1ZZFX0R)
-
-### Relaisboard
-* [Relaisboard](https://www.amazon.de/gp/product/B01LR87AOC/ref=oh_aui_detailpage_o07_s00?ie=UTF8&psc=1)
-* [8 Printrelais](https://www.voelkner.de/products/937098/AFE-Printrelais-5-V-DC-20-A-1-Schliesser-BRF-SS-105DM-1-St..html)
-
-# Hardware
-* Kühlschrank (am schönsten natürlich mit Glasscheibentür)
-
-### Webcam
-* [Webcam](https://www.amazon.de/gp/product/B00LLWASXK/ref=oh_aui_detailpage_o03_s00?ie=UTF8&psc=1)
-  * oder eine von Raspberry Pi unterstützte: https://elinux.org/RPi_USB_Webcams
-
-### Wägezellen
-* [Wägezelle 20KG China] (https://www.amazon.de/gp/product/B00IHUJQ4Q/ref=oh_aui_detailpage_o09_s00?ie=UTF8&psc=1)
-* [Wägezelle 10KG China] (https://www.amazon.de/dp/B00J4FW7YO/ref=cm_sw_r_wa_api_fnl5zb1ZZFX0R)
-
+ * [Raspberry Pi 2 ](https://www.voelkner.de/products/776427/Raspberry-Pi-2-Model-B-1-GB-ohne-Betriebssystem.html?frm=ffs__Raspberry)
+ oder [Pi zero](http://www.whereismypizero.com/) oder [Pi 3B](https://www.voelkner.de/products/882046/Raspberry-Pi-3-Model-B-1-GB-ohne-Betriebssystem.html) oder [Pi B+](https://www.amazon.de/Raspberry-Model-Mainboard-MicroSD-Speicherkartenslot/dp/B00LPESRUK)
+ * evtl. Gehäuse für Raspberry
+ * [microSDHC Karte](https://www.voelkner.de/products/825742/SanDisk-microSDHC-Karte-16-GB-Ultra-Android-mit-80-MB-s-und-Memory-Zone-Android-App-Class.html?frm=ffs__sandisk%2016) (min. 8GB)
+ * [USB Netzteil mit 2 Ausgängen](https://www.voelkner.de/products/808401/LogiLink-USB-Ladegeraet-Steckdose-PA0094-Ausgangsstrom-max.-3400-mA-2-x-USB.html)
+ * [2 Micro USB-Kabel](https://www.voelkner.de/products/545808/USB-2.0-Anschlusskabel-1x-USB-2.0-Stecker-A-1x-USB-2.0-Stecker-Micro-B-1-m-Schwarz-UL-zertifizi.html)
+ * [USB WLAN-Stick](https://www.voelkner.de/products/213356/EDIMAX-WLAN-Stick-N150-Nano-Ew-7811un.html?frm=ffs__EDIMAX%20EW-7811UN) (sofern nicht Pi 3B)
+ * [Adapter von USB micro B auf USB A Buchse](https://www.voelkner.de/products/531709/USB-2.0-Anschlusskabel-1x-USB-2.0-Stecker-Micro-B-1x-USB-2.0-Buchse-A-0.50-m-Schwarz-mit-OTG-Fu.html?frm=ffs__usb%20a%20buchse%20a) (sofern Pi Zero gewählt wurde)
+ * [Jumperkabel](https://www.voelkner.de/products/664481/Raspberry-Pi-Verbindungskabel-RB-CB1-25.html)
+ * [Relaisboard](https://www.amazon.de/tinxi-Optokoppler-passend-Arduino-Raspberry/dp/B01C2IN2U2/ref=sr_1_1?ie=UTF8&qid=1487192852&sr=8-1&keywords=raspberry+relais)
+ 
 ### Sensor
-* [Sensirion SHT75](https://www.voelkner.de/products/70227/Feuchte-und-Temperaturesensor-Sht75.html?frm=ffs__SHT%2075)
-
-  * Unterstützt (aber nicht empfohlen):
-  * [DHT22](https://www.amazon.de/gp/product/B01M9H3GID/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1)
-  * [DHT11](https://www.amazon.de/gp/product/B01M7VQLWD/ref=oh_aui_detailpage_o02_s00?ie=UTF8&psc=1)
-* [Sensorgehäuse für SHT75](https://www.voelkner.de/products/25666/Sensorgehaeuse-Schwarz.html)#
-* [passendes Kabel für Sensorgehäuse](https://www.voelkner.de/products/36611/Kabel-8-Polig-Geschirmt-3m.html) 
-* [passenden Stecker für SHT75 auf Kabel](https://www.voelkner.de/products/778524/Econ-Connect-Buchsenleiste-Standard-Anzahl-Reihen-2-Polzahl-je-Reihe-4-FHS43D8G-1-St..html)
-
-### Temperatursensoren Fleisch
-
-
-### Be- und Entlüftung
-* [Wand- und Deckenlüfter 100mm](https://www.voelkner.de/products/98640/Wand-und-Deckenluefter-Eco-Matic-100mm.html)
-* [Aussengitter 100mm mit Fliegennetz](https://www.voelkner.de/products/162455/Aussengitter-100-M-Fliegennetz-Ws.html)
-* [Ablufthaube 100mm mit Fallklappe](https://www.voelkner.de/products/162465/Ablufthaube-100-Weiss.html)
-* [Jalousieklappe 100mm](https://www.voelkner.de/products/162471/Jalousieklappe-Nw-100-Weiss.html)
-* Optional:
-  * [Umluftunterstützung](https://www.amazon.de/gp/product/B01I6H5HHO/ref=oh_aui_detailpage_o07_s00?ie=UTF8&psc=1)
-
-### Befeuchtung
-* [Luftbefeuchter](https://www.amazon.de/gp/product/B0047O0LKE/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1)
-
-### Heizung
-* [Heizkabel](https://www.amazon.de/Trixie-76082-Heizkabel-50-00/dp/B003087SHC/ref=sr_1_3?ie=UTF8&qid=1487192650&sr=8-3&keywords=heizkabel)
-
-### Entfeuchtung
-* [Entfeuchter](https://www.voelkner.de/products/822590/Renkforce-Luftentfeuchter-20-m-0.011-l-h-Weiss-Blau-HD-68W.html)
-
-### Display
-* [2.8" Nextion TFT HMI Display ENHANCED](http://www.komputer.de/zen/index.php?main_page=product_info&cPath=30&products_id=384)
-
-### Diverses
-* Stromkabel
-* [Steckdosen](https://www.voelkner.de/products/8066/Schutzsteckdose-IP44-Feuchtraum-LED-2-fach-16-A-230-V.html#tech-data)
-* [Kabelabzweigkasten für Raspberry Pi und Relaisboard](https://www.amazon.de/gp/product/B001JMOOXW/ref=oh_aui_detailpage_o04_s00?ie=UTF8&psc=1)
-* geschirmtes CAT-Kabel
-
+ * [Sensirion SHT75](https://www.voelkner.de/products/70227/Feuchte-und-Temperaturesensor-Sht75.html?frm=ffs__SHT%2075)
+ * [Sensorgehäuse](https://www.voelkner.de/products/25666/Sensorgehaeuse-Schwarz.html)
+ * [2-3m geschirmtes Lankabel]()
+ 
+ 
+### Kühlschrank
+ * Kühlschrank (am schönsten natürlich mit Glasscheibentür)
+ Be und Entlüftung
+ * [Wand- und Deckenlüfter 100mm](https://www.voelkner.de/products/98640/Wand-und-Deckenluefter-Eco-Matic-100mm.html)
+ * [Aussengitter 100mm mit Fliegennetz](https://www.voelkner.de/products/162455/Aussengitter-100-M-Fliegennetz-Ws.html)
+ * [Ablufthaube 100mm mit Fallklappe](https://www.voelkner.de/products/162465/Ablufthaube-100-Weiss.html)
+ * [Jalousieklappe 100mm](https://www.voelkner.de/products/162471/Jalousieklappe-Nw-100-Weiss.html)
+ * [Steckdosen](https://www.voelkner.de/products/8066/Schutzsteckdose-IP44-Feuchtraum-LED-2-fach-16-A-230-V.html#tech-data)
+ * Kabel
+ 
+ 
+ 
+### Befeuchtung / Heizung
+ * [Luftbefeuchter](https://www.amazon.de/Medisana-UHW-Ultraschall-Luftbefeuchter-Liter-30m%C2%B2/dp/B0047O0LKE/ref=sr_1_3?ie=UTF8&qid=1487192493&sr=8-3&keywords=luftbefeuchter)
+ * [Heizkabel](https://www.amazon.de/Trixie-76082-Heizkabel-50-00/dp/B003087SHC/ref=sr_1_3?ie=UTF8&qid=1487192650&sr=8-3&keywords=heizkabel)
+ 
 ### Spezialwerkzeug
-* [Lochsäge 100mm](https://www.voelkner.de/products/432935/Wolfcraft-Lochsaege-100-mm-5493000-1-St..html)
+ * [Lochsäge 100mm](https://www.voelkner.de/products/432935/Wolfcraft-Lochsaege-100-mm-5493000-1-St..html)
