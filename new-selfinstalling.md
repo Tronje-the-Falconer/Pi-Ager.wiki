@@ -405,13 +405,11 @@ Um die Sensor und Zustände in einer Grafischen Kurve sichbar zu machen, benöti
 
     git clone https://github.com/commx/python-rrdtool.git
     cd python-rrdtool
-    sudo python3.4 setup.py install
+    sudo python3 setup.py install
 
 Und wechseln in das home-verzeichnis zurück:
 
     cd ..
-
-Die Frage ob wir das wirklich wollen, beantworten wir mit ja.
 
 [nach oben](#inhalt)
 
@@ -482,7 +480,7 @@ erstellen ein Startscript
 
     sudo nano /opt/mjpg-streamer/webcam.sh
 
-mit dem Inhalt
+mit dem Inhalt (ohne Zeilenumbruch)
 
     #!/bin/bash
     /opt/mjpg-streamer/mjpg_streamer -i "/opt/mjpg-streamer/input_uvc.so -d /dev/video0 -y -n -f 2" -o "/opt/mjpg-streamer/output_http.so -n -w /opt/mjpg-streamer/www" &
