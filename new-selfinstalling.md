@@ -532,6 +532,18 @@ ein:
 
 Und speichern mittels _STRG+O_ und beenden mit _STRG+X_
 
+Als nächstes kümmern wir uns um den Autostart des Schranks. Hiermit wird z.B. ermöglicht, das der Schrank nach einem Stromausfall automatisch wieder anläuft.
+Als erstes öffnen wir die Datei für den Autostart:
+
+    sudo nano /etc/rc.local
+
+und tragen folgendes ein:
+
+   # By default this script does nothing.
+   /opt/pi-ager/pi-ager.sh
+
+speichern dies mittels "_STRG+o_", "_RETURN_" und schließen mit "_STRG+x_"
+
 Nun benötigen wir noch eine .htcredentials Datei für die Settingsseite, die unseren User und sein Passwort enthält.
 Dazu Benutzen wir das Online-Tool [https://websistent.com/tools/htdigest-generator-tool/](https://websistent.com/tools/htdigest-generator-tool/)
 
@@ -555,6 +567,7 @@ Hier die Befehle für Putty:
 
     sudo chmod 666 /var/www/logs/logfile.txt
     sudo chmod 555 /var/sudowebscript.sh
+    sudo chmod +x /opt/pi-ager/pi-ager.sh
 
 Der Benutzer 'pi' ist standardmäßig Mitglied in der Gruppe 'gpio' und hat daher Zugriff auf die virtuellen Dateien /sys/class/gpio/ ... Der Webserver läuft aber als Benutzer 'www-data' und ist nicht Mitglied in dieser speziellen Gruppe. Um das zu ändern muss man also den 'www-data' Benutzer der Gruppe 'gpio' hinzufügen und den Webserver neu starten:
 
