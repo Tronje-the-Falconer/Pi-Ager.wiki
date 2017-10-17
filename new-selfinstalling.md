@@ -539,8 +539,8 @@ Als erstes öffnen wir die Datei für den Autostart:
 
 und tragen folgendes ein:
 
-   #By default this script does nothing.
-   /opt/pi-ager/pi-ager.sh
+    #By default this script does nothing.
+    /opt/pi-ager/pi-ager.sh
 
 speichern dies mittels "_STRG+o_", "_RETURN_" und schließen mit "_STRG+x_"
 
