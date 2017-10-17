@@ -576,46 +576,49 @@ und tragen diese als Startroutine ein
     sudo update-rc.d pi-ager-main.sh defaults
 
 
-########################
+Jetzt legen wir die zweite Datei an:
 
-sudo nano /etc/init.d/pi-ager-scale.sh
+    sudo nano /etc/init.d/pi-ager-scale.sh
 
-#! /bin/sh
-### BEGIN INIT INFO
-# Provides: pi-ager-scale.sh
-# Required-Start: $syslog
-# Required-Stop: $syslog
-# Default-Start: 2 3 4 5
-# Default-Stop: 0 1 6
-# Short-Description: pi-ager scale.py
-# Description:
-### END INIT INFO
+    #! /bin/sh
+    ### BEGIN INIT INFO
+    # Provides: pi-ager-scale.sh
+    # Required-Start: $syslog
+    # Required-Stop: $syslog
+    # Default-Start: 2 3 4 5
+    # Default-Stop: 0 1 6
+    # Short-Description: pi-ager scale.py
+    # Description:
+    ### END INIT INFO
+    
+    case "$1" in
+        start)
+            echo "pi-ager scale.py wird gestartet"
+            # Starte Programm
+            /usr/bin/python3 /opt/pi-ager/scale.py > /dev/null 2>/dev/null
+	    echo "startvorgang abgeschlossen"
+            ;;
+        stop)
+            echo "pi-ager scale.py wird beendet"
+            # Beende Programm
+            pkill -f scale.py
+            ;;
+        *)
+            echo "Benutzt: /etc/init.d/pi-ager-scale.sh {start|stop}"
+            exit 1
+            ;;
+    esac
  
-case "$1" in
-    start)
-        echo "pi-ager scale.py wird gestartet"
-        # Starte Programm
-        /usr/bin/python3 /opt/pi-ager/scale.py > /dev/null 2>/dev/null
-		echo "startvorgang abgeschlossen"
-        ;;
-    stop)
-        echo "pi-ager scale.py wird beendet"
-        # Beende Programm
-        pkill -f scale.py
-        ;;
-    *)
-        echo "Benutzt: /etc/init.d/pi-ager-scale.sh {start|stop}"
-        exit 1
-        ;;
-esac
- 
-exit 0
-
-sudo chmod 755 /etc/init.d/pi-ager-scale.sh
-
-sudo update-rc.d pi-ager-scale.sh defaults
+    exit 0
 
 speichern dies mittels "_STRG+o_", "_RETURN_" und schließen mit "_STRG+x_"
+auch dieser Datei vergeben wir das Recht ausführbar zu sein:
+
+    sudo chmod 755 /etc/init.d/pi-ager-scale.sh
+
+und tragen sie in der Autostartroutine ein:
+
+    sudo update-rc.d pi-ager-scale.sh defaults
 
 Nun benötigen wir noch eine .htcredentials Datei für die Settingsseite, die unseren User und sein Passwort enthält.
 Dazu Benutzen wir das Online-Tool [https://websistent.com/tools/htdigest-generator-tool/](https://websistent.com/tools/htdigest-generator-tool/)
