@@ -551,7 +551,7 @@ Als nächstes kümmern wir uns um den Autostart des Schranks. Hiermit wird z.B. 
         start)
             echo "pi-ager main.py wird gestartet"
             # Starte Programm
-            /usr/bin/python3 /opt/pi-ager/main.py > /dev/null 2>/dev/null
+            /usr/bin/python3 /opt/pi-ager/main.py > /dev/null 2>/dev/null &
             echo "startvorgang abgeschlossen"
             ;;
         stop)
@@ -595,7 +595,7 @@ Jetzt legen wir die zweite Datei an:
         start)
             echo "pi-ager scale.py wird gestartet"
             # Starte Programm
-            /usr/bin/python3 /opt/pi-ager/scale.py > /dev/null 2>/dev/null
+            /usr/bin/python3 /opt/pi-ager/scale.py > /dev/null 2>/dev/null &
 	    echo "startvorgang abgeschlossen"
             ;;
         stop)
