@@ -532,15 +532,88 @@ ein:
 
 Und speichern mittels _STRG+O_ und beenden mit _STRG+X_
 
-Als nächstes kümmern wir uns um den Autostart des Schranks. Hiermit wird z.B. ermöglicht, das der Schrank nach einem Stromausfall automatisch wieder anläuft.
-Als erstes öffnen wir die Datei für den Autostart:
+Als nächstes kümmern wir uns um den Autostart des Schranks. Hiermit wird z.B. ermöglicht, das der Schrank nach einem Stromausfall automatisch wieder anläuft. Dazu legen wir zwei Dateien an:
 
-    sudo nano /etc/rc.local
+    sudo nano /etc/init.d/pi-ager-main.sh
 
-und tragen folgendes ein:
+    #! /bin/sh
+    ### BEGIN INIT INFO
+    # Provides: pi-ager-main.sh
+    # Required-Start: $syslog
+    # Required-Stop: $syslog
+    # Default-Start: 2 3 4 5
+    # Default-Stop: 0 1 6
+    # Short-Description: pi-ager main.py
+    # Description:
+    ### END INIT INFO
+    
+    case "$1" in
+        start)
+            echo "pi-ager main.py wird gestartet"
+            # Starte Programm
+            /usr/bin/python3 /opt/pi-ager/main.py > /dev/null 2>/dev/null
+            echo "startvorgang abgeschlossen"
+            ;;
+        stop)
+            echo "pi-ager main.py wird beendet"
+            # Beende Programm
+            pkill -f main.py
+            ;;
+        *)
+            echo "Benutzt: /etc/init.d/pi-ager-main.sh {start|stop}"
+            exit 1
+            ;;
+    esac
+ 
+    exit 0
 
-    # By default this script does nothing.
-    /opt/pi-ager/pi-ager.sh
+speichern dies mittels "_STRG+o_", "_RETURN_" und schließen mit "_STRG+x_" und vergeben der Datei dann das Recht ausführbar zu sein
+
+    sudo chmod 755 /etc/init.d/pi-ager-main.sh
+
+und tragen diese als Startroutine ein
+
+    sudo update-rc.d pi-ager-main.sh defaults
+
+
+########################
+
+sudo nano /etc/init.d/pi-ager-scale.sh
+
+#! /bin/sh
+### BEGIN INIT INFO
+# Provides: pi-ager-scale.sh
+# Required-Start: $syslog
+# Required-Stop: $syslog
+# Default-Start: 2 3 4 5
+# Default-Stop: 0 1 6
+# Short-Description: pi-ager scale.py
+# Description:
+### END INIT INFO
+ 
+case "$1" in
+    start)
+        echo "pi-ager scale.py wird gestartet"
+        # Starte Programm
+        /usr/bin/python3 /opt/pi-ager/scale.py > /dev/null 2>/dev/null
+		echo "startvorgang abgeschlossen"
+        ;;
+    stop)
+        echo "pi-ager scale.py wird beendet"
+        # Beende Programm
+        pkill -f scale.py
+        ;;
+    *)
+        echo "Benutzt: /etc/init.d/pi-ager-scale.sh {start|stop}"
+        exit 1
+        ;;
+esac
+ 
+exit 0
+
+sudo chmod 755 /etc/init.d/pi-ager-scale.sh
+
+sudo update-rc.d pi-ager-scale.sh defaults
 
 speichern dies mittels "_STRG+o_", "_RETURN_" und schließen mit "_STRG+x_"
 
@@ -567,7 +640,6 @@ Hier die Befehle für Putty:
 
     sudo chmod 666 /var/www/logs/logfile.txt
     sudo chmod 555 /var/sudowebscript.sh
-    sudo chmod +x /opt/pi-ager/pi-ager.sh
 
 Der Benutzer 'pi' ist standardmäßig Mitglied in der Gruppe 'gpio' und hat daher Zugriff auf die virtuellen Dateien /sys/class/gpio/ ... Der Webserver läuft aber als Benutzer 'www-data' und ist nicht Mitglied in dieser speziellen Gruppe. Um das zu ändern muss man also den 'www-data' Benutzer der Gruppe 'gpio' hinzufügen und den Webserver neu starten:
 
