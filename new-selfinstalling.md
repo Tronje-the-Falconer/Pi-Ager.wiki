@@ -532,7 +532,7 @@ ein:
 
 Und speichern mittels _STRG+O_ und beenden mit _STRG+X_
 
-Als nächstes kümmern wir uns um den Autostart des Schranks. Hiermit wird z.B. ermöglicht, das der Schrank nach einem Stromausfall automatisch wieder anläuft. Dazu legen wir zwei Dateien an:
+Als nächstes kümmern wir uns um den Autostart des Schranks. Hiermit wird z.B. ermöglicht, das der Schrank nach einem Stromausfall automatisch wieder anläuft. Dazu legen wir eine Datei an:
 
     sudo nano /etc/init.d/pi-ager-main.sh
 
@@ -571,54 +571,22 @@ speichern dies mittels "_STRG+o_", "_RETURN_" und schließen mit "_STRG+x_" und 
 
     sudo chmod 755 /etc/init.d/pi-ager-main.sh
 
-und tragen diese als Startroutine ein
+das ganze testen wir auf Funktion indem wir folgenden Befehl auf der Konsole eingeben:
+
+    sudo /etc/init.d/pi-ager-main.sh start
+
+es sollte folgende ausgabe erscheinen:
+
+    pi-ager main.py wird gestartet
+    startvorgang abgeschlossen
+
+danach landen wir wieder im sogenannten Prompt und können einen weiteren Befehl absetzen, der den Dienst wieder stoppt:
+
+    sudo /etc/init.d/pi-ager-main.sh stop
+
+Wenn dies alles erfolgreich war tragen diese Datei als Startroutine ein
 
     sudo update-rc.d pi-ager-main.sh defaults
-
-
-Jetzt legen wir die zweite Datei an:
-
-    sudo nano /etc/init.d/pi-ager-scale.sh
-
-    #! /bin/sh
-    ### BEGIN INIT INFO
-    # Provides: pi-ager-scale.sh
-    # Required-Start: $syslog
-    # Required-Stop: $syslog
-    # Default-Start: 2 3 4 5
-    # Default-Stop: 0 1 6
-    # Short-Description: pi-ager scale.py
-    # Description:
-    ### END INIT INFO
-    
-    case "$1" in
-        start)
-            echo "pi-ager scale.py wird gestartet"
-            # Starte Programm
-            /usr/bin/python3 /opt/pi-ager/scale.py > /dev/null 2>/dev/null &
-	    echo "startvorgang abgeschlossen"
-            ;;
-        stop)
-            echo "pi-ager scale.py wird beendet"
-            # Beende Programm
-            pkill -f scale.py
-            ;;
-        *)
-            echo "Benutzt: /etc/init.d/pi-ager-scale.sh {start|stop}"
-            exit 1
-            ;;
-    esac
- 
-    exit 0
-
-speichern dies mittels "_STRG+o_", "_RETURN_" und schließen mit "_STRG+x_"
-auch dieser Datei vergeben wir das Recht ausführbar zu sein:
-
-    sudo chmod 755 /etc/init.d/pi-ager-scale.sh
-
-und tragen sie in der Autostartroutine ein:
-
-    sudo update-rc.d pi-ager-scale.sh defaults
 
 Nun benötigen wir noch eine .htcredentials Datei für die Settingsseite, die unseren User und sein Passwort enthält.
 Dazu Benutzen wir das Online-Tool [https://websistent.com/tools/htdigest-generator-tool/](https://websistent.com/tools/htdigest-generator-tool/)
