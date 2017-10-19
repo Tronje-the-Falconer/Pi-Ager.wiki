@@ -642,7 +642,10 @@ Jetzt müssen wir noch ein paar Schreibrechte über Putty oder über FileZilla a
 Hier die Befehle für Putty:
 
     sudo chmod 666 /var/www/logs/logfile.txt
+    sudo chmod 644 /var/www/config/pi-ager.sqlite3
+    sudo chown -R www-data:www-data /var/www/config/pi-ager.sqlite3
     sudo chmod 555 /var/sudowebscript.sh
+    
 
 Der Benutzer 'pi' ist standardmäßig Mitglied in der Gruppe 'gpio' und hat daher Zugriff auf die virtuellen Dateien /sys/class/gpio/ ... Der Webserver läuft aber als Benutzer 'www-data' und ist nicht Mitglied in dieser speziellen Gruppe. Um das zu ändern muss man also den 'www-data' Benutzer der Gruppe 'gpio' hinzufügen und den Webserver neu starten:
 
