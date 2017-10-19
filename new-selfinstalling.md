@@ -312,7 +312,7 @@ und starten den Webserver neu
 Jetzt installieren wir PHP5 unterstützung für lighttpd
 
     sudo apt-get update
-    sudo apt-get install php5-common php5-cgi php5
+    sudo apt-get install php5-common php5-cgi php5 php5-sqlite
 
 Die Frage ob wir das wirklich wollen beantworten wir mit ja.
 
