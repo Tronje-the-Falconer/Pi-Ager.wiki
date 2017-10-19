@@ -642,7 +642,7 @@ Jetzt müssen wir noch ein paar Schreibrechte über Putty oder über FileZilla a
 Hier die Befehle für Putty:
 
     sudo chmod 666 /var/www/logs/logfile.txt
-    sudo chmod 644 /var/www/config/pi-ager.sqlite3
+    sudo chmod 664 /var/www/config/pi-ager.sqlite3
     sudo chown -R www-data:www-data /var/www/config/pi-ager.sqlite3
     sudo chmod 555 /var/sudowebscript.sh
     
