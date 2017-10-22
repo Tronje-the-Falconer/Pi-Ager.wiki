@@ -298,6 +298,12 @@ Folgende Zeilen werden unter server.modules += („mod_auth“) hinzugefügt:
                                         "realm" => "Pi-Ager",
                                         "require" => "user=pi-ager"
                                        ),
+                                        "/main.php" =>
+                                       (
+                                        "method"  => "digest",
+                                        "realm"   => "Pi-Ager",
+                                        "require" => "valid-user" 
+                                        )
                                       )
 
 speichern dies mittels "_STRG+o_", "_RETURN_" und schließen mit "_STRG+x_"
