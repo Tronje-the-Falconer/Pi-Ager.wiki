@@ -298,7 +298,7 @@ Folgende Zeilen werden unter server.modules += („mod_auth“) hinzugefügt:
                                         "realm" => "Pi-Ager",
                                         "require" => "user=pi-ager"
                                        ),
-                                        "/main.php" =>
+                                        "/admin.php" =>
                                        (
                                         "method"  => "digest",
                                         "realm"   => "Pi-Ager",
