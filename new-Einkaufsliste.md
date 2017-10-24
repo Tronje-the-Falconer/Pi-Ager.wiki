@@ -20,6 +20,8 @@ Sofern nicht Pi Zero W oder Pi 3B:
 ### Pi-Ager Platine
 * [Pi-Ager Platine]()
 * Bauteile Pi-Ager Platine
+  * [Reichelt Einkaufsliste](https://www.reichelt.de/my/1395533)
+  * oder:
   * [pi Buchsenleiste](https://www.voelkner.de/products/770924/Econ-Connect-Buchsenleiste-Standard-Anzahl-Reihen-2-Polzahl-je-Reihe-20-BL20-2G8-1-St..html)
   * [Metallschicht-Widerstand 10kOhm](https://www.voelkner.de/products/876301/Yageo-Metallschicht-Widerstand-10-k-axial-bedrahtet-0207-0.6-W-MF0207FTE52-10K-1-St..html)
   * [Metallschicht-Widerstand 1kOhm](https://www.voelkner.de/products/876338/Yageo-Metallschicht-Widerstand-1-k-axial-bedrahtet-0207-0.6-W-MF0207FTE52-1K-1-St..html)
