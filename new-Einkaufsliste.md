@@ -23,8 +23,14 @@ Sofern nicht Pi Zero W oder Pi 3B:
 * Bauteile Pi-Ager Platine
   * [Reichelt Einkaufsliste](https://www.reichelt.de/my/1395533) (R.WK.) 
     1. SMD Bauteile für zusätzliche Temperaturmessung
-        - Spannungsregler 3.3V [LP 2985 IM5-3,3](https://www.reichelt.de/ICs-LMC-LS-/LP-2985-IM5-3-3/3/index.html?ACTION=3&LA=5&ARTICLE=109425&GROUPID=5467&artnr=LP+2985+IM5-3%2C3) (R.WK.)
-        - 12-bit A/D Converter [MCP 3204-CI/SL](https://www.reichelt.de/ICs-MCP-3-5-/MCP-3204-CI-SL/3/index.html?ACTION=3&LA=5&ARTICLE=90078&GROUPID=5472&artnr=MCP+3204-CI%2FSL) (R.WK.)
+        - Spannungsregler 3.3V [LP 2985 IM5-3,3](https://www.reichelt.de/ICs-LMC-LS-/LP-2985-IM5-3-3/3/index.html?ACTION=3&LA=5&ARTICLE=109425&GROUPID=5467&artnr=LP+2985+IM5-3%2C3) (R.Ekl.)
+        - 12-bit A/D Converter [MCP 3204-CI/SL](https://www.reichelt.de/ICs-MCP-3-5-/MCP-3204-CI-SL/3/index.html?ACTION=3&LA=5&ARTICLE=90078&GROUPID=5472&artnr=MCP+3204-CI%2FSL) (R.Ekl.)
+        - SMD-Widerstand 0805 47kOhm 0,1%[MCP 3204-CI/SL](https://www.reichelt.de/SMD-0805-von-1-bis-910-kOhm/SPR-0805-47-0K/3/index.html?ACTION=3&LA=5&ARTICLE=123351&GROUPID=7971&artnr=SPR-0805+47%2C0K) (R.Ekl.)
+
+
+
+
+
 
 * oder:
   * [pi Buchsenleiste](https://www.voelkner.de/products/770924/Econ-Connect-Buchsenleiste-Standard-Anzahl-Reihen-2-Polzahl-je-Reihe-20-BL20-2G8-1-St..html)
