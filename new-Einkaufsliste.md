@@ -26,9 +26,10 @@ Sofern nicht Pi Zero W oder Pi 3B:
     1. Hauptkomponennten für die Pi-Ager Platine
         - 1 x Buchsenleisten 2,54 mm, 1X04, gerade - [MPE 094-1-003](https://www.reichelt.de/Buchsenleisten/MPE-094-1-003/3/index.html?ACTION=3&LA=5&ARTICLE=119912&GROUPID=7435&artnr=MPE+094-1-003) (Reichelt)
         - 1 x Buchsenleisten 2,54 mm, 1X04, gerade - [MPE 094-1-004](https://www.reichelt.de/Buchsenleisten/MPE-094-1-004/3/index.html?ACTION=3&LA=5&ARTICLE=119913&GROUPID=7435&artnr=MPE+094-1-004) (Reichelt)
-        - 1 x Buchsenleisten 2,54 mm, 1X04, gerade - [MPE 094-1-006](https://www.reichelt.de/Buchsenleisten/MPE-094-1-006/3/index.html?ACTION=3&LA=5&ARTICLE=119915&GROUPID=7435&artnr=MPE+094-1-006) (Reichelt)
-
-
+        - 1 x Buchsenleisten 2,54 mm, 1X04, gerade - [MPE 094-1-006](https://www.reichelt.de/Buchsenleisten/MPE-094-1-006/3/index.html?ACTION=3&LA=5&ARTICLE=119915&GROUPID=7435&artnr=MPE+094-1-006) (Reichelt)    
+        - 1 x JUMPER RM2,54 schwarz - [JUMPER 2,54 SW ](https://www.reichelt.de/Stiftleisten/JUMPER-2-54-SW/3/index.html?ACTION=3&LA=5&ARTICLE=9017&GROUPID=7434&artnr=JUMPER+2%2C54+SW) (Reichelt)
+        - 1 x Stiftleisten 2,54 mm, 1X36, gerade- [MPE 087-1-036](https://www.reichelt.de/Stiftleisten/MPE-087-1-036/3/index.html?ACTION=3&LA=5&ARTICLE=119890&GROUPID=7434&artnr=MPE+087-1-036) (Reichelt)
+        - 1 x Stiftleisten 2,54 mm, 2X20, gerade- [MPE 087-2-040](https://www.reichelt.de/Stiftleisten/MPE-087-2-040/3/index.html?ACTION=3&LA=5&ARTICLE=119900&GROUPID=7434&artnr=MPE+087-2-040) (Reichelt)
        
     1. SMD Bauteile für den Hardware Alarm
         - 1 x BC 848A Transistor SMD NPN -  [BC 848B SMD](https://www.reichelt.de/BC-Transistoren/BC-848B-SMD/3/index.html?ACTION=3&LA=5&ARTICLE=18565&GROUPID=7206&artnr=BC+848B+SMD) (Reichelt)
