@@ -23,7 +23,8 @@ Sofern nicht Pi Zero W oder Pi 3B:
 * Bauteile Pi-Ager Platine
   * (R) [Reichelt Einkaufsliste](https://www.reichelt.de/my/1395533)
   * SMD Bauteile für zusätzliche Temperaturmessung
-    - (R)Spannungsregler, 3.3V, 150 mA, SOT-23-5, LORB [LP 2985 IM5-3,3] (https://www.reichelt.de/ICs-LMC-LS-/LP-2985-IM5-3-3/3/index.html?ACTION=3&LA=5&ARTICLE=109425&GROUPID=5467&artnr=LP+2985+IM5-3%2C3)
+    - (R)Spannungsregler, 3.3V, 150 mA, SOT-23-5, LORB 
+      [LP 2985 IM5-3,3](https://www.reichelt.de/ICs-LMC-LS-/LP-2985-IM5-3-3/3/index.html?ACTION=3&LA=5&ARTICLE=109425&GROUPID=5467&artnr=LP+2985+IM5-3%2C3)
 
 
 * oder:
