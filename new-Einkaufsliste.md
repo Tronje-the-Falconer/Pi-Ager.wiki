@@ -74,27 +74,6 @@ Sofern nicht Pi Zero W oder Pi 3B:
         - 3 x Anschlussklemmensystem 5-pol RM5,08 - [AKL 249-05](https://www.reichelt.de/Steckbare-Anschlussklemmen/AKL-249-05/3/index.html?ACTION=3&LA=517&ARTICLE=36689&GROUPID=7543&trstct=lsbght_sldr::36696) (Reichelt - nicht im Warenkorb enthalten) 
 
 
-
-* oder:
-  * [pi Buchsenleiste](https://www.voelkner.de/products/770924/Econ-Connect-Buchsenleiste-Standard-Anzahl-Reihen-2-Polzahl-je-Reihe-20-BL20-2G8-1-St..html)
-  * [Metallschicht-Widerstand 10kOhm](https://www.voelkner.de/products/876301/Yageo-Metallschicht-Widerstand-10-k-axial-bedrahtet-0207-0.6-W-MF0207FTE52-10K-1-St..html)
-  * [Metallschicht-Widerstand 1kOhm](https://www.voelkner.de/products/876338/Yageo-Metallschicht-Widerstand-1-k-axial-bedrahtet-0207-0.6-W-MF0207FTE52-1K-1-St..html)
-  * 3x [Steckerbuchse 2 polig](https://www.voelkner.de/products/46498/Grundgehaeuse-Mstb-2-5-2-G-5-08.html)
-  * 1x [Steckerbuchse 4 polig](https://www.voelkner.de/products/46510/Grundgehaeuse-Mstb-2-5-4-G-5-08.html)
-  * 3x [Steckerbuchse 5 polig](https://www.voelkner.de/products/46517/Grundgehaeuse-Mstb-2-5-5-G-5-08.html)
-  * 3x [Stecker 2 polig](https://www.voelkner.de/products/46503/Steckerteil-Mstb-2-5-2-St-5-08.html)
-  * 1x [Stecker 4 polig](https://www.voelkner.de/products/46516/Steckerteil-Mstb-2-5-4-St-5-08.html)
-  * 3x [Stecker 5 polig](https://www.voelkner.de/products/46523/Steckerteil-Mstb-2-5-5-St-5-08.html)
-  * Anstelle der Buchsen-Stecker-Lösung können auch alternativ entsprechende Schraubklemmblöcke verwendet werden:
-    * 3x [Schraubklemmblock 3 polig](https://www.voelkner.de/products/813542/Degson-Schraubklemmblock-2.08-mm-Polzahl-3-DG127-5.08-03P-14-00AH-Gruen-1-St..html)
-    * 8x [Schraubklemmblock 2 polig](https://www.voelkner.de/products/813540/Degson-Schraubklemmblock-2.08-mm-Polzahl-2-DG127-5.08-02P-14-00AH-Gruen-1-St..html)
-  * [Stiftleiste 2 reihig](https://www.voelkner.de/products/187967/Stiftleiste-2x36-polig-Gerade-Rm-2-54.html)
-  * [Stiftleiste 1 reihig](https://www.voelkner.de/products/215043/Stiftleiste-Gerade-Rm-2-54-1-X-40-Pol.html)
-  * 2x [90° Buchsenleiste 10 fach](https://www.voelkner.de/products/955090/Connfly-Buchsenleiste-Standard-Anzahl-Reihen-1-Polzahl-je-Reihe-10-1498286-1-St..html)
-  * 2x [90° Buchsenleiste 3 fach](https://www.voelkner.de/products/955462/Connfly-Buchsenleiste-Standard-Anzahl-Reihen-1-Polzahl-je-Reihe-3-1498281-1-St..html)
-  * [Buchsenleiste 1 reihig](https://www.voelkner.de/products/215681/Buchsenleiste-Gerade-Rm-2-54-1x40-Pol.html)
-  * [2 Micro USB-Kabel](https://www.voelkner.de/products/545808/USB-2.0-Anschlusskabel-1x-USB-2.0-Stecker-A-1x-USB-2.0-Stecker-Micro-B-1-m-Schwarz-UL-zertifizi.html)
-  
 * Optional:
   * 4x [2,5 mm Klinkenbuchse]()
   * [StepUp Wandler](https://www.amazon.de/gp/product/B01L1UUMQY/ref=oh_aui_detailpage_o02_s00?ie=UTF8&psc=1)
@@ -162,5 +141,25 @@ Sofern nicht Pi Zero W oder Pi 3B:
 ### Alternative Bezugsquellen
 * [2 Micro USB-Kabel](https://www.voelkner.de/products/545808/USB-2.0-Anschlusskabel-1x-USB-2.0-Stecker-A-1x-USB-2.0-Stecker-Micro-B-1-m-Schwarz-UL-zertifizi.html)
 * [Adapter von USB micro B auf USB A Buchse](https://www.amazon.de/gp/product/B002P4TO3I/ref=oh_aui_detailpage_o08_s00?ie=UTF8&psc=1) (sofern Pi Zero oder Pi Zero W gewählt wurde)
-* [USB WLAN-Stick](https://www.voelkner.de/products/213356/EDIMAX-WLAN-Stick-N150-Nano-Ew-7811un.html?frm=ffs__EDIMAX%20EW-7811UN)
+  * [USB WLAN-Stick](https://www.voelkner.de/products/213356/EDIMAX-WLAN-Stick-N150-Nano-Ew-7811un.html?frm=ffs__EDIMAX%20EW-7811UN)
+  * [pi Buchsenleiste](https://www.voelkner.de/products/770924/Econ-Connect-Buchsenleiste-Standard-Anzahl-Reihen-2-Polzahl-je-Reihe-20-BL20-2G8-1-St..html)
+  * [Metallschicht-Widerstand 10kOhm](https://www.voelkner.de/products/876301/Yageo-Metallschicht-Widerstand-10-k-axial-bedrahtet-0207-0.6-W-MF0207FTE52-10K-1-St..html)
+  * [Metallschicht-Widerstand 1kOhm](https://www.voelkner.de/products/876338/Yageo-Metallschicht-Widerstand-1-k-axial-bedrahtet-0207-0.6-W-MF0207FTE52-1K-1-St..html)
+  * 3x [Steckerbuchse 2 polig](https://www.voelkner.de/products/46498/Grundgehaeuse-Mstb-2-5-2-G-5-08.html)
+  * 1x [Steckerbuchse 4 polig](https://www.voelkner.de/products/46510/Grundgehaeuse-Mstb-2-5-4-G-5-08.html)
+  * 3x [Steckerbuchse 5 polig](https://www.voelkner.de/products/46517/Grundgehaeuse-Mstb-2-5-5-G-5-08.html)
+  * 3x [Stecker 2 polig](https://www.voelkner.de/products/46503/Steckerteil-Mstb-2-5-2-St-5-08.html)
+  * 1x [Stecker 4 polig](https://www.voelkner.de/products/46516/Steckerteil-Mstb-2-5-4-St-5-08.html)
+  * 3x [Stecker 5 polig](https://www.voelkner.de/products/46523/Steckerteil-Mstb-2-5-5-St-5-08.html)
+  * Anstelle der Buchsen-Stecker-Lösung können auch alternativ entsprechende Schraubklemmblöcke verwendet werden:
+    * 3x [Schraubklemmblock 3 polig](https://www.voelkner.de/products/813542/Degson-Schraubklemmblock-2.08-mm-Polzahl-3-DG127-5.08-03P-14-00AH-Gruen-1-St..html)
+    * 8x [Schraubklemmblock 2 polig](https://www.voelkner.de/products/813540/Degson-Schraubklemmblock-2.08-mm-Polzahl-2-DG127-5.08-02P-14-00AH-Gruen-1-St..html)
+  * [Stiftleiste 2 reihig](https://www.voelkner.de/products/187967/Stiftleiste-2x36-polig-Gerade-Rm-2-54.html)
+  * [Stiftleiste 1 reihig](https://www.voelkner.de/products/215043/Stiftleiste-Gerade-Rm-2-54-1-X-40-Pol.html)
+  * 2x [90° Buchsenleiste 10 fach](https://www.voelkner.de/products/955090/Connfly-Buchsenleiste-Standard-Anzahl-Reihen-1-Polzahl-je-Reihe-10-1498286-1-St..html)
+  * 2x [90° Buchsenleiste 3 fach](https://www.voelkner.de/products/955462/Connfly-Buchsenleiste-Standard-Anzahl-Reihen-1-Polzahl-je-Reihe-3-1498281-1-St..html)
+  * [Buchsenleiste 1 reihig](https://www.voelkner.de/products/215681/Buchsenleiste-Gerade-Rm-2-54-1x40-Pol.html)
+  * [2 Micro USB-Kabel](https://www.voelkner.de/products/545808/USB-2.0-Anschlusskabel-1x-USB-2.0-Stecker-A-1x-USB-2.0-Stecker-Micro-B-1-m-Schwarz-UL-zertifizi.html)
+  
+
 
