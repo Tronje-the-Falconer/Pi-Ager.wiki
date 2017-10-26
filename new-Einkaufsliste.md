@@ -13,9 +13,7 @@ Hier eine Einkaufsliste (meiste Links bei Voelkner.de um Versandkosten zu sparen
     * [Pi B+](https://www.amazon.de/Raspberry-Model-Mainboard-MicroSD-Speicherkartenslot/dp/B00LPESRUK)
 * [microSDHC Karte](https://www.voelkner.de/products/825742/SanDisk-microSDHC-Karte-16-GB-Ultra-Android-mit-80-MB-s-und-Memory-Zone-Android-App-Class.html?frm=ffs__sandisk%2016) (min. 8GB)
 * [USB Netzteil 5V / mind. 4A z.B.](https://www.reichelt.de/Netzteile-Festspannung/MW-GST40A05/3/index.html?ACTION=3&LA=2&ARTICLE=171043&GROUPID=4950&artnr=MW+GST40A05&SEARCH=%252A) (Reichelt)
-
-Sofern nicht Pi Zero W oder Pi 3B:
-* [Wlan  Modul](https://www.reichelt.de/WLAN-Adapter/EDIMAX-EW-7811UN/3/index.html?&ARTICLE=99944) mit [Adapterkabel](https://www.amazon.de/gp/product/B002P4TO3I/ref=oh_aui_detailpage_o08_s00?ie=UTF8&psc=1)
+* [Wlan  Modul](https://www.reichelt.de/WLAN-Adapter/EDIMAX-EW-7811UN/3/index.html?&ARTICLE=99944) mit [Adapterkabel](https://www.amazon.de/gp/product/B002P4TO3I/ref=oh_aui_detailpage_o08_s00?ie=UTF8&psc=1) Sofern nicht Pi Zero W oder Pi 3B:
 
 ### Pi-Ager Platine
 * [Pi-Ager Platine]()
@@ -73,12 +71,17 @@ Sofern nicht Pi Zero W oder Pi 3B:
         - 1 x Anschlussklemmensystem 4-pol RM5,08 - [AKL 249-04](https://https://www.reichelt.de/Steckbare-Anschlussklemmen/AKL-249-04/3/index.html?ACTION=3&LA=517&ARTICLE=36688&GROUPID=7543&trstct=lsbght_sldr::36703) (Reichelt - nicht im Warenkorb enthalten)
         - 3 x Anschlussklemmensystem 5-pol RM5,08 - [AKL 249-05](https://www.reichelt.de/Steckbare-Anschlussklemmen/AKL-249-05/3/index.html?ACTION=3&LA=517&ARTICLE=36689&GROUPID=7543&trstct=lsbght_sldr::36696) (Reichelt - nicht im Warenkorb enthalten) 
 
+### Waagen Module:
+ 
+ * [HX711 Modul für Wägezellenunterstützung](https://www.amazon.de/dp/B01I37IWYM/ref=cm_sw_r_wa_api_8ol5zb1ZZFX0R)
 
-* Optional:
-  * 4x [2,5 mm Klinkenbuchse]()
-  * [StepUp Wandler](https://www.amazon.de/gp/product/B01L1UUMQY/ref=oh_aui_detailpage_o02_s00?ie=UTF8&psc=1)
-  * [HX711 Modul für Wägezellenunterstützung](https://www.amazon.de/dp/B01I37IWYM/ref=cm_sw_r_wa_api_8ol5zb1ZZFX0R)
 
+### Stepup Wandler
+   * Sollte man ein 12V oder ein 24V Schütz für die Steuerung des Klimakompressor nutzen wollen kann man mit Hilfe eines Stepup Moduls sich die benötigte Hilfsspannung erzeugen.
+
+     * [StepUp Wandler](https://www.amazon.de/gp/product/B01L1UUMQY/ref=oh_aui_detailpage_o02_s00?ie=UTF8&psc=1)
+
+  
 ### Relaisboard
 * [Relaisboard](https://www.amazon.de/gp/product/B01LR87AOC/ref=oh_aui_detailpage_o07_s00?ie=UTF8&psc=1)
 * [8 Printrelais](https://www.voelkner.de/products/937098/AFE-Printrelais-5-V-DC-20-A-1-Schliesser-BRF-SS-105DM-1-St..html)
