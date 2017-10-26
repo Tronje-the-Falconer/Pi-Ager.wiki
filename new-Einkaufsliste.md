@@ -5,9 +5,10 @@ Hier eine Einkaufsliste (meiste Links bei Voelkner.de um Versandkosten zu sparen
 * [Pi zero W](http://www.whereismypizero.com/) Dieses ist die empfohlene Variante da die Platine dafür ausgelegt ist und man meistens auch das integrierte Wlan Modul nutzen kann.
 
   * Alternative 1:
-    * [Pi zero](http://www.whereismypizero.com/) Kann auch genutzt werden dann braucht man aber ein entsprechendes Wlan  modul mit Adapterkabel (siehe unten )
+    * [Pi zero](http://www.whereismypizero.com/) Kann auch genutzt werden dann braucht man aber ein entsprechendes Wlan  modul mit Adapterkabel (siehe unten)
   * weitere Alternativen:
-     Sollte man einer der folgenden Raspberry Pi Modelle nutzen, so muss man ein entsprechende [Jumperkabel](https://www.reichelt.de/Weiteres-Zubehoer/DEBO-KABELSET2/3/index.html?ACTION=3&GROUPID=6671&ARTICLE=176618&OFFSET=16&SID=92WGXOUawQATIAAEvA6EI49c1a6b34c1caf234fea075f5de4093c&LANGUAGE=EN) nutzen
+     
+Sollte man eines der folgenden Raspberry Pi Modelle nutzen, so muss man ein entsprechende [Jumperkabel](https://www.reichelt.de/Weiteres-Zubehoer/DEBO-KABELSET2/3/index.html?ACTION=3&GROUPID=6671&ARTICLE=176618&OFFSET=16&SID=92WGXOUawQATIAAEvA6EI49c1a6b34c1caf234fea075f5de4093c&LANGUAGE=EN) nutzen
     * [Raspberry Pi 2 ](https://www.voelkner.de/products/776427/Raspberry-Pi-2-Model-B-1-GB-ohne-Betriebssystem.html?frm=ffs__Raspberry)
     * [Pi 3B](https://www.voelkner.de/products/882046/Raspberry-Pi-3-Model-B-1-GB-ohne-Betriebssystem.html)
     * [Pi B+](https://www.amazon.de/Raspberry-Model-Mainboard-MicroSD-Speicherkartenslot/dp/B00LPESRUK)
