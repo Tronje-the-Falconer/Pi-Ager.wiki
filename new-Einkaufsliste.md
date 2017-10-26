@@ -19,9 +19,9 @@ Hier eine Einkaufsliste (meiste Links bei Reichelt.de um Versandkosten zu sparen
 * [Pi-Ager Platine]()
 * Bauteile Pi-Ager Platine [Reichelt Einkaufsliste](https://www.reichelt.de/my/1395533) (Reichelt) 
 => hier sind alle Bauteile für die Platine die bei Reichelt erhältlich sind zusammengefasst.
-    - Allgemeine Komponennten für die Pi-Ager Platine
-        - 2 x Buchsenleisten 2,54 mm, 1X03, gerade - [MPE 094-1-003](https://www.reichelt.de/Buchsenleisten/MPE-094-1-003/3/index.html?ACTION=3&LA=5&ARTICLE=119912&GROUPID=7435&artnr=MPE+094-1-003) (Reichelt)
-        - 2 x Buchsenleisten 2,54 mm, 1X04, gerade - [MPE 094-1-004](https://www.reichelt.de/Buchsenleisten/MPE-094-1-004/3/index.html?ACTION=3&LA=5&ARTICLE=119913&GROUPID=7435&artnr=MPE+094-1-004) (Reichelt)
+    * Allgemeine Komponennten für die Pi-Ager Platine
+        * 2 x Buchsenleisten 2,54 mm, 1X03, gerade - [MPE 094-1-003](https://www.reichelt.de/Buchsenleisten/MPE-094-1-003/3/index.html?ACTION=3&LA=5&ARTICLE=119912&GROUPID=7435&artnr=MPE+094-1-003) (Reichelt)
+        * 2 x Buchsenleisten 2,54 mm, 1X04, gerade - [MPE 094-1-004](https://www.reichelt.de/Buchsenleisten/MPE-094-1-004/3/index.html?ACTION=3&LA=5&ARTICLE=119913&GROUPID=7435&artnr=MPE+094-1-004) (Reichelt)
         - 2 x Buchsenleisten 2,54 mm, 1X06, gerade - [MPE 094-1-006](https://www.reichelt.de/Buchsenleisten/MPE-094-1-006/3/index.html?ACTION=3&LA=5&ARTICLE=119915&GROUPID=7435&artnr=MPE+094-1-006) (Reichelt)    
         - 1 x JUMPER RM2,54 schwarz - [JUMPER 2,54 SW ](https://www.reichelt.de/Stiftleisten/JUMPER-2-54-SW/3/index.html?ACTION=3&LA=5&ARTICLE=9017&GROUPID=7434&artnr=JUMPER+2%2C54+SW) (Reichelt)
         - 2 x Stiftleisten 2,54 mm, 1X36, gerade- [MPE 087-1-036](https://www.reichelt.de/Stiftleisten/MPE-087-1-036/3/index.html?ACTION=3&LA=5&ARTICLE=119890&GROUPID=7434&artnr=MPE+087-1-036) (Reichelt)
