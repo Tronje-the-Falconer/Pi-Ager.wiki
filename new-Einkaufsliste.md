@@ -64,6 +64,12 @@ Sofern nicht Pi Zero W oder Pi 3B:
 
 
 
+   - Alternativ zu den Schraubklemmen kann man Stecker klemmen nutzen:
+
+      - 6 x Wannenstecker für AKL 249 5-pol RM5,08 - [AKL 220-05](https://www.reichelt.de/Wannenstecker/AKL-220-05/3/index.html?ACTION=3&LA=2&ARTICLE=36696&GROUPID=7544&artnr=AKL+220-05&SEARCH=%252A) (Reichelt)
+
+
+
 * oder:
   * [pi Buchsenleiste](https://www.voelkner.de/products/770924/Econ-Connect-Buchsenleiste-Standard-Anzahl-Reihen-2-Polzahl-je-Reihe-20-BL20-2G8-1-St..html)
   * [Metallschicht-Widerstand 10kOhm](https://www.voelkner.de/products/876301/Yageo-Metallschicht-Widerstand-10-k-axial-bedrahtet-0207-0.6-W-MF0207FTE52-10K-1-St..html)
