@@ -2,13 +2,13 @@ Hier eine Einkaufsliste (meiste Links bei Voelkner.de um Versandkosten zu sparen
 
 # Steuerung
 ### Raspberry Pi
-* [Pi zero W](http://www.whereismypizero.com/)
+* [Pi zero W](http://www.whereismypizero.com/) Dieses ist die empfohlene Variante da die Platine dafür ausgelegt ist und man meistens auch das integrierte Wlan Modul nutzen kann.
 
   * Alternativ:
-  * [Pi zero](http://www.whereismypizero.com/)
-  * [Raspberry Pi 2 ](https://www.voelkner.de/products/776427/Raspberry-Pi-2-Model-B-1-GB-ohne-Betriebssystem.html?frm=ffs__Raspberry)
-  * [Pi 3B](https://www.voelkner.de/products/882046/Raspberry-Pi-3-Model-B-1-GB-ohne-Betriebssystem.html)
-  * [Pi B+](https://www.amazon.de/Raspberry-Model-Mainboard-MicroSD-Speicherkartenslot/dp/B00LPESRUK)
+    * [Pi zero](http://www.whereismypizero.com/) Kann auch genutzt werden dann braucht man aber ein entsprechendes Wlan  modul mit Adapterkabel (siehe unten )
+    * [Raspberry Pi 2 ](https://www.voelkner.de/products/776427/Raspberry-Pi-2-Model-B-1-GB-ohne-Betriebssystem.html?frm=ffs__Raspberry)
+    * [Pi 3B](https://www.voelkner.de/products/882046/Raspberry-Pi-3-Model-B-1-GB-ohne-Betriebssystem.html)
+    * [Pi B+](https://www.amazon.de/Raspberry-Model-Mainboard-MicroSD-Speicherkartenslot/dp/B00LPESRUK)
 * [microSDHC Karte](https://www.voelkner.de/products/825742/SanDisk-microSDHC-Karte-16-GB-Ultra-Android-mit-80-MB-s-und-Memory-Zone-Android-App-Class.html?frm=ffs__sandisk%2016) (min. 8GB)
 * Löschen : [USB Netzteil mit 2 Ausgängen](https://www.voelkner.de/products/808401/LogiLink-USB-Ladegeraet-Steckdose-PA0094-Ausgangsstrom-max.-3400-mA-2-x-USB.html)
 * [USB Netzteil 5V / mind. 4A z.B.](https://www.reichelt.de/Netzteile-Festspannung/MW-GST40A05/3/index.html?ACTION=3&LA=2&ARTICLE=171043&GROUPID=4950&artnr=MW+GST40A05&SEARCH=%252A) (Reichelt)
