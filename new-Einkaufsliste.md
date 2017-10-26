@@ -1,4 +1,4 @@
-Hier eine Einkaufsliste (meiste Links bei Voelkner.de um Versandkosten zu sparen) für den Reifeschrank. Dies sind nur Vorschläge und können durch eigene ähnliche Positionen ausgetauscht werden:
+Hier eine Einkaufsliste (meiste Links bei Reichelt.de um Versandkosten zu sparen) für den Reifeschrank. Dies sind nur Vorschläge und können durch eigene ähnliche Positionen ausgetauscht werden:
 
 # Steuerung
 ### Raspberry Pi
