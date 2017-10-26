@@ -1,5 +1,5 @@
 Hier eine Einkaufsliste (meiste Links bei Reichelt.de um Versandkosten zu sparen) für den Reifeschrank. Dies sind nur Vorschläge und können durch eigene ähnliche Positionen ausgetauscht werden:
-
+Und 
 # Steuerung
 ### Raspberry Pi
 * [Pi zero W](http://www.whereismypizero.com/) Dieses ist die empfohlene Variante da die Platine dafür ausgelegt ist und man meistens auch das integrierte Wlan Modul nutzen kann.
