@@ -30,6 +30,9 @@ Sofern nicht Pi Zero W oder Pi 3B:
         - 1 x JUMPER RM2,54 schwarz - [JUMPER 2,54 SW ](https://www.reichelt.de/Stiftleisten/JUMPER-2-54-SW/3/index.html?ACTION=3&LA=5&ARTICLE=9017&GROUPID=7434&artnr=JUMPER+2%2C54+SW) (Reichelt)
         - 2 x Stiftleisten 2,54 mm, 1X36, gerade- [MPE 087-1-036](https://www.reichelt.de/Stiftleisten/MPE-087-1-036/3/index.html?ACTION=3&LA=5&ARTICLE=119890&GROUPID=7434&artnr=MPE+087-1-036) (Reichelt)
         - 1 x Stiftleisten 2,54 mm, 2X20, gerade- [MPE 087-2-040](https://www.reichelt.de/Stiftleisten/MPE-087-2-040/3/index.html?ACTION=3&LA=5&ARTICLE=119900&GROUPID=7434&artnr=MPE+087-2-040) (Reichelt)
+        - 2 x 20pol Buchsenl. gewinkelt RM 2,54, H:8,5mm, gerade- [BL 1X20W8 2,54 ](https://www.reichelt.de/Buchsenleisten/BL-1X20W8-2-54/3/index.html?ACTION=3&LA=10030&ARTICLE=51847&GROUPID=7435&artnr=BL+1X20W8+2%2C54) (Reichelt)
+
+
 
      1. Anschluss Komponenten für die Pi-Ager Platine (empfohlene Variante) 
         - 8 x Lötbare Schraubklemme - 2-pol, RM 5,08 mm, 90° - [RND 205-00232](https://www.reichelt.de/RND-connect/RND-205-00232/3/index.html?ACTION=3&LA=5&ARTICLE=170277&GROUPID=7552&artnr=RND+205-00232) (Reichelt)
