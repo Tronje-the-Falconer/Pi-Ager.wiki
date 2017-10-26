@@ -17,7 +17,8 @@ Hier eine Einkaufsliste (meiste Links bei Reichelt.de um Versandkosten zu sparen
 
 ### Pi-Ager Platine
 * [Pi-Ager Platine]()
-* Bauteile Pi-Ager Platine [Reichelt Einkaufsliste](https://www.reichelt.de/my/1395533) (Reichelt)- hier sind alle Bauteile für die Platien die bei Reichelt erhältlich sind zusammengefasst.
+* Bauteile Pi-Ager Platine [Reichelt Einkaufsliste](https://www.reichelt.de/my/1395533) (Reichelt) 
+=> hier sind alle Bauteile für die Platine die bei Reichelt erhältlich sind zusammengefasst.
     - Allgemeine Komponennten für die Pi-Ager Platine
         - 2 x Buchsenleisten 2,54 mm, 1X03, gerade - [MPE 094-1-003](https://www.reichelt.de/Buchsenleisten/MPE-094-1-003/3/index.html?ACTION=3&LA=5&ARTICLE=119912&GROUPID=7435&artnr=MPE+094-1-003) (Reichelt)
         - 2 x Buchsenleisten 2,54 mm, 1X04, gerade - [MPE 094-1-004](https://www.reichelt.de/Buchsenleisten/MPE-094-1-004/3/index.html?ACTION=3&LA=5&ARTICLE=119913&GROUPID=7435&artnr=MPE+094-1-004) (Reichelt)
