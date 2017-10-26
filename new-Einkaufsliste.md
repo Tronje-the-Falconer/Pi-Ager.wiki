@@ -20,10 +20,8 @@ Sofern nicht Pi Zero W oder Pi 3B:
 
 ### Pi-Ager Platine
 * [Pi-Ager Platine]()
-* Bauteile Pi-Ager Platine
-  * [Reichelt Einkaufsliste](https://www.reichelt.de/my/1395533) (Reichelt)
-
-    1. Allgemeine Komponennten für die Pi-Ager Platine
+* Bauteile Pi-Ager Platine [Reichelt Einkaufsliste](https://www.reichelt.de/my/1395533) (Reichelt)
+    - Allgemeine Komponennten für die Pi-Ager Platine
         - 2 x Buchsenleisten 2,54 mm, 1X03, gerade - [MPE 094-1-003](https://www.reichelt.de/Buchsenleisten/MPE-094-1-003/3/index.html?ACTION=3&LA=5&ARTICLE=119912&GROUPID=7435&artnr=MPE+094-1-003) (Reichelt)
         - 2 x Buchsenleisten 2,54 mm, 1X04, gerade - [MPE 094-1-004](https://www.reichelt.de/Buchsenleisten/MPE-094-1-004/3/index.html?ACTION=3&LA=5&ARTICLE=119913&GROUPID=7435&artnr=MPE+094-1-004) (Reichelt)
         - 2 x Buchsenleisten 2,54 mm, 1X06, gerade - [MPE 094-1-006](https://www.reichelt.de/Buchsenleisten/MPE-094-1-006/3/index.html?ACTION=3&LA=5&ARTICLE=119915&GROUPID=7435&artnr=MPE+094-1-006) (Reichelt)    
@@ -33,8 +31,7 @@ Sofern nicht Pi Zero W oder Pi 3B:
         - 2 x 20pol Buchsenl. gewinkelt RM 2,54, H:8,5mm, gerade- [BL 1X20W8 2,54 ](https://www.reichelt.de/Buchsenleisten/BL-1X20W8-2-54/3/index.html?ACTION=3&LA=10030&ARTICLE=51847&GROUPID=7435&artnr=BL+1X20W8+2%2C54) (Reichelt)
 
 
-
-     1. Anschluss Komponenten für die Pi-Ager Platine (empfohlene Variante) 
+    - Anschluss Komponenten für die Pi-Ager Platine (empfohlene Variante) 
         - 8 x Lötbare Schraubklemme - 2-pol, RM 5,08 mm, 90° - [RND 205-00232](https://www.reichelt.de/RND-connect/RND-205-00232/3/index.html?ACTION=3&LA=5&ARTICLE=170277&GROUPID=7552&artnr=RND+205-00232) (Reichelt)
         - 3 x Lötbare Schraubklemme - 3-pol, RM 5,08 mm, 90° - [RND 205-00233](https://www.reichelt.de/RND-connect/RND-205-00233/3/index.html?ACTION=3&LA=5&ARTICLE=170278&GROUPID=7552&artnr=RND+205-00233) (Reichelt)
 
