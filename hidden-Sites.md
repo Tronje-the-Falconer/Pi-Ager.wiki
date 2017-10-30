@@ -1,0 +1,1 @@
+[Error reporting2](https://github.com/Tronje-the-Falconer/Pi-Ager/wiki/_errorreporting2)
