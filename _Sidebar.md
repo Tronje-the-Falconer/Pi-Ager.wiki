@@ -11,3 +11,4 @@
         1. [eigenständige Installation](https://github.com/Tronje-the-Falconer/pi-ager/wiki/eigenst%C3%A4ndige-Installation)
         1. [Image](https://github.com/Tronje-the-Falconer/pi-ager/wiki/Image)
 1. [Bedienung](https://github.com/Tronje-the-Falconer/pi-ager/wiki/Bedienung)
+1. [Error reporting](https://github.com/Tronje-the-Falconer/Pi-Ager/wiki/Error-reporting)
