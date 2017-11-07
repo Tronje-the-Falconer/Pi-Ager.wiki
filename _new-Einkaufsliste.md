@@ -79,62 +79,62 @@ Und
 
 
 ### Stepup Wandler
-   * Sollte man ein 12V oder ein 24V Schütz für die Steuerung des Klimakompressor nutzen wollen kann man mit Hilfe eines Stepup Moduls sich die benötigte Hilfsspannung erzeugen.
+   * Sollte man ein 12V oder ein 24V Schütz für die Steuerung des Klimakompressor nutzen wollen kann man sich mit Hilfe eines Stepup Moduls die benötigte Hilfsspannung erzeugen.
 
      * [StepUp Wandler](https://www.amazon.de/gp/product/B01L1UUMQY/ref=oh_aui_detailpage_o02_s00?ie=UTF8&psc=1)
 
   
 ### Relaisboard
-* 1 x 8-Kanal Relais Modul Optokoppler 5VDC 230V  [Relaisboard](https://www.amazon.de/gp/product/B01LR87AOC/ref=oh_aui_detailpage_o07_s00?ie=UTF8&psc=1)
+* 1 x 8-Kanal Relais Modul Optokoppler 5VDC 230V  [Relaisboard](https://www.amazon.de/gp/product/B01LR87AOC/ref=oh_aui_detailpage_o07_s00?ie=UTF8&psc=1) (Amazon)
 
 * Da die originalen Relais von dem verlinktem Relaisboard in der Vergangenheit einigen Usern Probleme verursacht haben, haben wir mal gesucht und folgendes gefunden. Diese Relais sind laut Datenblatt primärseitig gleich und können auch von den Maßen her die originalen Relais auf der Platine ersetzen. Betrachtet man die Kontakte sind diese viel besser und können also einen höheren Strom schalten, daher hoffen wir die Probleme zumindest bei den kleine Kompressoren zu minimieren. Bei größeren Leistungen muss man z.B. ein entsprechendes Schütz einsetzen.
-* 8 x Printrelais 5V Spule - 20A Schaltstrom [8 Printrelais](https://www.voelkner.de/products/937098/AFE-Printrelais-5-V-DC-20-A-1-Schliesser-BRF-SS-105DM-1-St..html)
+* 8 x Printrelais 5V Spule - 20A Schaltstrom [8 Printrelais](https://www.voelkner.de/products/937098/AFE-Printrelais-5-V-DC-20-A-1-Schliesser-BRF-SS-105DM-1-St..html) (Voelkner)
 
 # Hardware
 * Kühlschrank (am schönsten natürlich mit Glasscheibentür)
 
 ### Webcam
-* [Webcam](https://www.amazon.de/gp/product/B00LLWASXK/ref=oh_aui_detailpage_o03_s00?ie=UTF8&psc=1)
+* Webcam [Webcam](https://www.amazon.de/gp/product/B00LLWASXK/ref=oh_aui_detailpage_o03_s00?ie=UTF8&psc=1) (Amazon)
   * oder eine von Raspberry Pi unterstützte: https://elinux.org/RPi_USB_Webcams
 
 ### Wägezellen
-* [Wägezelle 20KG China] (https://www.amazon.de/gp/product/B00IHUJQ4Q/ref=oh_aui_detailpage_o09_s00?ie=UTF8&psc=1)
-* [Wägezelle 10KG China] (https://www.amazon.de/dp/B00J4FW7YO/ref=cm_sw_r_wa_api_fnl5zb1ZZFX0R)
+* Wägezelle 20kg [Wägezelle 20KG China](https://www.amazon.de/gp/product/B00IHUJQ4Q/ref=oh_aui_detailpage_o09_s00?ie=UTF8&psc=1) (Amazon)
+* Wägezelle 10kg [Wägezelle 10KG China](https://www.amazon.de/dp/B00J4FW7YO/ref=cm_sw_r_wa_api_fnl5zb1ZZFX0R) (Amazon)
 
 ### Sensor
-* [Sensirion SHT75](https://www.voelkner.de/products/70227/Feuchte-und-Temperaturesensor-Sht75.html?frm=ffs__SHT%2075)
+* Temperatur-Feuchtigkeitssensor (Empfohlen: Sensirion SHT75) [Sensirion SHT75](https://www.voelkner.de/products/70227/Feuchte-und-Temperaturesensor-Sht75.html?frm=ffs__SHT%2075) (Voelkner)
 
   * Unterstützt (aber nicht empfohlen):
-  * [DHT22](https://www.amazon.de/gp/product/B01M9H3GID/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1)
-  * [DHT11](https://www.amazon.de/gp/product/B01M7VQLWD/ref=oh_aui_detailpage_o02_s00?ie=UTF8&psc=1)
-* [Sensorgehäuse für SHT75](https://www.voelkner.de/products/25666/Sensorgehaeuse-Schwarz.html)#
-* [passendes Kabel für Sensorgehäuse](https://www.voelkner.de/products/36611/Kabel-8-Polig-Geschirmt-3m.html) 
-* [passenden Stecker für SHT75 auf Kabel](https://www.voelkner.de/products/778524/Econ-Connect-Buchsenleiste-Standard-Anzahl-Reihen-2-Polzahl-je-Reihe-4-FHS43D8G-1-St..html)
+  * [DHT22](https://www.amazon.de/gp/product/B01M9H3GID/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1) (Amazon)
+  * [DHT11](https://www.amazon.de/gp/product/B01M7VQLWD/ref=oh_aui_detailpage_o02_s00?ie=UTF8&psc=1) (Amazon)
+* [Sensorgehäuse für SHT75](https://www.voelkner.de/products/25666/Sensorgehaeuse-Schwarz.html) (Voelkner)
+* [passendes Kabel für Sensorgehäuse](https://www.voelkner.de/products/36611/Kabel-8-Polig-Geschirmt-3m.html) (Voelkner)
+* [passenden Stecker für SHT75 auf Kabel](https://www.voelkner.de/products/778524/Econ-Connect-Buchsenleiste-Standard-Anzahl-Reihen-2-Polzahl-je-Reihe-4-FHS43D8G-1-St..html) (Voelkner)
 
 ### Temperatursensoren Fleisch 
 (Achtung: Funktion ist z.Zt. noch nicht implementiert)
 * Für diese Funktion ist die Unterstützung von 1000 K NTC Sensoren geplant. 
-  * Bezugsquelle: [https://www.wlanthermostuff.de/store/](https://www.wlanthermostuff.de/store/)
+  * 1000K NTC Sensor [1000K NTC](https://www.wlanthermostuff.de/store/](https://www.wlanthermostuff.de/store/) (Wlanthermostuff)
 
 ### Be- und Entlüftung
-* [Wand- und Deckenlüfter 100mm](https://www.voelkner.de/products/98640/Wand-und-Deckenluefter-Eco-Matic-100mm.html)
-* [Aussengitter 100mm mit Fliegennetz](https://www.voelkner.de/products/162455/Aussengitter-100-M-Fliegennetz-Ws.html)
-* [Ablufthaube 100mm mit Fallklappe](https://www.voelkner.de/products/162465/Ablufthaube-100-Weiss.html)
-* [Jalousieklappe 100mm](https://www.voelkner.de/products/162471/Jalousieklappe-Nw-100-Weiss.html)
+*  Lüfter mit Jalousie  [Wand- und Deckenlüfter 100mm](https://www.voelkner.de/products/98640/Wand-und-Deckenluefter-Eco-Matic-100mm.html)
+* Aussengitter [Aussengitter 100mm mit Fliegennetz](https://www.voelkner.de/products/162455/Aussengitter-100-M-Fliegennetz-Ws.html)
+* Ablufthaube [Ablufthaube 100mm mit Fallklappe](https://www.voelkner.de/products/162465/Ablufthaube-100-Weiss.html)
+* Jalousie Klappe [Jalousieklappe 100mm](https://www.voelkner.de/products/162471/Jalousieklappe-Nw-100-Weiss.html)
 * Optional:
   * [Umluftunterstützung](https://www.amazon.de/gp/product/B01I6H5HHO/ref=oh_aui_detailpage_o07_s00?ie=UTF8&psc=1)
 
 ### Befeuchtung
-* [Luftbefeuchter](https://www.amazon.de/gp/product/B0047O0LKE/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1)
+* Luftbefeuchter Beispiel: [Luftbefeuchter](https://www.amazon.de/gp/product/B0047O0LKE/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1)
 
 ### Heizung
-* [Heizkabel](https://www.amazon.de/Trixie-76082-Heizkabel-50-00/dp/B003087SHC/ref=sr_1_3?ie=UTF8&qid=1487192650&sr=8-3&keywords=heizkabel)
+* Heizkabel Beispiel: [Heizkabel](https://www.amazon.de/Trixie-76082-Heizkabel-50-00/dp/B003087SHC/ref=sr_1_3?ie=UTF8&qid=1487192650&sr=8-3&keywords=heizkabel)
 
 ### Entfeuchtung
-* [Entfeuchter](https://www.voelkner.de/products/822590/Renkforce-Luftentfeuchter-20-m-0.011-l-h-Weiss-Blau-HD-68W.html)
+* Entfeuchter Beispiel: [Entfeuchter](https://www.voelkner.de/products/822590/Renkforce-Luftentfeuchter-20-m-0.011-l-h-Weiss-Blau-HD-68W.html)
 
 ### Display
-* [2.8" Nextion TFT HMI Display ENHANCED](http://www.komputer.de/zen/index.php?main_page=product_info&cPath=30&products_id=384)
+* Display [2.8" Nextion TFT HMI Display ENHANCED](http://www.komputer.de/zen/index.php?main_page=product_info&cPath=30&products_id=384)
 
 ### Diverses
 * Stromkabel
