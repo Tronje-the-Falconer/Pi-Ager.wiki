@@ -1,4 +1,4 @@
-# **Einkaufsliste für den Reifeschrank**
+# **Einkaufsliste Pi-Ager Reifeschrank**
 
 Es handelt sich hier nur um Vorschläge und können durch eigene ähnliche Positionen ausgetauscht werden. 
 (Die meisten Links sind bei Reichelt.de, Voelkner.de und Amazon.de um Versandkosten zu minimieren)
