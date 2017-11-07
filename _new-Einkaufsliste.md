@@ -114,7 +114,7 @@ Und
 ### Temperatursensoren Fleisch 
 (Achtung: Funktion ist z.Zt. noch nicht implementiert)
 * Für diese Funktion ist die Unterstützung von 1000 K NTC Sensoren geplant. 
-  * 1000K NTC Sensor [1000K NTC](https://www.wlanthermostuff.de/store/](https://www.wlanthermostuff.de/store/) (Wlanthermostuff)
+  * 1000K NTC Sensor [1000K NTC](https://www.wlanthermostuff.de/store/) (Wlanthermostuff)
 
 ### Be- und Entlüftung
 *  Lüfter mit Jalousie  [Wand- und Deckenlüfter 100mm](https://www.voelkner.de/products/98640/Wand-und-Deckenluefter-Eco-Matic-100mm.html)
