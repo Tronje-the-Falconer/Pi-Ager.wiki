@@ -1,7 +1,8 @@
-**#Einkaufsliste für den Reifeschrank**
+# **Einkaufsliste für den Reifeschrank**
 
 Es handelt sich hier nur um Vorschläge und können durch eigene ähnliche Positionen ausgetauscht werden. 
-(Die meisten Links sind bei Reichelt.de und Voelkner.de um Versandkosten zu sparen)
+(Die meisten Links sind bei Reichelt.de, Voelkner.de und Amazon.de um Versandkosten zu minimieren)
+
 Wenn jemand Fehlerhafte Links entdeckt oder bessere Komponenten vorschlagen möchte, bitte im Forum [GSV Pi-Ager](https://www.grillsportverein.de/forum/threads/pi-ager-reifeschranksteuerung-mittels-raspberry-pi.273805/) melden. 
 
 # Steuerung
