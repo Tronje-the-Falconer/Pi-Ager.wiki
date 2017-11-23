@@ -8,6 +8,7 @@
     * [Python3](#python-3)
     * [pip](#pip)
     * [git](#git)
+    * [chart](#chart)
     * [RRD-Tool](#rrd-tool)
     * [sqlite3](#sqlite3)
     * [Sht-Sensor](#sht-sensoren)
@@ -404,7 +405,8 @@ Die Frage ob wir das wirklich wollen, beantworten wir mit ja.
 [nach oben](#inhalt)
 
 
-## Chart.js
+## chart
+
 Jetzt installieren wir einen Packetmanager für Javascript "npm":
 
     sudo apt-get install npm
@@ -413,7 +415,7 @@ Die Frage ob wir das wirklich wollen, beantworten wir mit ja.
 
 Und installieren danach chart.js, um die Diagramme von Temperaturverlauf etc. sehen zu können:
 
-sudo npm install chart.js --save
+    sudo npm install chart.js --save
 
 
 Veraltet:
