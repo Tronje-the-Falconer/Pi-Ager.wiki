@@ -8,8 +8,6 @@
     * [Python3](#python-3)
     * [pip](#pip)
     * [git](#git)
-    * [chart](#chart)
-    * [RRD-Tool](#rrd-tool)
     * [sqlite3](#sqlite3)
     * [Sht-Sensor](#sht-sensoren)
     * [DHT-Sensor](#dht-sensoren)
@@ -401,37 +399,6 @@ Wir benötigen GIT um auf das Repository zugreifen zu können.
     sudo apt-get install git
 
 Die Frage ob wir das wirklich wollen, beantworten wir mit ja.
-
-[nach oben](#inhalt)
-
-
-## chart
-
-Jetzt installieren wir einen Packetmanager für Javascript "npm":
-
-    sudo apt-get install npm
-
-Die Frage ob wir das wirklich wollen, beantworten wir mit ja.
-
-Und installieren danach chart.js, um die Diagramme von Temperaturverlauf etc. sehen zu können:
-
-    sudo npm install chart.js --save
-
-
-Veraltet:
-## RRD-Tool
-
-Um die Sensor und Zustände in einer Grafischen Kurve sichbar zu machen, benötigen wir das RRD-Tool
-
-    sudo apt-get install librrd-dev libpython3-dev
-
-    git clone https://github.com/commx/python-rrdtool.git
-    cd python-rrdtool
-    sudo python3 setup.py install
-
-Und wechseln in das home-verzeichnis zurück:
-
-    cd ..
 
 [nach oben](#inhalt)
 
