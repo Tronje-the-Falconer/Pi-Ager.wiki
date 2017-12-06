@@ -20,7 +20,15 @@ Wenn jemand Fehlerhafte Links entdeckt oder bessere Komponenten vorschlagen möc
 * [USB Netzteil 5V / mind. 4A z.B.](https://www.reichelt.de/Netzteile-Festspannung/MW-GST40A05/3/index.html?ACTION=3&LA=2&ARTICLE=171043&GROUPID=4950&artnr=MW+GST40A05&SEARCH=%252A) (Reichelt)
 
 ### Pi-Ager Platine
-* [Pi-Ager Platine]()
+
+Die Steuerplatine für den Reifeschrank kann man über das GSV Forum beziehen.
+Die Platine ist 2 Versionen erhältlich: 1. als bestücke und als 2. als unbestückt Platine.
+* [Verkaufsportal Pi-Ager Platine](https://www.grillsportverein.de/forum/threads/verkaufsportal-pi-ager-reifeschrank-platine.288119/) 
+
+Zusätzlich zur Steuerplatine benötigt man noch ein [Relaisboard](https://github.com/Tronje-the-Falconer/Pi-Ager/wiki/_new-Einkaufsliste/_edit#relaisboard) => Details sind auf diese Seite weiter unten zu finden.
+
+Wer also selbst Hand anlegen möchte und sich für die unbestückte Platine entscheidet, baucht noch folgende Komponenten:
+
 * Bauteile Pi-Ager Platine [Reichelt Einkaufsliste](https://www.reichelt.de/my/1395533) (Reichelt EKL) 
 => hier sind alle Bauteile für die Platine die bei Reichelt erhältlich sind zusammengefasst.
  * Allgemeine Komponennten für die Pi-Ager Platine
