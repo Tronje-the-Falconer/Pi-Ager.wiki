@@ -302,7 +302,7 @@ Folgende Zeilen werden unter server.modules += („mod_auth“) hinzugefügt:
                                         "method"  => "digest",
                                         "realm"   => "Pi-Ager",
                                         "require" => "valid-user" 
-                                        )
+                                        ),
                                         "/webcam.php" =>
                                        (
                                         "method"  => "digest",
