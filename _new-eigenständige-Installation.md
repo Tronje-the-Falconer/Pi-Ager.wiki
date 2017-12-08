@@ -303,6 +303,12 @@ Folgende Zeilen werden unter server.modules += („mod_auth“) hinzugefügt:
                                         "realm"   => "Pi-Ager",
                                         "require" => "valid-user" 
                                         )
+                                        "/webcam.php" =>
+                                       (
+                                        "method"  => "digest",
+                                        "realm"   => "Pi-Ager",
+                                        "require" => "valid-user" 
+                                        )
                                       )
 
 speichern dies mittels "_STRG+o_", "_RETURN_" und schließen mit "_STRG+x_"
@@ -581,8 +587,11 @@ Nun benötigen wir noch eine .htcredentials Datei für die Settingsseite, die un
 Dazu Benutzen wir das Online-Tool [https://websistent.com/tools/htdigest-generator-tool/](https://websistent.com/tools/htdigest-generator-tool/)
 
 Username ist pi-ager
+
 REALM ist Pi-Ager
+
 Password ist Euer Passwort
+
 
 Die Datei erzeugen wir mit
 
