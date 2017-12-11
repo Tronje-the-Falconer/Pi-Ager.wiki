@@ -126,6 +126,9 @@ Wer also selbst Hand anlegen möchte und sich für die unbestückte Platine ents
 * [passendes Kabel für Sensorgehäuse](https://www.voelkner.de/products/36611/Kabel-8-Polig-Geschirmt-3m.html) (Voelkner)
 * [passenden Stecker für SHT75 auf Kabel](https://www.voelkner.de/products/778524/Econ-Connect-Buchsenleiste-Standard-Anzahl-Reihen-2-Polzahl-je-Reihe-4-FHS43D8G-1-St..html) (Voelkner)
 
+
+* [Buschse RM 1,27 für SHT75 steckbar zu machen](https://www.voelkner.de/products/297503/Fischer-Elektronik-Buchsenleiste-RM-1-27-mm-Inhalt-1-St..html?ref=43&products_model=D23000&gclid=EAIaIQobChMIm4_MyemC2AIVxTLTCh3AEA3UEAQYASABEgIIw_D_BwE)
+
 ### Temperatursensoren Fleisch 
 (Achtung: Funktion ist z.Zt. noch nicht implementiert)
 * Für diese Funktion ist die Unterstützung von 1000 K NTC Sensoren geplant. 
