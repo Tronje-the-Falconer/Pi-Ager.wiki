@@ -122,12 +122,9 @@ Wer also selbst Hand anlegen möchte und sich für die unbestückte Platine ents
   * Unterstützt (aber nicht empfohlen):
   * [DHT22](https://www.amazon.de/gp/product/B01M9H3GID/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1) (Amazon)
   * [DHT11](https://www.amazon.de/gp/product/B01M7VQLWD/ref=oh_aui_detailpage_o02_s00?ie=UTF8&psc=1) (Amazon)
-* [Sensorgehäuse für SHT75](https://www.voelkner.de/products/25666/Sensorgehaeuse-Schwarz.html) (Voelkner)
-* [passendes Kabel für Sensorgehäuse](https://www.voelkner.de/products/36611/Kabel-8-Polig-Geschirmt-3m.html) (Voelkner)
-* [passenden Stecker für SHT75 auf Kabel](https://www.voelkner.de/products/778524/Econ-Connect-Buchsenleiste-Standard-Anzahl-Reihen-2-Polzahl-je-Reihe-4-FHS43D8G-1-St..html) (Voelkner)
-
-
-* [Buschse RM 1,27 für SHT75 steckbar zu machen](https://www.voelkner.de/products/297503/Fischer-Elektronik-Buchsenleiste-RM-1-27-mm-Inhalt-1-St..html?ref=43&products_model=D23000&gclid=EAIaIQobChMIm4_MyemC2AIVxTLTCh3AEA3UEAQYASABEgIIw_D_BwE)
+* Sensorgehäuse für SHT75 [Gehäuse SHT75](https://www.voelkner.de/products/25666/Sensorgehaeuse-Schwarz.html) (Voelkner)
+* abgeschirmtes Kabel passend für das Sensorgehäuse [ Sensorkabel](https://www.voelkner.de/products/36610/Kabel-6-Polig-Geschirmt-3m.html) (Voelkner)
+* Buchse für SHT75 um den Sensor steckbar zu machen [Buschse RM 1,27](https://www.voelkner.de/products/297503/Fischer-Elektronik-Buchsenleiste-RM-1-27-mm-Inhalt-1-St..html?ref=43&products_model=D23000&gclid=EAIaIQobChMIm4_MyemC2AIVxTLTCh3AEA3UEAQYASABEgIIw_D_BwE) (Voelkner)
 
 ### Temperatursensoren Fleisch 
 (Achtung: Funktion ist z.Zt. noch nicht implementiert)
