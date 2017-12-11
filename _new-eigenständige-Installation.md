@@ -1,6 +1,6 @@
 # Inhalt
 
-* [Betriebssystem RASPBIAN JESSIE LITE](#betriebssystem-raspian-jessie-lite)
+* [Betriebssystem RASPBIAN LITE](#betriebssystem-raspian-lite)
 * [WiFi-Verbindung](#wifi-verbindung)
 * [Softwarepakete](#softwarepakete)
     * [lighttpd](#lighttpd)
@@ -16,9 +16,9 @@
 * [Programm Reifeschranksteuerung](#programm-reifeschranksteuerung)
 
 
-# Betriebssystem RASPBIAN JESSIE LITE
+# Betriebssystem RASPBIAN LITE
 
-Download [RASPBIAN JESSIE LITE](https://www.raspberrypi.org/downloads/raspbian/)
+Download [RASPBIAN LITE](https://www.raspberrypi.org/downloads/raspbian/)
 
 Das Image muss nun auf die SD-Karte geschrieben werden.
 
