@@ -4,15 +4,16 @@
 * [WiFi-Verbindung](#wifi-verbindung)
 * [Softwarepakete](#softwarepakete)
     * [lighttpd](#lighttpd)
-    * [PHP 5](#php-5)
-    * [Python3](#python-3)
+    * [PHP 7.0](#php-7.0)
     * [pip](#pip)
     * [git](#git)
     * [sqlite3](#sqlite3)
     * [Sht-Sensor](#sht-sensoren)
     * [DHT-Sensor](#dht-sensoren)
     * [Wiring Pi](#wiringpi)
+    * [ZIP](#ZIP)
     * [webcam](#webcam)
+    * [fswebcam](#fswebcam)
 * [Programm Reifeschranksteuerung](#programm-reifeschranksteuerung)
 
 
