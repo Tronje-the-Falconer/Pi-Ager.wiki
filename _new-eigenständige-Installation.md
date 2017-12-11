@@ -460,7 +460,7 @@ Damit sind unsere Installationsvorbereitungen abgeschlossen und wir können uns 
 
 [nach oben](#inhalt)
 
-## Zip
+## ZIP
 
 Damit wir z.B. Logfiles zippen können, installieren wir jetzt die ZIP-Unterstützung
 
