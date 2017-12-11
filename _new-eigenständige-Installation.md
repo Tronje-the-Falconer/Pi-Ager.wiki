@@ -4,14 +4,14 @@
 * [WiFi-Verbindung](#wifi-verbindung)
 * [Softwarepakete](#softwarepakete)
     * [lighttpd](#lighttpd)
-    * [PHP 7.0](#php-7.0)
+    * [PHP 7](#php-7)
     * [pip](#pip)
     * [git](#git)
     * [sqlite3](#sqlite3)
     * [Sht-Sensor](#sht-sensoren)
     * [DHT-Sensor](#dht-sensoren)
     * [Wiring Pi](#wiringpi)
-    * [ZIP](#ZIP)
+    * [ZIP](#zip)
     * [webcam](#webcam)
     * [fswebcam](#fswebcam)
 * [Programm Reifeschranksteuerung](#programm-reifeschranksteuerung)
@@ -323,7 +323,7 @@ und starten den Webserver neu
 
 [nach oben](#inhalt)
 
-## PHP 7.0
+## PHP 7
 
 Jetzt installieren wir PHP5 unterstützung für lighttpd
 
