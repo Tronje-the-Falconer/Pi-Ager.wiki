@@ -96,16 +96,20 @@ Und falls wir uns mittels SSH als root einloggen wollen, müssen wir die config 
 Hier suchen wir nach folgender Zeile:
 
     #Authentication:
-    #LoginGraceTime 120
-    #PermitRootLogin without-password
-    #StrictMode yes
+    #LoginGraceTime 2m
+    #PermitRootLogin prohibit-password
+    #StrictModes yes
+    #MaxAuthTries 6
+    #MaxSessions 10
 
 und ändert diese wie folgt ab
 
     #Authentication:
-    LoginGraceTime 120
+    LoginGraceTime 2m
     PermitRootLogin yes
-    StrictMode yes
+    StrictModes yes
+    MaxAuthTries 6
+    MaxSessions 10
 
 Jetzt Speichern wir mit "_STRG+o_", "_RETURN_" und schließen mit "_STRG+x_"
 
@@ -318,12 +322,12 @@ und starten den Webserver neu
 
 [nach oben](#inhalt)
 
-## PHP 5 
+## PHP 7.0
 
 Jetzt installieren wir PHP5 unterstützung für lighttpd
 
     sudo apt-get update
-    sudo apt-get install php5-common php5-cgi php5 php5-sqlite
+    sudo apt-get install php7.0-common php7.0-cgi php7.0 php7.0-sqlite3
 
 Die Frage ob wir das wirklich wollen beantworten wir mit ja.
 
@@ -348,15 +352,15 @@ Dazu geben wir in unserem Browser die IP Adresse unseres Raspberry PI gefolgt vo
 Jetzt beschleunigen wir das ganze System noch ein wenig, in dem wir das Caching aktivieren.
 
     sudo apt-get update
-    sudo apt-get install php-apc
+    sudo apt-get install php7.0-apcu
 
 Dann müssen wir noch einige Einstellungen am APC Cache vornehmen. Dazu öffnet man die APC-Konfigurationsdatei
 
-    sudo nano /etc/php5/mods-available/apcu.ini
+    sudo nano /etc/php/7.0/mods-available/apcu_bc.ini
 
 und nehmen folgende Änderungen vor:
 
-    extension=apcu.so
+    extension=apc.so
     apc.enabled=1
     apc.file_update_protection=2
     apc.optimization=0
@@ -368,6 +372,20 @@ und nehmen folgende Änderungen vor:
     apc.num_files_hint=1024
     apc.enable_cli=0
 
+speichern dies mittels "_STRG+o_", "_RETURN_" und schließen mit "_STRG+x_".
+
+Des Weiteren berechtigen wir Dateien über die Website mittels x-send-file zu downloaden. Dazu editieren wir die fcgi-configuration:
+
+    sudo nano /etc/lighttpd/conf-enabled/15-fastcgi-php.conf
+
+und ergänzen am Ende der Zeile
+
+    "broken-scriptfilename" => "enable"
+
+ein "," und in einer neuen Zeile
+
+                   "allow-x-send-file" => "enable"
+
 speichern dies mittels "_STRG+o_", "_RETURN_" und schließen mit "_STRG+x_" und testen jetzt die Installation.
 
 Zur Übernahme der Änderungen müssen wir die Konfiguration des Webservers neu laden.
@@ -375,18 +393,6 @@ Zur Übernahme der Änderungen müssen wir die Konfiguration des Webservers neu 
     sudo service lighttpd force-reload
 
 [nach oben](#inhalt)
-
-## Python 3
-
-Als nächstes installieren wir Python 3, da wir die neuste Version von Python nutzen wollen.
-
-    sudo apt-get install python3
-
-Die Frage ob wir das wirklich wollen, beantworten wir mit ja.
-
-
-[nach oben](#inhalt)
-
 
 ## pip
 
@@ -443,17 +449,21 @@ und wechseln zurück in das home-Verzeichnis
 
 Nun installieren wir noch Wiring Pi. Dies ist ein nützliches Framework, um die GPIO Ein-und Ausgänge am Raspberry Pi zu schalten.
 
-Jetzt wechseln wir zurück in das Homeverzeichnis von pi
-
-    cd /home/pi
-
-und klonen wiringPi
+Dazu klonen wir wiringPi
 
     sudo git clone git://git.drogon.net/wiringPi
     cd wiringPi
     sudo ./build
 
 Damit sind unsere Installationsvorbereitungen abgeschlossen und wir können uns nun der Reifeschranksteuerung widmen
+
+[nach oben](#inhalt)
+
+## Zip
+
+Damit wir z.B. Logfiles zippen können, installieren wir jetzt die ZIP-Unterstützung
+
+    sudo apt-get install zip
 
 [nach oben](#inhalt)
 
@@ -485,6 +495,16 @@ speichern dies mittels "_STRG+o_", "_RETURN_" und schließen mit "_STRG+x_"
 Dann erlauben wir die Ausführung des Scripts
 
     sudo chmod +x /opt/mjpg-streamer/webcam.sh
+
+[nach oben](#inhalt)
+
+## fswebcam
+
+Um ab und an auch mal ein Bild von der Webcam zu speichern installieren wir noch fswebcam
+
+    sudo apt-get install fswebcam
+
+Die Frage, ob wir das wirklich wollen, beantworten wir mit Ja
 
 [nach oben](#inhalt)
 
