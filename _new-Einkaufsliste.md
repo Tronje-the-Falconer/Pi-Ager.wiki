@@ -22,7 +22,7 @@ Wenn jemand Fehlerhafte Links entdeckt oder bessere Komponenten vorschlagen möc
 ### Pi-Ager Platine
 
 Die Steuerplatine für den Reifeschrank kann man über das GSV Forum beziehen.
-Die Platine ist 2 Versionen erhältlich: 1. als bestücke und als 2. als unbestückt Platine.
+Die Platine ist in 2 Versionen erhältlich: 1. als bestücke und 2. als unbestückt Platine.
 * [Verkaufsportal Pi-Ager Platine](https://www.grillsportverein.de/forum/threads/verkaufsportal-pi-ager-reifeschrank-platine.288119/) 
 
 Zusätzlich zur Steuerplatine benötigt man noch ein [Relaisboard](https://github.com/Tronje-the-Falconer/Pi-Ager/wiki/_new-Einkaufsliste/_edit#relaisboard) => Details sind auf diese Seite weiter unten zu finden.
