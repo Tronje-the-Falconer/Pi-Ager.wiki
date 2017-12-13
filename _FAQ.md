@@ -3,6 +3,7 @@
 * [Wo kann ich Fragen zum Release stellen?](#Wo_kann_ich_Fragen_zum_Release_stellen)
 * [Wo finde ich Informationen zu Fehlern?](#Wo_finde_ich_Informationen_zu_Fehlern)
 * [Wo kann ich Fehler melden?](#Wo_kann_ich_Fehler_melden)
+* [Wie bedient man den Pi-Ager?](#Wie_bedient_man_den_Pi-Ager)
 
 ## Was ist der Pi-Ager
 
@@ -36,5 +37,11 @@ Threads im Grillsportverein:
 Entweder hier auf Github: [Link](https://github.com/Tronje-the-Falconer/Pi-Ager/issues)
 
 Oder im passenden Versions-Thread auf Grillsportverein: [siehe](https://github.com/Tronje-the-Falconer/Pi-Ager/wiki/_FAQ/_edit#Wo_kann_ich_Fragen_zum_Release_stellen)
+
+[nach oben](#inhalt)
+
+## Wie bedient man den Pi-Ager
+
+Eine Bedienungsanleitung gibt es hier: [Link](https://github.com/Tronje-the-Falconer/Pi-Ager/wiki/Bedienungsanleitung)
 
 [nach oben](#inhalt)
