@@ -4,7 +4,8 @@
 
 # Fragen zum Release
 
-Thread im Grillsportverein: [Release 3.0](https://www.grillsportverein.de/forum/threads/pi-ager-reifeschranksteuerung-mittels-raspberry-pi.273805/)
+Threads im Grillsportverein: 
+* [Release 3.0](https://www.grillsportverein.de/forum/threads/pi-ager-reifeschranksteuerung-mittels-raspberry-pi.273805/)
 
 [nach oben](#inhalt)
 
