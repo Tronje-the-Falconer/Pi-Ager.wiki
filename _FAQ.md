@@ -1,6 +1,6 @@
 # Inhalt
-* [Fragen zum Release](# Fragen_zum_Release)
-* [Fehlermeldungen](# Fehlermeldungen)
+* [Fragen zum Release](#Fragen_zum_Release)
+* [Fehlermeldungen](#Fehlermeldungen)
 
 # Fragen zum Release
 
