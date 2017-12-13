@@ -1,7 +1,7 @@
 # Inhalt
 * [Was ist der Pi-Ager?](#Was_ist_der_Pi_Ager)
 * [Wo kann ich Fragen zum Release stellen?](#Wo_kann_ich_Fragen_zum_Release_stellen)
-* [Wo Infos zu Fehlermeldungen finden?](#Wo_Infos_zu_Fehlermeldungen_finden)
+* [Wo finde ich Informationen zu Fehlern?](#Wo_finde_ich_Informationen_zu_Fehlern)
 
 ## Was ist der Pi-Ager
 
@@ -24,7 +24,7 @@ Threads im Grillsportverein:
 
 [nach oben](#inhalt)
 
-## Wo Infos zu Fehlermeldungen finden
+## Wo finde ich Informationen zu Fehlern
 
 [Hier finde ich bekannte Fehler](https://github.com/Tronje-the-Falconer/Pi-Ager/wiki/Error-reporting)
 
