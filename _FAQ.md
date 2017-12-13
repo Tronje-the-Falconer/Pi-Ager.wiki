@@ -1,15 +1,30 @@
 # Inhalt
-* [Fragen zum Release](#Fragen_zum_Release)
-* [Fehlermeldungen](#Fehlermeldungen)
+* [Was ist der Pi-Ager?](#Was_ist_der_Pi_Ager)
+* [Wo kann ich Fragen zum Release stellen?](#Wo_kann_ich_Fragen_zum_Release_stellen)
+* [Wo Infos zu Fehlermeldungen finden?](#Wo_Infos_zu_Fehlermeldungen_finden)
 
-## Fragen zum Release
+## Was ist der Pi-Ager
+
+Der Pi-Ager ist eine Reifeschranksteuerung auf Basis eines Raspberry Pi's. Mit dieser Steuerung und einem Umbau eines Kühlschranks kann dieser für die Reifung von Wurst und Fleisch verwendet werden.
+
+Die Steuerung kann die Feuchtigkeit, Luftzirkulation, Kühlung, Heizung, Abluft, UV-Licht, Licht, Entfeuchtung steuern.
+
+Dies kann manuell geschehen oder automatisch mittels eines definierten Reifezyklus.
+
+Des Weiteren ist der Schrankinhalt über eine Webcam überwachbar.
+
+Sollte es einen Stromausfall geben, startet die Steuerung automatisch wieder, sofern der Strom wieder da ist und bestimmte Bedingungen erfüllt sind.
+
+[nach oben](#inhalt)
+
+## Wo kann ich Fragen zum Release stellen
 
 Threads im Grillsportverein: 
 * [Release 3.0](https://www.grillsportverein.de/forum/threads/pi-ager-reifeschranksteuerung-mittels-raspberry-pi.273805/)
 
 [nach oben](#inhalt)
 
-## Fehlermeldungen
+## Wo Infos zu Fehlermeldungen finden
 
 [Hier finde ich bekannte Fehler](https://github.com/Tronje-the-Falconer/Pi-Ager/wiki/Error-reporting)
 
