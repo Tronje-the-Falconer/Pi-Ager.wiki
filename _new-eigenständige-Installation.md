@@ -479,8 +479,8 @@ nun installieren wir noch mjpegstreamer zum streamen des Webcambildes.
 
 verschieben das Programm nach /opt
 
-    cd ..
-    sudo mv mjpg-streamer/ /opt/
+    cd
+    sudo mv mpg-streamer/ /opt/
 
 erstellen ein Startscript
 
