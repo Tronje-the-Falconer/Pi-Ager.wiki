@@ -475,7 +475,7 @@ nun installieren wir noch mjpegstreamer zum streamen des Webcambildes.
     sudo apt-get install subversion libjpeg8-dev imagemagick -y
     sudo svn co https://svn.code.sf.net/p/mjpg-streamer/code/mjpg-streamer/ mjpg-streamer
     cd mjpg-streamer
-    make
+    sudo make
 
 verschieben das Programm nach /opt
 
