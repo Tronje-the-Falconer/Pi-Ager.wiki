@@ -442,7 +442,7 @@ Jetzt installieren wir noch die Unterstützung für die DHT-Sensoren
 
 und wechseln zurück in das home-Verzeichnis
 
-    cd ..
+    cd 
 
 [nach oben](#inhalt)
 
@@ -473,7 +473,7 @@ Damit wir z.B. Logfiles zippen können, installieren wir jetzt die ZIP-Unterstü
 nun installieren wir noch mjpegstreamer zum streamen des Webcambildes.
 
     sudo apt-get install subversion libjpeg8-dev imagemagick -y
-    svn co https://svn.code.sf.net/p/mjpg-streamer/code/mjpg-streamer/ mjpg-streamer
+    sudo svn co https://svn.code.sf.net/p/mjpg-streamer/code/mjpg-streamer/ mjpg-streamer
     cd mjpg-streamer
     make
 
