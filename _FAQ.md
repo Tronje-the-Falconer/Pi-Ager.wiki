@@ -4,6 +4,7 @@
 * [Wo finde ich Informationen zu Fehlern?](#Wo_finde_ich_Informationen_zu_Fehlern)
 * [Wo kann ich Fehler melden?](#Wo_kann_ich_Fehler_melden)
 * [Wie bedient man den Pi-Ager?](#Wie_bedient_man_den_Pi-Ager)
+* [Meine Sprache wird nicht unterstützt. Was kann ich tun?](#Meine_Sprache_wird_nicht_unterstützt._Was_kann_ich_tun)
 
 ## Was ist der Pi-Ager
 
@@ -43,5 +44,13 @@ Oder im passenden Versions-Thread auf Grillsportverein: [siehe](https://github.c
 ## Wie bedient man den Pi-Ager
 
 Eine Bedienungsanleitung gibt es hier: [Link](https://github.com/Tronje-the-Falconer/Pi-Ager/wiki/Bedienungsanleitung)
+
+[nach oben](#inhalt)
+
+## Meine Sprache wird nicht unterstützt. Was kann ich tun?
+
+Wenn die gewünschte Sprache nicht vorhanden ist, kann die Übersetzung mithilfe von Poedit erfolgen.
+
+Die .mo Datei befindet sich hier: LINK
 
 [nach oben](#inhalt)
