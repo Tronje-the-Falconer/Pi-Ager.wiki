@@ -4,7 +4,7 @@
 * [Wo finde ich Informationen zu Fehlern?](#Wo_finde_ich_Informationen_zu_Fehlern)
 * [Wo kann ich Fehler melden?](#Wo_kann_ich_Fehler_melden)
 * [Wie bedient man den Pi-Ager?](#Wie_bedient_man_den_Pi-Ager)
-* [Meine Sprache wird nicht unterstützt. Was kann ich tun?](#Meine_Sprache_wird_nicht_unterstützt._Was_kann_ich_tun)
+* [Meine Sprache wird nicht unterstützt. Was kann ich tun?](#Meine_Sprache_wird_nicht_unterstützt_Was_kann_ich_tun)
 
 ## Was ist der Pi-Ager
 
