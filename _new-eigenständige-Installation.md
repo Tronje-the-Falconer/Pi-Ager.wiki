@@ -123,6 +123,9 @@ Einmal noch neu starten
 
 # WiFi-Verbindung
 
+Für den Fall, dass man nicht über Tastatur, Monitor und/oder USB-Ethernet Adapter verfügt, ist hier eine Anleitung, wie man die WiFi-Zugangsdaten direkt auf die SD-Karte mit dem Image kopiert:
+[https://pi-buch.info/wlan-schon-vor-der-installation-konfigurieren/](https://pi-buch.info/wlan-schon-vor-der-installation-konfigurieren/)
+
 Den USB-WIFI-Stick nur anstecken, wenn der PI ausgeschaltet ist oder wir einen aktiven USB HUB verwenden --> sonst startet der Raspberry PI durch den Spannungseinbruch unschön von selbst...
 
 Wenn der USB-WIFI-Stick angesteckt und der PI hochgefahren ist oder es sich um einen Raspberry PI Zero W handelt, geben wir folgendes ein um zu sehen, ob er als USB-Device  erkannt wurde:
