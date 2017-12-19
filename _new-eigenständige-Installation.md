@@ -35,13 +35,39 @@ Danach starten wir den »Win32DiskImager.exe«, wählen das Image [_Image File_]
 
 und starten den Schreibvorgang mit einem Klick auf [_Write_] --> ACHTUNG nicht das falsche Laufwerk!
 
-Wenn der Vorgang abgeschlossen ist, werfen wir die Speicherkarte in Windows aus.
 
-Die Speicherkarte stecken wir in den Raspberry PI und schließen eine USB Tastatur, einen HDMI Monitor (Fernseher) und ein mind. 1A starkes Micro USB Netzteil an. Sofern der Raspberry PI einen Ethernetanschluss hat, schließen wir zudem ein Netzwerk-Kabel an. 
+
+Wenn der Vorgang abgeschlossen ist und wir über Tastatur, Monitor und/oder USB-Ethernet Adapter verfügen, können wir die Speicherkarte in Windows auswerfen.
+
+
+
+Für den Fall, dass wir nicht über Tastatur, Monitor und/oder USB-Ethernet Adapter verfügen oder wir direkt über putty zugreifen wollen, sind zwei Dateien im root Ordner auf der SD-Karte zu erstellen:
+
+Eine leere Datei mit dem Namen ssh ohne jegliche Dateiendung und
+
+eine Datei mit dem Namen wpa_supplicant.conf mit dem Inhalt (ESSID und die PASSPHRASE sind durch die Zuangsdaten für unser WLAN zu ersetzen):
+
+    # Datei wpa_supplicant.conf in der Boot-Partition (Raspbian Stretch)
+    country=DE  #omit if US
+    ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+    update_config=1
+    network={
+           ssid="ESSID "
+           psk="PASSPHRASE"
+           key_mgmt=WPA-PSK
+    }
+
+Sofern dies geschehen ist können wir auch die Speicherkarte in Windows auswerfen.
+
+Die Speicherkarte stecken wir in den Raspberry PI.
+
+Sofern gewollt und verfügbar, schließen wir jetzt eine USB Tastatur, einen HDMI Monitor (Fernseher) und ein mind. 1A starkes Micro USB Netzteil an. Sofern der Raspberry PI einen Ethernetanschluss hat, schließen wir zudem ein Netzwerk-Kabel an. 
 
 Danach wird das USB Netzteil an den Strom angeschlossen.
 
 Der Raspberry Pi startet nun und auf dem Monitor sollte der Vorgang sichtbar sein.
+
+Sofern die beiden Dateien im Root Verzeichnis angelegt wurden, können wir über Putty zugreifen. Siehe dazu in der Anleitung später.
 
 Einloggen mit (Achtung! Tastatur noch falsch konfiguriert [z=y]):
 
@@ -122,9 +148,6 @@ Einmal noch neu starten
 [nach oben](#inhalt)
 
 # WiFi-Verbindung
-
-Für den Fall, dass man nicht über Tastatur, Monitor und/oder USB-Ethernet Adapter verfügt, ist hier eine Anleitung, wie man die WiFi-Zugangsdaten direkt auf die SD-Karte mit dem Image kopiert:
-[https://pi-buch.info/wlan-schon-vor-der-installation-konfigurieren/](https://pi-buch.info/wlan-schon-vor-der-installation-konfigurieren/)
 
 Den USB-WIFI-Stick nur anstecken, wenn der PI ausgeschaltet ist oder wir einen aktiven USB HUB verwenden --> sonst startet der Raspberry PI durch den Spannungseinbruch unschön von selbst...
 
