@@ -21,11 +21,9 @@
 
 Download [RASPBIAN LITE](https://www.raspberrypi.org/downloads/raspbian/)
 
-Das Image muss nun auf die SD-Karte geschrieben werden.
+Dieses entpacken wir und müssen es auf die SD-Karte schreiben.
 
-Dafür laden wir uns das Programm [Win 32 Disk Imager von Sourceforge](http://sourceforge.net/projects/win32diskimager/) herunter und installieren dieses.
-
-Entpacken beide Downloads
+Dafür laden wir uns das Programm [Win 32 Disk Imager von Sourceforge](http://sourceforge.net/projects/win32diskimager/) herunter entpacken und installieren dieses.
 
 Legen mind. eine 8GB SD Karte in einen Kartenleser ein und warten bis Windows diese erkannt hat.
 
