@@ -12,7 +12,7 @@ Welcome to the Reifeschrank wiki!
     1. Anschluss der Komponenten
 1. Inbetriebnahme der Steuerung
     1. Installation des Betriebssystems und des Programms
-        1. [eigenständige Installation](https://github.com/Tronje-the-Falconer/pi-ager/wiki/eigenst%C3%A4ndige-Installation)
-        1. [Image](https://github.com/Tronje-the-Falconer/pi-ager/wiki/Image)
+        1. [Image (Beginner)](https://github.com/Tronje-the-Falconer/pi-ager/wiki/Image)
+        2. [eigenständige Installation (Erfahren)](https://github.com/Tronje-the-Falconer/pi-ager/wiki/eigenst%C3%A4ndige-Installation)
 1. [Bedienung](https://github.com/Tronje-the-Falconer/pi-ager/wiki/Bedienung)
 1. [Error Reporting](https://github.com/Tronje-the-Falconer/Pi-Ager/wiki/Error-reporting)
