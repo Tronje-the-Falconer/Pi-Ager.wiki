@@ -116,6 +116,8 @@ Wer also selbst Hand anlegen möchte und sich für die unbestückte Platine ents
 ### Wägezellen
 * Wägezelle 20kg [Wägezelle 20KG China](https://www.amazon.de/gp/product/B00IHUJQ4Q/ref=oh_aui_detailpage_o09_s00?ie=UTF8&psc=1) (Amazon)
 * Wägezelle 10kg [Wägezelle 10KG China](https://www.amazon.de/dp/B00J4FW7YO/ref=cm_sw_r_wa_api_fnl5zb1ZZFX0R) (Amazon)
+* Wägezelle 50kg Edelstahl S-Form [Wägezelle Edelstahl 50KG China](https://www.amazon.de/gp/product/B073NFB644/ref=oh_aui_detailpage_o02_s00?ie=UTF8&psc=1) (Amazon)
+  * Diese Wägezelle ist zwar für max 50 kg ausgelegt, sie liefert aber auch im unteren Bereich sehr gute Ergebnisse (1-5 kg). Bisher haben wir noch keine Wägezelle in dieser Ausführung, für einen akzeptablen Preis und den Bereichen 5kg/10kg/20kg gefunden. Sobald dieses der Fall ist , werden sie auch in dieser Liste aufgenommen.
 
 ### Sensor
 * Temperatur-Feuchtigkeitssensor (Empfohlen: Sensirion SHT75) [Sensirion SHT75](https://www.voelkner.de/products/70227/Feuchte-und-Temperaturesensor-Sht75.html?frm=ffs__SHT%2075) (Voelkner)
