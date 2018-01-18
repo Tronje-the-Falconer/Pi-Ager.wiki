@@ -8,7 +8,7 @@ The source code can be found here: https://github.com/Tronje-the-Falconer/Pi-Age
 
 We assume no liability for any damage to equipment or food. The use is exclusively at your own risk!
 
-You finde the documentation on pi-ager.org. We're using German, because the most Users speak ist
+You finde the documentation on [pi-ager.org](http://www.pi-ager.org). We're using German, because the most Users speak ist
 
 The Pi- Ager is a refrigerator that is converted into a maturing cabinet and has the following functions:
 
@@ -36,6 +36,14 @@ The Pi- Ager is a refrigerator that is converted into a maturing cabinet and has
   * acoustic alarm
   * 4 temperature measurements for meat
   * control via a display
+
+If you find Bugs, having Problems or some featurerequest use this Page and Links:
+
+[Error reporting](https://github.com/Tronje-the-Falconer/Pi-Ager/wiki/Error-reporting)
+
+If you want to install from beginning use this Page and Links:
+
+[Stand alone Instalation](https://github.com/Tronje-the-Falconer/Pi-Ager/wiki/stand-alone-installation)
 
 
 ** The development team **
