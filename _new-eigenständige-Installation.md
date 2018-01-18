@@ -17,26 +17,29 @@
 * [Programm Reifeschranksteuerung](#programm-reifeschranksteuerung)
 
 
+Diese Anleitung basiert auf Windows. Für andere Betriebssysteme muss evtl. eine andere Vorgehensweise gewählt werden (z.B. beschreiben der SD-Karte.
+
 # Betriebssystem RASPBIAN LITE
 
 Download [RASPBIAN LITE](https://www.raspberrypi.org/downloads/raspbian/)
 
 Dieses entpacken wir und müssen es auf die SD-Karte schreiben.
 
-Dafür laden wir uns das Programm [Win 32 Disk Imager von Sourceforge](http://sourceforge.net/projects/win32diskimager/) herunter entpacken und installieren dieses.
+Dafür laden wir uns das Programm [Win 32 Disk Imager von Sourceforge](http://sourceforge.net/projects/win32diskimager/) herunter entpacken und installieren dieses. (auf einem Mac muss z.B. ein anderes Programm "Etcher" anstelle von win 32 Disk Imager)
 
-Legen mind. eine 8GB SD Karte in einen Kartenleser ein und warten bis Windows diese erkannt hat.
+Um später auf die Konsole des Raspberry Pi's zu gelangen benötigen wir noch ein weiteres Programm z.B. Putty. Dieses können wir hier herunterladen: [putty](https://putty.de.softonic.com/) (Im Falle von Mac brauchen wir die Konsole)
+
+Auch dieses entpacken wir nach dem Download.
+
+Jetzt legen wir mind. 8GB SD Karte in einen Kartenleser ein und warten bis Windows diese erkannt hat.
 
 Danach starten wir den »Win32DiskImager.exe«, wählen das Image [_Image File_] und den Laufwerksbuchstaben [_Device_] der Speicherkarte aus
 
-![Win32DiskManager GUI](https://sourceforge.net/p/win32diskimager/screenshot/win32-imagewriter.png)
+[Win32DiskManager GUI](https://sourceforge.net/p/win32diskimager/screenshot/win32-imagewriter.png)
 
 und starten den Schreibvorgang mit einem Klick auf [_Write_] --> ACHTUNG nicht das falsche Laufwerk!
 
-
-
 Wenn der Vorgang abgeschlossen ist und wir über Tastatur, Monitor und/oder USB-Ethernet Adapter verfügen, können wir die Speicherkarte in Windows auswerfen.
-
 
 
 Für den Fall, dass wir nicht über Tastatur, Monitor und/oder USB-Ethernet Adapter verfügen oder wir direkt über putty zugreifen wollen, sind zwei Dateien im root Ordner auf der SD-Karte zu erstellen:
@@ -63,7 +66,7 @@ Sofern gewollt und verfügbar, schließen wir jetzt eine USB Tastatur, einen HDM
 
 Danach wird das USB Netzteil an den Strom angeschlossen.
 
-Der Raspberry Pi startet nun und auf dem Monitor sollte der Vorgang sichtbar sein.
+Der Raspberry Pi startet nun und auf dem Monitor sollte der Boot-Vorgang sichtbar sein.
 
 Sofern die beiden Dateien im Root Verzeichnis angelegt wurden, können wir über Putty zugreifen. Siehe dazu in der Anleitung später.
 
@@ -79,7 +82,9 @@ Danach führen wir den Assistenten aus
 
 und richten folgende Einstellungen ein (die einzelnen Punkt können ggf. unter anderen Nummern stehen):
 
-    8 Update (sofern wir keinen Ethernetanschluss zur Verfügung haben, fällt dieser Punkt weg bzw. kann zu einem späteren Zeitpunkt nachgeholt werden)
+    2 Network Options (bei raspberry pi zero)
+        N2 Wi-fi
+    8 Update (sofern wir keinen Ethernetanschluss und kein WLAN zur Verfügung haben, fällt dieser Punkt weg bzw. kann zu einem späteren Zeitpunkt nachgeholt werden)
     7 Advanced Options
         A1 Expand Filesystem
         A3 Memory Split auf »8« damit mehr RAM für die Ausführung der Dienste zur Verfügung steht
@@ -92,7 +97,7 @@ und richten folgende Einstellungen ein (die einzelnen Punkt können ggf. unter a
         I4 DE als WiFi auswählen 
     5 Interface Options
         P2 SSH »enable«
-        P6 Serial »disable« (Also auf NEIN klicken!!)
+        P6 Serial »disable« (Also 2mal auf NEIN klicken!!)
     Finish
 
 Danach sollten wir gefragt werden, ob wir neu starten wollen. Dies beantworten wir mit Ja.
@@ -102,7 +107,7 @@ Sollte die Frage nicht gestellt werden müssen wir den Raspberry manuell starten
     sudo sync
     sudo reboot
 
-Sofern kein Ethernetanschluss gegeben ist, aber ein WLAN-Stick zur Verfügung steht oder es sich um einen Raspberry PI Zero W handelt, sollte jetzt Punkt [WiFi-Verbindung](#wifi-verbindung) vorgezogen werden.
+Sofern kein Ethernetanschluss gegeben ist, aber ein WLAN-Stick zur Verfügung steht sollte jetzt Punkt [WiFi-Verbindung](#wifi-verbindung) vorgezogen werden.
 
 Ab jetzt ist es möglich auch mittels PC und Zusatzprogramm wie z.B. [Putty](http://www.putty.org/) auf den Raspberry PI zuzugreifen. Dafür müssen wir in unserem Router nachsehen, welche IP vergeben wurde. Mittels dieser können wir uns dann per Putty verbinden. Der Port ist 22
 
@@ -110,7 +115,7 @@ Sobald wir uns wieder eingeloggt haben, machen wir ein Update (Sofern kein LAN-K
 
     sudo apt-get update && sudo apt-get upgrade -y && sudo apt-get dist-upgrade
 
-Jetzt aktivieren wir den "root" User:
+Jetzt aktivieren wir den "root" User, indem wir für den Benutzer ein Passwort vergeben:
 
     sudo passwd
 
@@ -145,7 +150,7 @@ Einmal noch neu starten
 
 [nach oben](#inhalt)
 
-# WiFi-Verbindung
+# WiFi-Verbindung (sofern nicht schon über raspi-config eingerichtet)
 
 Den USB-WIFI-Stick nur anstecken, wenn der PI ausgeschaltet ist oder wir einen aktiven USB HUB verwenden --> sonst startet der Raspberry PI durch den Spannungseinbruch unschön von selbst...
 
@@ -171,11 +176,15 @@ Es sollte in etwa so aussehen:
               Mode:Managed  Frequency=2.412 GHz  Access Point: Not-Associated
               Sensitivity:0/0
               Retry:off   RTS thr:off   Fragment thr:off
-              Power Management:off
+              Power Management:on
               Link Quality:0  Signal level:0  Noise level:0
               Rx invalid nwid:0  Rx invalid crypt:0  Rx invalid frag:0
               Tx excessive retries:0  Invalid misc:0   Missed beacon:0
 
+Eine Anmerkung zum Power Management: Sofern dies auf on steht, sollte dies auf off gesetzt werden und danach kontrolliert werden:
+
+    sudo iw wlan0 set power_save off
+    iw wlan0 get power_save
 
 Mit folgendem Befehl können wir die verfügbaren Netzwerke auflisten:
 
@@ -185,7 +194,7 @@ Zum Schreiben des WLAN Keys sind höhere Rechte notwendig (root)
 
     sudo su -
 
-Nun geben wir folgendes ein und passen die ESSID und die PASSPHRASE für unser WLAN an. Damit auch Leerzeichen in der ESSID oder Passwort erkannt werden, müssen diese mit " maskiert werden. (bsp. "MEINE ESSID MIT LEERZEICHEN" "MEINE PASSPHRASE MIT LEERZEICHEN")
+Nun geben wir folgendes ein und passen die ESSID und die PASSPHRASE für unser WLAN an. Damit auch Leerzeichen in der ESSID oder Passwort erkannt werden, müssen diese mit " maskiert werden. ( Das Passwort und die ESSID muss in Gänsefüßchen gesetzt werden bsp. "MEINE ESSID MIT LEERZEICHEN" "MEINE PASSPHRASE MIT LEERZEICHEN")
 
     wpa_passphrase "ESSID" "PASSPHRASE" >> /etc/wpa_supplicant/wpa_supplicant.conf
 
@@ -198,7 +207,7 @@ Ergebnis in etwa so:
     ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
     update_config=1
     network={
-            ssid="ESIID"
+            ssid="DEIN_WLAN_NAME"
             #psk="BlaBla-Echter Key"
             psk=lksdfj09o4pokpofdgkpß0jppkspdfkpsß09i4popok
     }
@@ -224,7 +233,7 @@ Ergebnis in etwa:
               Mode:Managed  Frequency:2.412 GHz  Access Point: DC:9F:DB:FD:E7:A0
               Bit Rate:150 Mb/s   Sensitivity:0/0
               Retry:off   RTS thr:off   Fragment thr:off
-              Power Management:off
+              Power Management: on
               Link Quality=83/100  Signal level=50/100  Noise level=0/100
               Rx invalid nwid:0  Rx invalid crypt:0  Rx invalid frag:0
               Tx excessive retries:0  Invalid misc:0   Missed beacon:0
@@ -259,13 +268,13 @@ Jetzt installieren wir den webserver lighttpd
 
     sudo apt-get install lighttpd
 
-Die Frage ob wir das wirklich wollen, beantworten wir mit ja.
+Die Frage ob wir das wirklich wollen, beantworten wir mit "Ja".
 
 Nach der Installation wird der Dienst automatisch gestartet. Dies können wir überprüfen:
 
     sudo systemctl status lighttpd
 
-Damit wir auch bei anderen Betriebsversionen die Funktionalität gegeben ist, müssen wir das DocumentRoot-Verzeichnis für den Webserver umstellen. Standardmäßig ist der neue Pfad /var/www/html/, dies ändern wir auf /var/www/ (Früher war das so). Dazu editieren wir die Konfigurationsdatei  000-default.conf in /etc/apache2/sites-available/
+Damit auch bei anderen Betriebsversionen die Funktionalität gegeben ist, müssen wir das DocumentRoot-Verzeichnis für den Webserver umstellen. Standardmäßig ist der neue Pfad /var/www/html/, dies ändern wir auf /var/www/ (Früher war das so). Dazu editieren wir die Konfigurationsdatei  000-default.conf in /etc/apache2/sites-available/
 
     sudo nano /etc/lighttpd/lighttpd.conf
 
@@ -349,14 +358,14 @@ und starten den Webserver neu
 
 ## PHP 7
 
-Jetzt installieren wir PHP5 unterstützung für lighttpd
+Jetzt installieren wir PHP7 unterstützung für lighttpd
 
     sudo apt-get update
     sudo apt-get install php7.0-common php7.0-cgi php7.0 php7.0-sqlite3
 
-Die Frage ob wir das wirklich wollen beantworten wir mit ja.
+Die Frage ob wir das wirklich wollen beantworten wir mit "Ja".
 
-Nach der Installation von PHP5 müssen wir das FastCGI-Modul für PHP aktivieren und die ighttpd-Konfiguration neu laden.
+Nach der Installation von PHP7 müssen wir das FastCGI-Modul für PHP aktivieren und die ighttpd-Konfiguration neu laden.
 
     sudo lighty-enable-mod fastcgi
     sudo lighty-enable-mod fastcgi-php
@@ -378,6 +387,8 @@ Jetzt beschleunigen wir das ganze System noch ein wenig, in dem wir das Caching 
 
     sudo apt-get update
     sudo apt-get install php7.0-apcu
+
+Die Frage ob wir das wirklich wollen beantworten wir mit "Ja".
 
 Dann müssen wir noch einige Einstellungen am APC Cache vornehmen. Dazu öffnet man die APC-Konfigurationsdatei
 
@@ -425,7 +436,7 @@ Danach folgt pip, mit dem Python-Module installiert werden können
 
     sudo apt-get install python3-pip
 
-Die Frage ob wir das wirklich wollen, beantworten wir mit ja.
+Die Frage ob wir das wirklich wollen, beantworten wir mit "Ja".
 
 [nach oben](#inhalt)
 
@@ -479,8 +490,7 @@ Dazu klonen wir wiringPi
     sudo git clone git://git.drogon.net/wiringPi
     cd wiringPi
     sudo ./build
-
-Damit sind unsere Installationsvorbereitungen abgeschlossen und wir können uns nun der Reifeschranksteuerung widmen
+    cd ..
 
 [nach oben](#inhalt)
 
@@ -529,7 +539,9 @@ Um ab und an auch mal ein Bild von der Webcam zu speichern installieren wir noch
 
     sudo apt-get install fswebcam
 
-Die Frage, ob wir das wirklich wollen, beantworten wir mit Ja
+Die Frage, ob wir das wirklich wollen, beantworten wir mit "Ja".
+
+Damit sind unsere Installationsvorbereitungen abgeschlossen und wir können uns nun der Reifeschranksteuerung widmen
 
 [nach oben](#inhalt)
 
@@ -549,7 +561,9 @@ Wir verbinden uns mit sftp://IP-DES_RASPBERRY-PI und dem Benutzer root mit dem d
 
 und kopieren dann die Dateien aus dem Download-Verzeichnis RSS in das gleichnamige Verzeichnis auf dem Raspberry Pi unter /opt/pi-ager.
 
-danach kopieren wir aus dem Download-Verzeichnis var die Dateien sudowebscript.sh und .htpasswd in das gleichnamige Verzeichnis auf dem Raspberry Pi unter /var.
+danach kopieren wir aus dem Download-Verzeichnis var die Dateien sudowebscript.sh und .htcredentials in das gleichnamige Verzeichnis auf dem Raspberry Pi unter /var.
+
+Wir starten nun putty und loggen uns mit dem User pi und dem vergebenen Passwort für pi ein.
 
 Über putty müssen wir nun dieses Shellscript in /etc/sudoers eintragen, damit der www-data User (User der Website) dies ausführen darf. Da ich nano einfacher zum bearbeiten finde, setzen wir diesen zuerst als Standard-Editor
 
@@ -575,6 +589,8 @@ Und speichern mittels _STRG+O_ und beenden mit _STRG+X_
 Als nächstes kümmern wir uns um den Autostart des Schranks. Hiermit wird z.B. ermöglicht, das der Schrank nach einem Stromausfall automatisch wieder anläuft. Dazu legen wir eine Datei an:
 
     sudo nano /etc/init.d/pi-ager-main.sh
+
+Hinweis: Der nachfolgende Inhalt kann hier kopiert und dann in putty eingefügt werden.
 
     #! /bin/sh
     ### BEGIN INIT INFO
@@ -637,12 +653,13 @@ REALM ist Pi-Ager
 
 Password ist Euer Passwort
 
+Achtung! Groß-/Kleinschreibung beachten!
 
-Die Datei erzeugen wir mit
+Die Datei öffnen wir mit
 
     sudo nano /var/.htcredentials
 
-und fügen den erzeugten String in die Datei ein.
+und fügen den erzeugten String (am besten per kopieren/einfügen) in die Datei ein.
 
 speichern dies mittels "_STRG+o_", "_RETURN_" und schließen mit "_STRG+x_"
 
