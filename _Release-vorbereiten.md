@@ -4,14 +4,14 @@ Vorraussetzungen:
 
 ## Vor Image erzeugen
 
-Bevor das Image erzeugt wird, muss das [setup_reifeschrank.sh](https://github.com/Tronje-the-Falconer/Reifeschrank/tree/wiki/noobimage) in  /root/ abgelegt und ausführbar gemacht werden
+Bevor das Image erzeugt wird, muss das [setup_pi-ager.sh](https://github.com/Tronje-the-Falconer/Pi-Ager/tree/resources/noobimage) in  /root/ abgelegt und ausführbar gemacht werden
 
 
-    sudo chmod 755 /root/setup_reifeschrank.sh
+    sudo chmod 755 /root/setup_pi-ager.sh
 
-die service-Datei [setup_reifeschrank.service](https://github.com/Tronje-the-Falconer/Reifeschrank/tree/wiki/noobimage) muss in /etc/systemd/system/ abgelegt werden und für den nächsten Start eingetragen werden. 
+die service-Datei [setup_pi-ager.service](https://github.com/Tronje-the-Falconer/Pi-Ager/tree/resources/noobimage) muss in /etc/systemd/system/ abgelegt werden und für den nächsten Start eingetragen werden. 
 
-    sudo systemctl enable setup_reifeschrank
+    sudo systemctl enable setup_pi-ager
 
 In Datei cmdline.txt in /boot muss folgendes am Ende ergänzt werden
 
@@ -27,7 +27,10 @@ Standardmäßig sind die User wie folgt:
     pi=raspberry
     root=raspberry
     settings.php
-    reifeschrank=raspberry
+        pi-ager=raspberry
+    phpliteadmin.php
+        raspberry
+
 
 ## Image erzeugen
 
