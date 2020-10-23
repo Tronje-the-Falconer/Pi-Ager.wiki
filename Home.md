@@ -1,6 +1,6 @@
 Welcome to the Reifeschrank wiki!
 
-**!!! Achtung!!! Diese Anleitung bezieht sich auf die Softwareversion 2.xxx ab der Version 3.x.x gibt es u.a. auch eine neue Belegung der GPIOs. !!!**
+**!!! Achtung!!! Diese Anleitung bezieht sich auf die Softwareversion 2.x.x ab der Version 3.x.x gibt es u.a. auch eine neue Belegung der GPIOs. !!!**
 
 **Inhaltsverzeichnis**
 
