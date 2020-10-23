@@ -1,5 +1,7 @@
 Welcome to the Reifeschrank wiki!
 
+**!!! Achtung!!! Diese Anleitung bezieht sich auf die Softwareversion 2.xxx ab der Version 3.x.x gibt es u.a. auch eine neue Belegung der GPIOs. !!!**
+
 **Inhaltsverzeichnis**
 
 1. [Vorwort](https://github.com/Tronje-the-Falconer/pi-ager/wiki/Vorwort)
